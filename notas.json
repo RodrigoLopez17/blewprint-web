@@ -1,6 +1,157 @@
 {
- "actualizado": "28 nov 2026, 05:36 (hora de Mérida)",
+ "actualizado": "29 nov 2026, 05:36 (hora de Mérida)",
  "ediciones": [
+  {
+   "fecha": "2026-11-29",
+   "fechaLabel": "29 NOV 2026",
+   "notas": [
+    {
+     "kicker": "Negocios · México",
+     "titular": "Nogales reabre el lunes y México recupera 85% de su exportación de ganado",
+     "titularCorto": "Nogales reabre: ganado al 85%",
+     "bajada": "Senasica confirmó que Nogales reabre el 30 de noviembre para ganado en pie; México tendrá cerca de 1 millón de cabezas al año de capacidad. Es dinero que vuelve al norte ganadero en temporada alta.",
+     "dato": {
+      "cifra": "85%",
+      "contexto": "de la capacidad previa al cierre por gusano barrenador"
+     },
+     "fuente": "El Economista",
+     "url": "https://www.eleconomista.com.mx/empresas/mexico-recuperara-85-capacidad-exportar-ganado-eu-apertura-nogales-senasica-20261126-846106.html"
+    },
+    {
+     "kicker": "Negocios · México",
+     "titular": "La triangulación ilegal recortó hasta 30% la producción textil de México",
+     "titularCorto": "Triangulación pega 30% al textil",
+     "bajada": "La SE estimó en el TIPAT que el origen falso de mercancías redujo hasta 30% la producción textil y afectó hasta 200,000 empleos. México y Malasia encabezarán un grupo de trabajo contra esa práctica.",
+     "dato": {
+      "cifra": "200,000",
+      "contexto": "empleos textiles afectados, según la SE"
+     },
+     "fuente": "La Razón de México",
+     "url": "https://www.razon.com.mx/negocios/2026/11/28/reduce-hasta-30-produccion-textil-triangulacion-ilegal/"
+    },
+    {
+     "kicker": "Tecnología · México",
+     "titular": "CFE obtiene concesión comercial para competir en telefonía móvil hasta 2056",
+     "titularCorto": "CFE ya compite en telefonía móvil",
+     "bajada": "La CRT dio a la CFE una concesión única de uso comercial para vender móvil, internet y enlaces con fines de lucro. Una empresa del Estado entra de lleno a competir con Telcel, AT&T y Movistar.",
+     "dato": {
+      "cifra": "2056",
+      "contexto": "año en que vence la concesión comercial de la CFE"
+     },
+     "fuente": "Expansión",
+     "url": "https://expansion.mx/empresas/2026/11/26/cfe-concesion-competir-telcel-mercado-movil"
+    },
+    {
+     "kicker": "Tecnología · México",
+     "titular": "Computadoras explican 82% del alza exportadora no automotriz, dice Banxico",
+     "titularCorto": "Cómputo: 8 de cada 10 dólares",
+     "bajada": "Banxico calcula que las exportaciones manufactureras no automotrices crecieron 96.8% desde 2024, y 82% del alza vino de cómputo y componentes. Pero en México se queda solo 15.9% a 27.1% del valor.",
+     "dato": {
+      "cifra": "82%",
+      "contexto": "del alza exportadora no automotriz vino de cómputo"
+     },
+     "fuente": "El Economista",
+     "url": "https://www.eleconomista.com.mx/tecnologia/computo-componentes-aportan-8-10-dolares-alza-exportadora-manufacturera-automotriz-banxico-20261126-846037.html"
+    },
+    {
+     "kicker": "Administración · México",
+     "titular": "Sheinbaum prevé que Pemex cierre 2026 con deuda menor a US$70,000 millones",
+     "titularCorto": "Pemex: deuda bajo US$70,000 mdd",
+     "bajada": "La presidenta dijo que la deuda de Pemex bajará de US$90,000 millones a menos de US$70,000 millones al cierre de 2026 y anunció refinación récord de 1.45 millones de barriles diarios. Es una proyección del gobierno.",
+     "dato": {
+      "cifra": "1.45M",
+      "contexto": "barriles diarios refinados, récord anunciado"
+     },
+     "fuente": "El Financiero (EFE)",
+     "url": "https://www.elfinanciero.com.mx/nacional/2026/11/28/rescatamos-a-pemex-sheinbaum-preve-que-deuda-de-la-petrolera-sea-menor-a-70-mdd-al-cierre-de-2026/"
+    },
+    {
+     "kicker": "Administración · México",
+     "titular": "Gobierno extiende hasta noviembre de 2027 el decreto de autos usados importados",
+     "titularCorto": "Autos usados: decreto hasta 2027",
+     "bajada": "Un decreto en el DOF prorroga un año las reglas para importar autos usados de EE.UU. y Canadá, con arancel de 10% en todo el país. Da certidumbre por 12 meses a seminuevos e importadores.",
+     "dato": {
+      "cifra": "10%",
+      "contexto": "arancel para autos de 8 a 9 años en todo el país"
+     },
+     "fuente": "El Economista",
+     "url": "https://www.eleconomista.com.mx/empresas/gobierno-amplia-finales-2027-permiso-importar-autos-eu-canada-mexico-20261127-846239.html"
+    },
+    {
+     "kicker": "Negocios · Internacional",
+     "titular": "OPEP+ acuerda en principio congelar cuotas en el primer trimestre de 2027",
+     "titularCorto": "OPEP+ congelaría sus cuotas",
+     "bajada": "Según Bloomberg, la OPEP+ acordó en principio no mover su producción de enero a marzo de 2027; la ratificación se espera este domingo. El crudo ha caído casi 20% en noviembre y pega en los ingresos de México.",
+     "dato": {
+      "cifra": "-20%",
+      "contexto": "caída aproximada de los futuros del crudo en noviembre"
+     },
+     "fuente": "Investing.com México (Bloomberg)",
+     "url": "https://mx.investing.com/news/economy-news/opec-acuerda-mantener-cuotas-de-petroleo-sin-cambios-en-q1-2027-3864912"
+    },
+    {
+     "kicker": "Tecnología · Internacional",
+     "titular": "Black Friday deja US$13,100 millones en línea y la IA convierte 68% mejor",
+     "titularCorto": "Black Friday: US$13,100 mdd en línea",
+     "bajada": "Adobe reportó gasto en línea de US$13,100 millones (+11%) y prevé US$15,100 millones para el Cyber Monday. El tráfico desde asistentes de IA convierte 68% mejor que hace un año.",
+     "dato": {
+      "cifra": "+68%",
+      "contexto": "mejor conversión del tráfico que llega desde IA"
+     },
+     "fuente": "Reuters vía Investing.com",
+     "url": "https://www.investing.com/news/stock-market-news/black-friday-online-shopping-rises-to-131-billion-in-the-us-adobe-analytics-data-shows-5054328"
+    },
+    {
+     "kicker": "Negocios · Internacional",
+     "titular": "Cierra United Fidelity Bank, la mayor quiebra bancaria de EE.UU. desde 2024",
+     "titularCorto": "Quiebra United Fidelity Bank",
+     "bajada": "La OCC cerró el banco de Indiana, con US$5,900 millones en activos, y First Citizens asumió sus depósitos. La FDIC estima un costo de US$1,830 millones para su fondo de seguro.",
+     "dato": {
+      "cifra": "US$1,830M",
+      "contexto": "costo estimado para el fondo de seguro de depósitos"
+     },
+     "fuente": "FDIC · NPR",
+     "url": "https://www.fdic.gov/news/press-releases/2026/first-citizens-bank-trust-company-raleigh-north-carolina-assumes"
+    },
+    {
+     "kicker": "Tecnología · Internacional",
+     "titular": "El token WLFI de World Liberty cae más de 50% en un día",
+     "titularCorto": "Token WLFI cae más de 50%",
+     "bajada": "El token de la empresa cripto ligada a la familia Trump pasó de ~US$0.037 a ~US$0.016 el sábado. World Liberty culpa a liquidaciones automáticas de Binance, que revisa la actividad.",
+     "dato": {
+      "cifra": "-50%",
+      "contexto": "caída del token WLFI en un solo día"
+     },
+     "fuente": "CNBC",
+     "url": "https://www.cnbc.com/2026/11/28/trump-world-liberty-wlfi-token-binance.html"
+    },
+    {
+     "kicker": "Negocios · Internacional",
+     "titular": "Altria analiza una oferta por Imperial Brands, posiblemente con Japan Tobacco",
+     "titularCorto": "Altria va por Imperial Brands",
+     "bajada": "Altria confirmó que estudia una posible oferta, probablemente en efectivo, por la británica Imperial Brands, valuada en £25,900 millones. Sería la mayor compra del tabaco en una década; tiene hasta el 24 de diciembre.",
+     "dato": {
+      "cifra": "+13.3%",
+      "contexto": "subió la acción de Imperial Brands el jueves"
+     },
+     "fuente": "Altria · Reuters",
+     "url": "https://investor.altria.com/press-releases/news-details/2026/Altria-Response-to-Media-Speculation-on-Possible-Offer-for-Imperial-Brands-plc/default.aspx"
+    },
+    {
+     "kicker": "Tecnología · Internacional",
+     "titular": "Canadá amplía a C$1,000 millones su fondo de cómputo para IA",
+     "titularCorto": "Canadá: C$1,000 mdd para cómputo IA",
+     "bajada": "Canadá sumó C$700 millones a su AI Compute Access Fund y cubrirá hasta 80% del cómputo de pymes que usen nube canadiense. Es un modelo de IA soberana a seguir de cerca desde México.",
+     "dato": {
+      "cifra": "80%",
+      "contexto": "del costo de cómputo cubierto con proveedor canadiense"
+     },
+     "fuente": "Gobierno de Canadá (ISED)",
+     "url": "https://www.canada.ca/en/innovation-science-economic-development/news/2026/11/government-of-canada-boosts-the-ai-compute-access-fund-with-700-million-expansion.html"
+    }
+   ],
+   "radar": []
+  },
   {
    "fecha": "2026-11-28",
    "fechaLabel": "28 NOV 2026",
