@@ -1,6 +1,166 @@
 {
- "actualizado": "29 nov 2026, 05:36 (hora de Mérida)",
+ "actualizado": "01 dic 2026, 05:36 (hora de Mérida)",
  "ediciones": [
+  {
+   "fecha": "2026-12-01",
+   "fechaLabel": "01 DIC 2026",
+   "notas": [
+    {
+     "kicker": "Negocios · México",
+     "titular": "VinFast compra la planta de Nissan y Mercedes-Benz en Aguascalientes",
+     "titularCorto": "VinFast compra la planta COMPAS",
+     "bajada": "La vietnamita acordó comprar el 100% de COMPAS por unos US$370M y espera cerrar en el 1T 2027, sujeto a aprobación regulatoria. Se queda con una planta lista en México y se adelanta a BYD y Geely, que también pujaban.",
+     "dato": {
+      "cifra": "US$370M",
+      "contexto": "Precio de COMPAS: crédito de US$345M más caja"
+     },
+     "fuente": "El Economista",
+     "url": "https://www.eleconomista.com.mx/empresas/vietnamita-vinfast-acuerda-comprar-planta-mercedes-benz-nissan-aguascalientes-20261130-846531.html"
+    },
+    {
+     "kicker": "Negocios · México",
+     "titular": "CIP cierra US$990M para La Alegría Solar, con la batería más grande de México",
+     "titularCorto": "US$990M para un parque solar en Campeche",
+     "bajada": "Copenhagen Infrastructure Partners cerró la deuda con cinco bancos para 864 MW solares y baterías de 1,501 MWh que operarán en 2028. Más energía firme en la Península abre la puerta a más industria y data centers.",
+     "dato": {
+      "cifra": "US$990M",
+      "contexto": "Deuda con BNP Paribas, JPMorgan, Natixis, Santander y Scotiabank"
+     },
+     "fuente": "El Economista",
+     "url": "https://www.eleconomista.com.mx/empresas/danesa-cip-cierra-acuerdo-financiacion-990-millones-dolares-proyecto-solar-campeche-20261130-846543.html"
+    },
+    {
+     "kicker": "Tecnología · México",
+     "titular": "Walmart cierra la Cuenta Cashi: hay hasta el 29 de diciembre para retirar",
+     "titularCorto": "Walmart cierra la Cuenta Cashi",
+     "bajada": "Walmex pidió a sus clientes retirar el saldo y cancelar antes del 29 de diciembre; siguen la billetera, el pago de servicios y los créditos. El minorista más grande del país da un paso atrás en la banca digital propia.",
+     "dato": {
+      "cifra": "29 dic",
+      "contexto": "Fecha límite para retirar el saldo de la Cuenta Cashi"
+     },
+     "fuente": "Bloomberg Línea",
+     "url": "https://www.bloomberglinea.com/latinoamerica/mexico/walmart-cerrara-la-cuenta-digital-cashi-y-pide-a-usuarios-retirar-su-dinero/"
+    },
+    {
+     "kicker": "Tecnología · México",
+     "titular": "México cerraría 2026 con 480 MW en data centers, pero la luz no alcanza",
+     "titularCorto": "Data centers: 480 MW y poca luz",
+     "bajada": "La MEXDC reporta 279 MW instalados y 205 MW en construcción, y prevé US$20,600M de inversión directa a 2031. Hay centros terminados que todavía esperan conexión eléctrica: el cuello de botella es la energía.",
+     "dato": {
+      "cifra": "US$20,600M",
+      "contexto": "Inversión directa prevista a 2031, según la MEXDC"
+     },
+     "fuente": "DPL News",
+     "url": "https://dplnews.com/mexico-cerraria-2026-con-480-mw-centros-de-datos-mexdc/"
+    },
+    {
+     "kicker": "Administración · México",
+     "titular": "El ISR cae 4.6% real a octubre, su peor caída desde 2009",
+     "titularCorto": "El ISR cae 4.6%, lo peor desde 2009",
+     "bajada": "Los ingresos presupuestarios sumaron $6.9 billones de enero a octubre, 1.7% menos en términos reales, y la deuda amplia llega a 51.7% del PIB. Con ISR y petróleo flojos, crece la presión para fiscalizar más en 2027.",
+     "dato": {
+      "cifra": "-4.6%",
+      "contexto": "Caída real del ISR de enero a octubre: $2.4 billones"
+     },
+     "fuente": "Bloomberg Línea",
+     "url": "https://www.bloomberglinea.com/latinoamerica/mexico/ingresos-de-mexico-se-contraen-a-octubre-golpeados-por-caida-en-petroleo-e-isr/"
+    },
+    {
+     "kicker": "Administración · México",
+     "titular": "Comercios podrán registrarse como lugar seguro para mujeres",
+     "titularCorto": "Comercios, lugar seguro para mujeres",
+     "bajada": "Sheinbaum anunció para la próxima semana una plataforma para que tiendas y establecimientos se sumen, con un protocolo para atender a quien llegue huyendo de violencia. Los comercios que se adhieran tendrán que capacitar a su personal.",
+     "fuente": "Expansión Política",
+     "url": "https://politica.expansion.mx/presidencia/2026/11/30/sheinbaum-comercios-seguros-mujeres"
+    },
+    {
+     "kicker": "Negocios · Internacional",
+     "titular": "Cyber Monday rompe récord: Adobe estima hasta US$15,600M en EE.UU.",
+     "titularCorto": "Cyber Monday: hasta US$15,600M",
+     "bajada": "Adobe Analytics subió su estimado a US$15,200-15,600M, el día de compras en línea más grande de 2026; la cifra final aún no salía. Es la temperatura de la demanda de fin de año para exportadores y e-commerce mexicanos.",
+     "dato": {
+      "cifra": "US$15,600M",
+      "contexto": "Tope del estimado de Adobe para el gasto en línea"
+     },
+     "fuente": "Reuters vía Investing.com",
+     "url": "https://www.investing.com/news/economic-indicators/cyber-monday-online-spend-set-to-hit-over-15-billion-adobe-analytics-forecasts-5056019"
+    },
+    {
+     "kicker": "Tecnología · Internacional",
+     "titular": "Nvidia rastreará sus chips fuera de EE.UU. mientras Huang va al Congreso",
+     "titularCorto": "Nvidia rastreará sus chips fuera de EE.UU.",
+     "bajada": "Obligará a los neoclouds fuera de EE.UU. a usar Fleet Intelligence para verificar identidad y ubicación de sus GPUs. Los data centers en México que rentan cómputo tendrán más requisitos para conocer a su cliente.",
+     "dato": {
+      "cifra": "100,000",
+      "contexto": "GPUs que ya usan Fleet Intelligence, como mínimo"
+     },
+     "fuente": "CNBC",
+     "url": "https://www.cnbc.com/2026/11/30/nvidia-ai-chip-export-controls-jensen-huang.html"
+    },
+    {
+     "kicker": "Negocios · Internacional",
+     "titular": "Wall Street rebota con la IA, pero cierra noviembre en rojo",
+     "titularCorto": "Wall Street rebota; noviembre, en rojo",
+     "bajada": "El lunes el Nasdaq subió 1.45% y el S&P 500, 0.65%, pero en noviembre perdieron 3.8% y 3.1%. El mercado da por hecho que la Fed subirá la tasa el 9 de diciembre, lo que pega en el peso y el crédito.",
+     "dato": {
+      "cifra": "-3.8%",
+      "contexto": "Caída del Nasdaq en noviembre, tras -5.3% en octubre"
+     },
+     "fuente": "Investopedia",
+     "url": "https://www.investopedia.com/stock-market-today-dow-jones-s-and-p-500-nasdaq-11302026-12288712"
+    },
+    {
+     "kicker": "Tecnología · Internacional",
+     "titular": "Amazon planea vender sus chips Trainium y competir con Nvidia, según Bloomberg",
+     "titularCorto": "Amazon alista venta directa de Trainium",
+     "bajada": "Según Bloomberg, Amazon prueba Trainium en data centers ajenos a AWS y planea entregar sistemas a finales de 2027. Más proveedores de chips de IA podrían bajar precios y repartir el poder que hoy concentra Nvidia.",
+     "dato": {
+      "cifra": "US$50,000M",
+      "contexto": "Negocio anual que habría sido vender los chips, según Jassy"
+     },
+     "fuente": "TrendForce",
+     "url": "https://www.trendforce.com/news/2026/11/30/news-amazon-reportedly-pushes-direct-ai-chip-sales-to-rival-nvidia-tsmc-3nm-capacity-could-pose-a-challenge/"
+    },
+    {
+     "kicker": "Negocios · Internacional",
+     "titular": "Targa compra Kinetik por US$13,300M y Clariant compra Ashland",
+     "titularCorto": "Targa compra Kinetik por US$13,300M",
+     "bajada": "Targa suma 2.8 Bcf/d de procesamiento de gas en el Pérmico, origen del gas que México importa por ducto para generar electricidad. La consolidación ahí define la oferta y el precio del gas que llega al norte del país.",
+     "dato": {
+      "cifra": "US$13,300M",
+      "contexto": "En efectivo y acciones; incluye ~US$4,100M de deuda neta"
+     },
+     "fuente": "Targa Resources",
+     "url": "https://www.targaresources.com/news-releases/news-release-details/targa-resources-corp-acquire-kinetik-holdings-inc-immediately"
+    },
+    {
+     "kicker": "Negocios · Internacional",
+     "titular": "Ford dejaría de fabricar autos en Alemania a mediados de 2028, según Reuters",
+     "titularCorto": "Ford dejaría de fabricar autos en Colonia",
+     "bajada": "Según una fuente citada por Reuters, la planta de Colonia dejará de producir vehículos y seguirá con partes; afectaría a unos 2,300 empleos. Es lo opuesto a VinFast: las plantas se mueven hacia donde hay costo y mercado.",
+     "dato": {
+      "cifra": "2,300",
+      "contexto": "Empleos afectados en Colonia, según la fuente de Reuters"
+     },
+     "fuente": "Reuters vía Investing.com",
+     "url": "https://www.investing.com/news/stock-market-news/ford-to-end-vehicle-production-in-germany-ntv-reports-5057814"
+    }
+   ],
+   "radar": [
+    {
+     "titular": "Pemex para la refinería de Salina Cruz",
+     "detalle": "Paro preventivo total tras el sismo de 6.8 en Tonalá, Chiapas; sin daños reportados al corte."
+    },
+    {
+     "titular": "Advance compra Lindblad Expeditions",
+     "detalle": "Otra de las fusiones anunciadas el lunes 30 de noviembre."
+    },
+    {
+     "titular": "AWS re:Invent corre hasta el 4 de diciembre",
+     "detalle": "La conferencia de Amazon empezó el 30 de noviembre."
+    }
+   ]
+  },
   {
    "fecha": "2026-11-29",
    "fechaLabel": "29 NOV 2026",
