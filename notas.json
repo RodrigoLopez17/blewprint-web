@@ -1,6 +1,170 @@
 {
- "actualizado": "01 dic 2026, 05:36 (hora de Mérida)",
+ "actualizado": "02 dic 2026, 05:36 (hora de Mérida)",
  "ediciones": [
+  {
+   "fecha": "2026-12-02",
+   "fechaLabel": "02 DIC 2026",
+   "notas": [
+    {
+     "kicker": "Negocios · México",
+     "titular": "Las computadoras rebasan a los autos: México exporta US$163,389M en cómputo",
+     "titularCorto": "Las computadoras ya rebasan a los autos",
+     "bajada": "De enero a septiembre, las exportaciones de equipo de cómputo crecieron 207% y explican 75.48% del alza exportadora, según Banxico. Sin ellas, el avance sería de 7.44% y no de 30.35%: crecimiento, pero concentrado en un solo ciclo.",
+     "dato": {
+      "cifra": "+207%",
+      "contexto": "Exportaciones de equipo de cómputo, enero-septiembre 2026"
+     },
+     "fuente": "El Economista",
+     "url": "https://www.eleconomista.com.mx/empresas/exportaciones-computadoras-rebasan-automotrices-20261201-846668.html"
+    },
+    {
+     "kicker": "Negocios · México",
+     "titular": "Europa pone tope a los híbridos mexicanos: máximo 34,755 autos a junio 2027",
+     "titularCorto": "Europa limita los híbridos mexicanos",
+     "bajada": "Desde el 1 de diciembre la UE aplica cuotas provisionales de salvaguardia: cuando se agote el cupo de México, no entra ningún híbrido más. Europa era la salida frente a los aranceles de EE.UU. y ahora también tiene techo.",
+     "dato": {
+      "cifra": "34,755",
+      "contexto": "Híbridos que México puede enviar a la UE hasta el 18 de junio de 2027"
+     },
+     "fuente": "Europa Press",
+     "url": "https://www.europapress.es/motor/sector-00644/noticia-ue-impone-seis-meses-cuotas-importacion-coches-hibridos-martes-20261201075703.html"
+    },
+    {
+     "kicker": "Tecnología · México",
+     "titular": "Microsoft busca energía en México para sus centros de datos",
+     "titularCorto": "Microsoft busca energía en México",
+     "bajada": "Un vicepresidente de Microsoft dijo que la empresa evalúa invertir en energía en México para ampliar sus centros de datos y que se reunió con Pemex. Aún no hay acuerdo ni monto: el cuello de botella de la IA es la electricidad.",
+     "fuente": "El Diario (Agencia Reforma)",
+     "url": "https://diario.mx/nacional/2026/dec/01/busca-microsoft-energia-en-mexico-para-sus-centros-de-datos-1151221.html"
+    },
+    {
+     "kicker": "Tecnología · México",
+     "titular": "Registro de celulares con CURP llega a 88%; faltan los bloqueos del 15 y 31 dic",
+     "titularCorto": "Registro de celulares con CURP: 88%",
+     "bajada": "La CRT reporta 106,123,327 líneas vinculadas a su titular al 30 de noviembre. Siguen las terminadas en 8 (15 de diciembre) y en 9 (31 de diciembre); unos 25 millones de líneas en desuso podrían quedar fuera.",
+     "dato": {
+      "cifra": "88%",
+      "contexto": "Líneas móviles ya vinculadas a la identidad de su titular"
+     },
+     "fuente": "El Imparcial",
+     "url": "https://www.elimparcial.com/tecnologia/2026/12/01/luego-de-que-sheinbaum-impuso-el-registro-obligatorio-de-celulares-con-curp-y-comenzo-a-bloquear-las-lineas-miles-de-mexicanos-comenzaron-a-buscar-alternativas-como-esim-extranjeras-con-las-nuevas-fechas-de-bloqueo-encima/"
+    },
+    {
+     "kicker": "Administración · México",
+     "titular": "Gobierno renueva el PACIC: 24 productos con tope de $910 hasta mayo de 2027",
+     "titularCorto": "Se renueva el PACIC: tope de $910",
+     "bajada": "El gobierno y 43 empresas renovaron por seis meses el paquete contra la inflación; la ANTAD calcula que la canasta hoy cuesta unos $880. El mismo día se recortaron los cupos de importación de res y cerdo para 2027.",
+     "dato": {
+      "cifra": "$910",
+      "contexto": "Tope de la canasta de 24 productos básicos"
+     },
+     "fuente": "El Economista",
+     "url": "https://www.eleconomista.com.mx/empresas/sheinbaum-renueva-pacic-productores-distribuidores-20261201-846837.html"
+    },
+    {
+     "kicker": "Negocios · México",
+     "titular": "Hitachi y Construcciones Urales ganan $5,524M del tren Querétaro–Saltillo",
+     "titularCorto": "Hitachi gana contrato del tren a Saltillo",
+     "bajada": "La ATTRAPI les adjudicó la señalización, las telecomunicaciones y el control del tren de pasajeros, por encima de CAF, Siemens Mobility y Alstom. Los trabajos empiezan el 21 de diciembre y duran 1,319 días naturales.",
+     "dato": {
+      "cifra": "5,524 mdp",
+      "contexto": "Contrato de señalización y control del tren"
+     },
+     "fuente": "El Economista",
+     "url": "https://www.eleconomista.com.mx/empresas/hitachi-construcciones-urales-ganan-contrato-instalar-sistemas-tren-queretaro-saltillo-20261201-846822.html"
+    },
+    {
+     "kicker": "Tecnología · Internacional",
+     "titular": "Trump plantea que EE.UU. compre parte de Nvidia y los chips se disparan",
+     "titularCorto": "Trump plantea entrar al capital de Nvidia",
+     "bajada": "Semafor reportó que Trump ha planteado una participación del gobierno en Nvidia; aún no hay propuesta formal. Ese día AMD subió más de 8% y Nvidia más de 2%. Jensen Huang comparece el jueves 3 ante el Senado.",
+     "dato": {
+      "cifra": "+8%",
+      "contexto": "Alza de AMD el día del reporte"
+     },
+     "fuente": "Semafor",
+     "url": "https://www.semafor.com/article/12/01/2026/trump-serious-about-nvidia-stake-as-white-house-monitors-huang"
+    },
+    {
+     "kicker": "Tecnología · Internacional",
+     "titular": "AWS presenta el chip Trainium3SR y el modelo abierto Amazon Ergo en re:Invent",
+     "titularCorto": "AWS presenta Trainium3SR y Amazon Ergo",
+     "bajada": "Amazon presentó un chip para inferencia más rápida y con menos energía, y un modelo de pesos abiertos para programación. OpenAI lleva GPT-6 Cyber a Bedrock: la pelea de la IA ya es por chips propios y costo de inferencia.",
+     "dato": {
+      "cifra": "14 s",
+      "contexto": "Cada cuánto instala Amazon un chip de IA"
+     },
+     "fuente": "Amazon",
+     "url": "https://www.aboutamazon.com/news/aws/aws-re-invent-2026-ai-news-updates"
+    },
+    {
+     "kicker": "Negocios · Internacional",
+     "titular": "El petróleo salta más de 4% por ataques en Ormuz; el Brent toca US$96",
+     "titularCorto": "El petróleo sube por ataques en Ormuz",
+     "bajada": "Varios petroleros chocaron con minas marinas en Ormuz, según la Guardia Revolucionaria iraní; el bono a 10 años de EE.UU. sube a 5.05%. Los mercados descuentan 100% un alza de la Fed el 8 y 9 de diciembre.",
+     "dato": {
+      "cifra": "US$96.06",
+      "contexto": "Brent hacia las 4:30 AM, hora de Mérida"
+     },
+     "fuente": "Reuters vía Investing.com",
+     "url": "https://www.investing.com/news/commodities-news/oil-prices-extend-gains-on-shipping-attacks-in-strait-of-hormuz-5060200"
+    },
+    {
+     "kicker": "Negocios · Internacional",
+     "titular": "Cyber Monday cierra en récord de US$15,600M; el tráfico desde IA sube 91%",
+     "titularCorto": "Cyber Monday récord: US$15,600M",
+     "bajada": "Adobe confirmó el día de compras en línea más grande de la historia, por encima de su proyección de US$15,100M. Las visitas que llegan desde herramientas de IA convierten 72% mejor que el resto.",
+     "dato": {
+      "cifra": "US$15,600M",
+      "contexto": "Ventas en línea del Cyber Monday en EE.UU."
+     },
+     "fuente": "Adobe",
+     "url": "https://news.adobe.com/news/2026/12/us-cyber-monday-hits-record"
+    },
+    {
+     "kicker": "Tecnología · Internacional",
+     "titular": "Hut 8 firma arrendamiento de centro de datos para IA por US$7,200M a 18 años",
+     "titularCorto": "Hut 8 renta centro de datos por US$7,200M",
+     "bajada": "La exminera de bitcoin rentará unos 200 MW ya conectados a un laboratorio de IA que no reveló. Espera ingreso operativo neto de US$400M al año; con renovaciones, el contrato podría llegar a unos US$21,300M.",
+     "dato": {
+      "cifra": "US$7,200M",
+      "contexto": "Valor del arrendamiento a 18 años"
+     },
+     "fuente": "The Block",
+     "url": "https://www.theblock.co/news/business/2026-12-01-bitcoin-miner-hut-8-signs-7-2-billion-data-center-lease-frontier-lab-18-years-448243"
+    },
+    {
+     "kicker": "Negocios · Internacional",
+     "titular": "Inditex (Zara) factura €10,800M en el trimestre; noviembre sube 8%",
+     "titularCorto": "Zara arranca fuerte la temporada",
+     "bajada": "Inditex creció 9.4% a tipo de cambio constante en su tercer trimestre, con margen bruto de 62.2%. Advierte que los costos logísticos por la guerra con Irán seguirán presionando el margen; ya vale más que Hermès.",
+     "dato": {
+      "cifra": "€10,800M",
+      "contexto": "Ventas del tercer trimestre (agosto a octubre)"
+     },
+     "fuente": "Reuters vía Investing.com",
+     "url": "https://www.investing.com/news/stock-market-news/zara-owner-inditex-reports-strong-start-to-peak-season-trading-5060442"
+    }
+   ],
+   "radar": [
+    {
+     "titular": "Cupos de carne a la baja para 2027",
+     "detalle": "Res pasa de 70,000 a 63,000 t y cerdo de 50,000 a 40,000 t; pollo, 122,000 t."
+    },
+    {
+     "titular": "OpenAI ofrece US$25M en créditos en AWS",
+     "detalle": "Hasta US$50,000 por cliente elegible para usar GPT-6 Cyber en Bedrock."
+    },
+    {
+     "titular": "ATTRAPI ajusta compra de 52 trenes",
+     "detalle": "El Economista reporta nuevas fechas para la compra de trenes de pasajeros."
+    },
+    {
+     "titular": "Inflación de 0.54% quincenal",
+     "detalle": "Dato del Inegi para la primera quincena de noviembre."
+    }
+   ]
+  },
   {
    "fecha": "2026-12-01",
    "fechaLabel": "01 DIC 2026",
