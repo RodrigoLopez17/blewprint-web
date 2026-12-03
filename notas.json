@@ -1,6 +1,158 @@
 {
- "actualizado": "02 dic 2026, 05:36 (hora de Mérida)",
+ "actualizado": "03 dic 2026, 05:35 (hora de Mérida)",
  "ediciones": [
+  {
+   "fecha": "2026-12-03",
+   "fechaLabel": "03 DIC 2026",
+   "notas": [
+    {
+     "kicker": "Negocios · México",
+     "titular": "Volvo abre en Nuevo León su fábrica más grande del mundo",
+     "titularCorto": "Volvo abre su mayor fábrica en N. L.",
+     "bajada": "Grupo Volvo inaugura hoy su planta de Ciénega de Flores, con una inversión de alrededor de US$1,000 millones, para Volvo Trucks y Mack Trucks. Según Suecia, ya atrajo a unas 20 pymes proveedoras a la región.",
+     "fuente": "El Economista",
+     "url": "https://www.eleconomista.com.mx/empresas/volvo-consolida-inversion-1-000-millones-dolares-20261203-847094.html",
+     "dato": {
+      "cifra": "US$1,000M",
+      "contexto": "Inversión en la planta de Ciénega de Flores, N. L."
+     }
+    },
+    {
+     "kicker": "Tecnología · Internacional",
+     "titular": "La NSA alerta que la IA pone en riesgo el cifrado y Bitcoin se hunde",
+     "titularCorto": "La NSA alerta por el cifrado; Bitcoin cae",
+     "bajada": "La NSA pidió migrar de inmediato a criptografía poscuántica tras hallazgos reportados por laboratorios de IA; aclara que no es una amenaza inmediata. Bitcoin cayó cerca de 10%, a US$53,674, su mínimo en más de 2 años.",
+     "fuente": "Axios",
+     "url": "https://www.axios.com/2026/12/02/nsa-ai-encryption-upgrade-warning",
+     "dato": {
+      "cifra": "US$53,674",
+      "contexto": "Precio de Bitcoin hacia las 4:12 a. m. de hoy (Mérida)"
+     }
+    },
+    {
+     "kicker": "Negocios · México",
+     "titular": "EE. UU. ve en el G20 la oportunidad de un acuerdo provisional con México",
+     "titularCorto": "Acuerdo provisional con EE. UU. en el G20",
+     "bajada": "Jamieson Greer dijo que la cumbre del G20 en Florida es una oportunidad para cerrar acuerdos provisionales con México y Canadá. Si se firma, definiría el arancel real para autos y acero en 2027.",
+     "fuente": "Bloomberg Línea",
+     "url": "https://www.bloomberglinea.com/latinoamerica/mexico/cumbre-del-g20-ofrece-una-oportunidad-para-alcanzar-acuerdos-provisionales-con-mexico-y-mexico-greer/"
+    },
+    {
+     "kicker": "Administración · México",
+     "titular": "El Senado pospone la reforma a los seguros de gastos médicos",
+     "titularCorto": "Senado frena la reforma de seguros",
+     "bajada": "El Senado sacó la reforma de su orden del día y Sheinbaum pidió escuchar a la AMIS. El CCE advierte que, sin cambios, las primas subirían más de 50% y 2.3 millones de asegurados perderían su póliza.",
+     "fuente": "El Universal",
+     "url": "https://www.eluniversal.com.mx/nacion/senado-pospone-votacion-a-reforma-que-regula-seguros-de-gastos-medicos-sheinbaum-pide-escuchar-a-aseguradoras/",
+     "dato": {
+      "cifra": "+50%",
+      "contexto": "Alza de primas que prevé el CCE si la reforma no cambia"
+     }
+    },
+    {
+     "kicker": "Negocios · Internacional",
+     "titular": "Muere Warren Buffett a los 96 años",
+     "titularCorto": "Muere Warren Buffett a los 96 años",
+     "bajada": "Berkshire Hathaway anunció que su presidente emérito murió el 1 de diciembre. Ya había dejado la dirección general en 2025 y la presidencia del consejo en septiembre; hoy Greg Abel es el CEO.",
+     "fuente": "Berkshire Hathaway",
+     "url": "https://www.berkshirehathaway.com/dec0126.pdf"
+    },
+    {
+     "kicker": "Tecnología · México",
+     "titular": "El IIF sube el PIB de México por la IA, pero la energía le pone techo",
+     "titularCorto": "La IA empuja a México; la energía frena",
+     "bajada": "El IIF elevó su pronóstico de PIB a 2.1% para 2026 y 1.8% para 2027. Las exportaciones crecieron 30.3% de enero a octubre, pero advierte que buena parte es ensamble y que la red eléctrica puede frenar proyectos.",
+     "fuente": "El Economista",
+     "url": "https://www.eleconomista.com.mx/economia/auge-exportaciones-ia-impulsa-crecimiento-mexico-energia-limita-potencial-iif-20261202-847071.html",
+     "dato": {
+      "cifra": "2.1%",
+      "contexto": "Pronóstico de PIB 2026 del IIF (antes 0.8%)"
+     }
+    },
+    {
+     "kicker": "Negocios · México",
+     "titular": "Slim separa Inbursa: nace INCA con unos $45,000 millones en activos",
+     "titularCorto": "Slim separa Inbursa y nace INCA",
+     "bajada": "La escisión parcial de Grupo Financiero Inbursa surtió efectos el 2 de diciembre. Los accionistas recibirán 1 acción de INCA por cada 3 de Inbursa; quien no presente la certificación recibirá efectivo.",
+     "fuente": "El Imparcial",
+     "url": "https://www.elimparcial.com/dinero/2026/12/02/carlos-slim-divide-inbursa-y-crea-inca-con-unos-45000-millones-de-pesos-en-activos-no-financieros-separando-el-negocio-bancario-de-las-inversiones-en-energia-infraestructura-y-salud-para-dar-una-accion-nueva-por-cada-tres-titulos/",
+     "dato": {
+      "cifra": "45,000 mdp",
+      "contexto": "Activos no financieros que pasan a INCA"
+     }
+    },
+    {
+     "kicker": "Tecnología · Internacional",
+     "titular": "Salesforce supera estimaciones, pero cae 10% por su pronóstico",
+     "titularCorto": "Salesforce cae 10% por su pronóstico",
+     "bajada": "Salesforce reportó ingresos de US$11,630 millones (+13%) en el 3T fiscal, pero pronostica para el 4T menos de lo que esperaba el mercado. La acción caía más de 10% en el premercado y acumula -27% en el año.",
+     "fuente": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/02/salesforce-crm-q3-earnings-report-2027.html",
+     "dato": {
+      "cifra": "US$11,630M",
+      "contexto": "Ingresos del 3T fiscal (+13%)"
+     }
+    },
+    {
+     "kicker": "Tecnología · Internacional",
+     "titular": "Jensen Huang comparece hoy en el Senado de EE. UU.; Nvidia cayó 3%",
+     "titularCorto": "Huang comparece hoy en el Senado",
+     "bajada": "Huang declara a las 9:00 (hora de Mérida) en la audiencia sobre controles de exportación. En su testimonio dice que Nvidia no vendió chips restringidos a clientes que creyera que los desviarían a China.",
+     "fuente": "Senado de EE. UU.",
+     "url": "https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls",
+     "dato": {
+      "cifra": "US$151.72",
+      "contexto": "Cierre de Nvidia ayer (-3%)"
+     }
+    },
+    {
+     "kicker": "Tecnología · Internacional",
+     "titular": "OpenAI lleva su agente Dots a ChatGPT Plus",
+     "titularCorto": "OpenAI abre su agente Dots a Plus",
+     "bajada": "Los suscriptores de ChatGPT Plus ya tienen a Dots, un agente con computadora virtual y más de 10,000 plug-ins. Según OpenAI, ChatGPT suma 1,200 millones de usuarios activos semanales.",
+     "fuente": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/",
+     "dato": {
+      "cifra": "1,200M",
+      "contexto": "Usuarios activos semanales de ChatGPT"
+     }
+    },
+    {
+     "kicker": "Tecnología · México",
+     "titular": "Promtel toma los satélites del gobierno con una posición orbital en riesgo",
+     "titularCorto": "Promtel toma los satélites Mexsat",
+     "bajada": "Desde el 2 de diciembre Promtel opera el Sistema Satelital Mexicano. México tiene hasta el 25 de marzo de 2027 para volver a ocupar la posición orbital 113° Oeste, sin partida extraordinaria para el satélite.",
+     "fuente": "El Economista",
+     "url": "https://www.eleconomista.com.mx/empresas/promtel-asume-negocio-satelital-gobierno-posicion-orbital-mexico-riesgo-20261201-846782.html",
+     "dato": {
+      "cifra": "113° Oeste",
+      "contexto": "Posición orbital que México debe volver a ocupar"
+     }
+    },
+    {
+     "kicker": "Negocios · Internacional",
+     "titular": "Wall Street, dividido: bonos arriba de 5% y una Fed que se alista a subir",
+     "titularCorto": "Bonos arriba de 5% y una Fed alcista",
+     "bajada": "El bono a 10 años llegó a 5.066% y CME FedWatch da 96.1% de probabilidad a un alza de 25 pb la próxima semana. ADP reportó 76,000 empleos privados en noviembre, por debajo de lo esperado.",
+     "fuente": "Sharecast",
+     "url": "https://www.sharecast.com/news/market-report-us-close/wall-street-nyse-dow-jones-nasdaq-stocks-equities--24357450.html",
+     "dato": {
+      "cifra": "96.1%",
+      "contexto": "Probabilidad de alza de 25 pb de la Fed (CME FedWatch)"
+     }
+    }
+   ],
+   "radar": [
+    {
+     "titular": "Salario mínimo 2027, aún sin anuncio",
+     "detalle": "La Conasami sigue en sesión permanente y su titular habla de un aumento de 10% a 15%."
+    },
+    {
+     "titular": "El IPC de la BMV, en máximo histórico",
+     "detalle": "Marcó 72,078.39 puntos, su máximo número 17 del año; el peso cerró en 19.53 por dólar."
+    }
+   ]
+  },
   {
    "fecha": "2026-12-02",
    "fechaLabel": "02 DIC 2026",
