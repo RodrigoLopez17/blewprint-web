@@ -1,6 +1,166 @@
 {
- "actualizado": "03 dic 2026, 05:35 (hora de Mérida)",
+ "actualizado": "04 dic 2026, 05:36 (hora de Mérida)",
  "ediciones": [
+  {
+   "fecha": "2026-12-04",
+   "fechaLabel": "04 DIC 2026",
+   "notas": [
+    {
+     "kicker": "Negocios · México",
+     "titular": "Nestlé sube de 43 a 53 pesos el kilo de café tras protestas en Chiapas",
+     "titularCorto": "Nestlé paga 53 pesos por kilo de café",
+     "bajada": "Tras días de protestas de caficultores, Nestlé y el Gobierno federal acordaron subir el pago 23.3% para la cosecha 2026-2027. Una mesa tripartita buscará un precio que no dependa solo de las bolsas internacionales.",
+     "fuente": "Expansión",
+     "url": "https://expansion.mx/empresas/2026/12/03/nestle-cede-caficultores-chiapas-sube-kilo-de-cafe",
+     "dato": {
+      "cifra": "+23.3%",
+      "contexto": "Alza por kilo; productores estiman 600 mdp más para la región"
+     }
+    },
+    {
+     "kicker": "Negocios · México",
+     "titular": "BP vende su negocio de gasolineras en México a HR Sol",
+     "titularCorto": "BP vende sus 222 gasolineras en México",
+     "bajada": "La venta incluye red propia, arrendada, concesionarios y venta mayorista, y aún requiere aprobaciones regulatorias. BP conserva exploración, producción y gas natural industrial: sale la marca de las bombas, no la empresa.",
+     "fuente": "Expansión",
+     "url": "https://expansion.mx/empresas/2026/12/03/bp-vende-negocio-de-gasolineras-en-mexico",
+     "dato": {
+      "cifra": "222",
+      "contexto": "Estaciones con imagen BP, según PetroIntelligence"
+     }
+    },
+    {
+     "kicker": "Tecnología · México",
+     "titular": "Google Cloud: la IA podría aportar hasta 5.6% del PIB de México",
+     "titularCorto": "La IA podría aportar hasta 5.6% del PIB",
+     "bajada": "Un estudio de Foresight citado por Google Cloud estima entre US$54,000 y US$102,000 millones a 30 años. Hoy 40% de las empresas usa IA, pero solo 13% la integra a gran escala: ahí está la brecha.",
+     "fuente": "Expansión",
+     "url": "https://expansion.mx/tecnologia/2026/12/03/google-cloud-negocio-ia-mexico-aportara-5-6-pib",
+     "dato": {
+      "cifra": "13%",
+      "contexto": "Empresas que integran la IA a gran escala; 40% ya la usa"
+     }
+    },
+    {
+     "kicker": "Tecnología · Internacional",
+     "titular": "Jensen Huang admite ante el Senado contrabando de chips de Nvidia a China",
+     "titularCorto": "Huang admite contrabando de chips a China",
+     "bajada": "El CEO de Nvidia dijo que ocurre más adelante en la cadena y que la empresa no desvía chips. El comité citaría a la junta de Nvidia y Howard Lutnick tiene comparecencia prevista el 17 de diciembre.",
+     "fuente": "BBC Mundo",
+     "url": "https://www.bbc.com/mundo/articles/cmn4k27e0322o",
+     "dato": {
+      "cifra": "-0.76%",
+      "contexto": "Cierre de la acción de Nvidia tras la audiencia"
+     }
+    },
+    {
+     "kicker": "Tecnología · Internacional",
+     "titular": "Cognition levanta más de US$3,000 millones y ya vale US$78,000 millones",
+     "titularCorto": "Cognition, del agente Devin, vale US$78,000M",
+     "bajada": "La creadora del agente Devin subió su valuación más de 60% desde septiembre y su revenue run-rate pasó de casi US$900 a más de US$1,400 millones. El dinero sigue fluyendo a los agentes que programan.",
+     "fuente": "Reuters",
+     "url": "https://www.investing.com/news/stock-market-news/ai-startup-cognition-valued-at-78-billion-in-3-billion-funding-round-5065329",
+     "dato": {
+      "cifra": "US$78,000M",
+      "contexto": "Valuación; en septiembre era de US$48,000 millones"
+     }
+    },
+    {
+     "kicker": "Negocios · Internacional",
+     "titular": "El petróleo cae 2.5% pese a la tensión en el Golfo; reserva de EE.UU. en mínimo",
+     "titularCorto": "Petróleo cae 2.5% pese a tensión en Ormuz",
+     "bajada": "El Brent cerró en US$92.94 y el WTI en US$84.36 por mayores inventarios y producción récord de EE.UU. Para México, crudo más barato presiona ingresos petroleros y al peso, pero alivia costos de combustibles.",
+     "fuente": "Reuters",
+     "url": "https://www.investing.com/news/commodities-news/oil-rises-for-a-third-day-as-gulf-shipping-attacks-increase-supply-worries-5063084",
+     "dato": {
+      "cifra": "US$92.94",
+      "contexto": "Cierre del Brent, -US$2.39 en la jornada del 3 de diciembre"
+     }
+    },
+    {
+     "kicker": "Administración · México",
+     "titular": "Sener apuesta a 41 normas para ahorrar 306 petajoules de energía hacia 2030",
+     "titularCorto": "Sener: 41 normas para ahorrar energía",
+     "bajada": "El programa de eficiencia energética 2026-2030 busca ahorrar cerca de 8% del consumo final de 2024. Ya hay 8 normas publicadas y vendrían 33 más entre 2027 y 2029, con impacto en fabricantes e importadores.",
+     "fuente": "La Razón",
+     "url": "https://www.razon.com.mx/negocios/2026/12/03/sener-apuesta-a-41-normas-para-ahorro-de-energia-de-8/",
+     "dato": {
+      "cifra": "306 PJ",
+      "contexto": "Ahorro previsto hacia 2030, cerca de 8% del consumo final de 2024"
+     }
+    },
+    {
+     "kicker": "Tecnología · México",
+     "titular": "YO Mobile evita su salida de México y migra de AT&T a la red de Altán",
+     "titularCorto": "YO Mobile se queda: pasa de AT&T a Altán",
+     "bajada": "El operador virtual iba a dejar de operar el 31 de diciembre al vencer su contrato con AT&T; cerró un acuerdo de último momento con Altán vía Addinteli. Aún no da fecha de migración ni condiciones.",
+     "fuente": "Expansión",
+     "url": "https://expansion.mx/empresas/2026/12/03/yo-mobile-frena-salida-mexico-fin-att-por-altan",
+     "dato": {
+      "cifra": "127,410",
+      "contexto": "Suscriptores en 2024, último dato público"
+     }
+    },
+    {
+     "kicker": "Administración · México",
+     "titular": "Las alertas por celular avisarán también de huracanes, tsunamis y lluvias",
+     "titularCorto": "Alerta en el celular, ahora para huracanes",
+     "bajada": "Los avisos llegan sin internet, saldo ni apps por difusión celular en Android, iOS y HarmonyOS. La parte de huracanes ya está lista para la temporada 2027; la primera prueba sonora nacional será el 19 de marzo de 2027.",
+     "fuente": "El País",
+     "url": "https://elpais.com/mexico/2026-12-03/los-celulares-de-mexico-ahora-avisaran-tambien-de-huracanes-tsunamis-y-lluvias-severas.html"
+    },
+    {
+     "kicker": "Tecnología · Internacional",
+     "titular": "Amazon contrata 120 lanzamientos con Blue Origin para sus satélites Leo",
+     "titularCorto": "Amazon: 120 lanzamientos con Blue Origin",
+     "bajada": "Los cohetes New Glenn podrán llevar más de 5,000 satélites de segunda generación a partir de 2029, y con ello Amazon duplica su capacidad contratada. Hoy tiene más de 400 satélites en órbita.",
+     "fuente": "Amazon",
+     "url": "https://www.aboutamazon.com/news/amazon-leo/amazon-leo-blue-origin-launch-deal",
+     "dato": {
+      "cifra": "120",
+      "contexto": "Lanzamientos adicionales de New Glenn a partir de 2029"
+     }
+    },
+    {
+     "kicker": "Negocios · Internacional",
+     "titular": "Wall Street: el Dow corta racha de 7 alzas; Micron y AMD suben",
+     "titularCorto": "Dow corta racha; ciberseguridad sube",
+     "bajada": "El Dow bajó 0.20% y el Nasdaq subió 0.34%; bancos cayeron por el temor a que la IA debilite el cifrado y Palo Alto subió 14%. En México, el S&P/BMV IPC cayó 0.48%.",
+     "fuente": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/02/stock-market-today-live-updates.html",
+     "dato": {
+      "cifra": "+14%",
+      "contexto": "Alza de Palo Alto; la ciberseguridad lideró la sesión"
+     }
+    },
+    {
+     "kicker": "Negocios · Internacional",
+     "titular": "Trump firma la ley de permisos para acelerar energía e infraestructura",
+     "titularCorto": "Trump firma ley para acelerar permisos",
+     "bajada": "La ley fija una meta de dos años para revisiones ambientales mayores y exige que los grandes centros de datos paguen más de las mejoras de red que requieren. Críticos dicen que debilita protecciones ambientales.",
+     "fuente": "Reuters",
+     "url": "https://www.investing.com/news/commodities-news/trump-signs-energy-and-infrastructure-permitting-bill-into-law-5065327"
+    }
+   ],
+   "radar": [
+    {
+     "titular": "Salario mínimo 2027, aún sin anuncio",
+     "detalle": "Conasami habla de 10-11%, empresarios de 6% y sindicatos de 15%; debe publicarse en el DOF antes del 31 dic."
+    },
+    {
+     "titular": "Hoy, empleo de EE.UU. de noviembre",
+     "detalle": "Se esperan unas 90,000 plazas, antes de la Fed del 9 dic."
+    },
+    {
+     "titular": "Optimismo por acuerdo arancelario con EE.UU.",
+     "detalle": "Sheinbaum lo ve \"esta semana o la próxima\" y descarta ceder soberanía energética."
+    },
+    {
+     "titular": "La regulación de la IA, hasta 2027",
+     "detalle": "Sheinbaum adelantó que ese año iniciarán las conversaciones."
+    }
+   ]
+  },
   {
    "fecha": "2026-12-03",
    "fechaLabel": "03 DIC 2026",
