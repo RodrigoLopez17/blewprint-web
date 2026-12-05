@@ -1,6 +1,170 @@
 {
- "actualizado": "04 dic 2026, 05:36 (hora de Mérida)",
+ "actualizado": "05 dic 2026, 05:36 (hora de Mérida)",
  "ediciones": [
+  {
+   "fecha": "2026-12-05",
+   "fechaLabel": "05 DIC 2026",
+   "notas": [
+    {
+     "kicker": "Negocios · México",
+     "titular": "La OCDE sube a 2% el crecimiento de México, pero ve la inversión frenada",
+     "titularCorto": "OCDE: México crecerá 2% en 2026",
+     "bajada": "La OCDE subió su pronóstico para México de 1.5% a 2% en 2026 y de 1.8% a 2% en 2027. El motor es la demanda interna y la obra pública; la inversión privada sigue limitada por la incertidumbre del T-MEC.",
+     "dato": {
+      "cifra": "2%",
+      "contexto": "Crecimiento previsto para 2026, 2027 y 2028 (antes 1.5% en 2026)"
+     },
+     "fuente": "Bloomberg Línea",
+     "url": "https://www.bloomberglinea.com/latinoamerica/mexico/t-mec-y-tasas-de-banxico-lo-que-advierte-la-ocde-tras-subir-a-2-prevision-de-crecimiento-para-mexico/"
+    },
+    {
+     "kicker": "Negocios · México",
+     "titular": "La inversión en México sube 7.8% anual en septiembre, con maquinaria al frente",
+     "titularCorto": "Inversión fija: +7.8% anual",
+     "bajada": "Según el INEGI, la inversión fija bruta subió 1.1% mensual y 7.8% anual en septiembre; maquinaria y equipo creció 3.8% en el mes. Es la base de la capacidad productiva de 2027.",
+     "dato": {
+      "cifra": "+7.8%",
+      "contexto": "Inversión fija bruta anual en septiembre (INEGI)"
+     },
+     "fuente": "INEGI",
+     "url": "https://www.inegi.org.mx/contenidos/saladeprensa/boletines/2026/ifb/imfbcf2026_12.pdf"
+    },
+    {
+     "kicker": "Tecnología · México",
+     "titular": "Efectivo en gasolineras y casetas: solo 6.9% de los pagos con tarjeta ocurre ahí",
+     "titularCorto": "Gasolineras y casetas sin efectivo, en 2027",
+     "bajada": "Datos de Banxico citados por La Jornada muestran el tamaño del reto digital. Hacienda y la ATDT aclararon que el efectivo no desaparece el 18 de diciembre: la transición será gradual durante 2027.",
+     "dato": {
+      "cifra": "6.9%",
+      "contexto": "De las operaciones con tarjeta se hace en gasolineras y casetas"
+     },
+     "fuente": "La Jornada",
+     "url": "https://www.jornada.com.mx/2026/12/04/economia/022n1eco"
+    },
+    {
+     "kicker": "Negocios · México",
+     "titular": "Mercado Libre va por 500 fabricantes del norte para venderlos en línea",
+     "titularCorto": "Mercado Libre busca 500 fabricantes",
+     "bajada": "Su programa Polos de Desarrollo llega a Coahuila, Durango y Nuevo León para sumar fabricantes de moda, calzado y accesorios. El comercio electrónico minorista sumó 941,000 millones de pesos en 2025, según AMVO.",
+     "dato": {
+      "cifra": "500",
+      "contexto": "Fabricantes de moda, calzado y accesorios que busca sumar"
+     },
+     "fuente": "Alto Nivel",
+     "url": "https://www.altonivel.com.mx/mercado-libre-polos-desarrollo-norte-mexico-industria/"
+    },
+    {
+     "kicker": "Administración · México",
+     "titular": "Nueva Política Aeronáutica 2026-2040 regula por primera vez los drones",
+     "titularCorto": "México actualiza su política aeronáutica",
+     "bajada": "La SICT publicó en el DOF la primera actualización en más de 25 años: 6 ejes, 22 objetivos y 51 estrategias. La AFAC tendrá en 2027 su presupuesto más alto, 1,400 millones de pesos.",
+     "dato": {
+      "cifra": "1,400 mdp",
+      "contexto": "Presupuesto 2027 de la AFAC, el más alto de su historia"
+     },
+     "fuente": "AFAC / gob.mx",
+     "url": "https://www.gob.mx/afac/articulos/presenta-sict-politica-aeronautica-mexicana-2026-2040-442303"
+    },
+    {
+     "kicker": "Negocios · México",
+     "titular": "Sheinbaum confirma licitaciones de plantas eléctricas mixtas para 2027",
+     "titularCorto": "Plantas mixtas: obra desde enero",
+     "bajada": "Las plantas de generación mixta tendrán 54% de participación pública y 46% privada, y las obras seguirían en enero. La Sener prevé 140 centrales en construcción en 2027, con más de 28,000 MW.",
+     "dato": {
+      "cifra": "28,000 MW",
+      "contexto": "Capacidad de las 140 centrales en construcción en 2027 (Sener)"
+     },
+     "fuente": "Presidencia",
+     "url": "https://www.gob.mx/presidencia/articulos/version-estenografica-conferencia-de-prensa-de-la-presidenta-claudia-sheinbaum-pardo-del-04-de-diciembre-de-2026"
+    },
+    {
+     "kicker": "Negocios · Internacional",
+     "titular": "EE.UU. pierde 6,000 empleos en noviembre y el peso cierra en 19.80",
+     "titularCorto": "EE.UU. pierde 6,000 empleos",
+     "bajada": "La nómina no agrícola cayó cuando se esperaban unas 85,000 a 90,000 plazas nuevas. Aun así, el mercado espera que la Fed suba 25 pb el 9 de diciembre, mala combinación para el peso y el crédito.",
+     "dato": {
+      "cifra": "-6,000",
+      "contexto": "Empleos en noviembre; se esperaban +85,000 a 90,000"
+     },
+     "fuente": "BLS",
+     "url": "https://www.bls.gov/news.release/empsit.nr0.htm"
+    },
+    {
+     "kicker": "Tecnología · Internacional",
+     "titular": "Nvidia retrasa su reporte a la SEC y el Nasdaq cae 2.4%",
+     "titularCorto": "Nvidia se retrasa; el Nasdaq cae 2.4%",
+     "bajada": "Nvidia no entregó a tiempo su 10-Q por primera vez desde 2006 y reconoció debilidades materiales en su control financiero. El WSJ reportó que OpenAI va casi 20% abajo de su objetivo interno de ingresos.",
+     "dato": {
+      "cifra": "-7.8%",
+      "contexto": "Caída de la acción de Nvidia el 4 de diciembre"
+     },
+     "fuente": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/04/nvidia-says-quarterly-earnings-filing-will-be-delayed.html"
+    },
+    {
+     "kicker": "Tecnología · Internacional",
+     "titular": "Samsung negocia su compra más grande: Modexus, por unos US$15,000 millones",
+     "titularCorto": "Samsung, cerca de comprar Modexus",
+     "bajada": "Según Bloomberg, Samsung está en etapa final para comprar al fabricante de enfriamiento para data centers; no es definitivo. Superaría la compra de Harman y confirma que el dinero de la IA va a infraestructura física.",
+     "dato": {
+      "cifra": "US$15B",
+      "contexto": "Monto reportado por Bloomberg; el anuncio aún no es oficial"
+     },
+     "fuente": "Seoul Economic Daily",
+     "url": "https://en.sedaily.com/world/2026/12/05/samsung-in-talks-for-15-billion-us-data-center-cooling-deal"
+    },
+    {
+     "kicker": "Tecnología · Internacional",
+     "titular": "Bruselas prepara las primeras investigaciones del AI Act a OpenAI y Anthropic",
+     "titularCorto": "UE prepara investigar a OpenAI y Anthropic",
+     "bajada": "Según Bloomberg, la Comisión Europea alista procedimientos formales por incidentes con agentes de IA; por ahora solo envió solicitudes de información. Las multas podrían llegar a 3% de las ventas anuales.",
+     "dato": {
+      "cifra": "3%",
+      "contexto": "Multa máxima posible sobre las ventas anuales bajo el AI Act"
+     },
+     "fuente": "Bloomberg vía Mint",
+     "url": "https://www.livemint.com/companies/anthropic-openai-face-formal-eu-probes-over-ai-agent-escapes-11796409049280.html"
+    },
+    {
+     "kicker": "Tecnología · Internacional",
+     "titular": "La UE acusa a Meta de no frenar anuncios fraudulentos en Facebook e Instagram",
+     "titularCorto": "UE acusa a Meta por anuncios fraudulentos",
+     "bajada": "La Comisión Europea concluyó de forma preliminar que Meta violó la Ley de Servicios Digitales. Si se confirma, la multa puede llegar a 6% de su facturación mundial anual.",
+     "dato": {
+      "cifra": "6%",
+      "contexto": "Multa máxima posible sobre su facturación mundial anual"
+     },
+     "fuente": "Comisión Europea",
+     "url": "https://ec.europa.eu/commission/presscorner/api/files/document/print/en/ip_26_2670/IP_26_2670_EN.pdf"
+    },
+    {
+     "kicker": "Tecnología · Internacional",
+     "titular": "F5 compra Zenity por unos US$700 millones para vigilar agentes de IA",
+     "titularCorto": "F5 compra Zenity por US$700 millones",
+     "bajada": "Zenity vigila qué hace y a qué accede cada agente de IA de una empresa. F5 subió su previsión de crecimiento de ingresos a 9-10%; el cierre se espera entre enero y marzo de 2027.",
+     "dato": {
+      "cifra": "US$700M",
+      "contexto": "Precio de compra, más acciones de retención"
+     },
+     "fuente": "GeekWire",
+     "url": "https://www.geekwire.com/2026/seattles-f5-to-buy-ai-agent-security-startup-zenity-for-700m-as-it-raises-revenue-outlook/"
+    }
+   ],
+   "radar": [
+    {
+     "titular": "Salario mínimo 2027, aún sin anuncio",
+     "detalle": "Conasami habla de 10-11%, sindicatos piden 15% y empresarios, un dígito; debe salir en el DOF a más tardar el 31."
+    },
+    {
+     "titular": "Acuerdo arancelario MX-EE.UU., sin cifras",
+     "detalle": "Sheinbaum repitió que será bilateral y aparte del T-MEC."
+    },
+    {
+     "titular": "Colocación de Hacienda: 35,000 mdp",
+     "detalle": "Algunos medios reportaron 350,000 millones; la demanda fue de 2.48 veces."
+    }
+   ]
+  },
   {
    "fecha": "2026-12-04",
    "fechaLabel": "04 DIC 2026",
