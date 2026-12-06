@@ -1,6 +1,166 @@
 {
- "actualizado": "05 dic 2026, 05:36 (hora de Mérida)",
+ "actualizado": "06 dic 2026, 05:36 (hora de Mérida)",
  "ediciones": [
+  {
+   "fecha": "2026-12-06",
+   "fechaLabel": "06 DIC 2026",
+   "notas": [
+    {
+     "kicker": "Negocios · México",
+     "titular": "Pemex exportará 32% menos petróleo en 2027, el mayor recorte desde 1975",
+     "titularCorto": "Pemex recorta 32% sus exportaciones",
+     "bajada": "Pemex proyecta exportar 322,000 barriles diarios en 2027 y producir 1.681 millones, debajo de la meta de 1.8. El crudo se queda a refinar: unos US$2,000 millones al año que el Estado deja de recibir, según Labardini.",
+     "dato": {
+      "cifra": "-32%",
+      "contexto": "Exportación prevista para 2027: 322,000 barriles diarios"
+     },
+     "fuente": "Petróleo & Energía",
+     "url": "https://petroleoenergia.com/industrias/oil-gas/pemex-preve-reducir-32-sus-exportaciones-de-petroleo-en-2027-produccion-tambien-quedaria-por-debajo-de-la-meta/"
+    },
+    {
+     "kicker": "Negocios · México",
+     "titular": "Analistas suben el PIB por quinto mes, pero la mitad duda si invertir",
+     "titularCorto": "PIB al alza, inversión en duda",
+     "bajada": "En la encuesta de Banxico, el pronóstico del PIB 2026 sube a 1.90% y el de 2027 a 1.96%. Solo 21% cree que es buen momento para invertir y 50% no tiene postura: los números mejoran más rápido que la confianza.",
+     "dato": {
+      "cifra": "1.90%",
+      "contexto": "PIB 2026 esperado por analistas; quinta alza seguida"
+     },
+     "fuente": "El Economista",
+     "url": "https://www.eleconomista.com.mx/economia/especialistas-elevan-quinto-mes-hilo-pronostico-pib-mexico-20261201-846738.html"
+    },
+    {
+     "kicker": "Tecnología · México",
+     "titular": "Bitso dice mover ~15% de las remesas de EE.UU. a México y va por la Bolsa",
+     "titularCorto": "Bitso: 15% de las remesas, según Bitso",
+     "bajada": "Bitso reporta más de 10 millones de usuarios y más de US$150,000 millones anualizados en pagos de Bitso Business. Nació cripto y hoy compite en remesas, pagos e inversión; las cifras son de la propia empresa.",
+     "dato": {
+      "cifra": "~15%",
+      "contexto": "De las remesas EE.UU.-México, ene-ago (cifra de Bitso)"
+     },
+     "fuente": "CriptoTendencia",
+     "url": "https://criptotendencia.com/2026/12/05/bitso-cierra-2026-con-150-000-millones-de-dolares-en-pagos-y-apunta-a-liderar-el-spei/"
+    },
+    {
+     "kicker": "Tecnología · México",
+     "titular": "ChatGPT crece 30% en México, pero solo 15% de las empresas usa agentes de IA",
+     "titularCorto": "IA: mucho chatbot, pocos agentes",
+     "bajada": "Los usuarios semanales de ChatGPT en México crecieron 30% en un año. Según el Banco Mundial, 1 de cada 3 empresas usa chatbots, pero solo 15% usa agentes, contra 42% en EE.UU.: la brecha está en integrar la IA.",
+     "dato": {
+      "cifra": "15%",
+      "contexto": "Empresas mexicanas que usan agentes de IA (42% en EE.UU.)"
+     },
+     "fuente": "Forbes México",
+     "url": "https://forbes.com.mx/exclusiva-mexico-es-prioridad-para-openai-asegura-greg-brockman/"
+    },
+    {
+     "kicker": "Administración · México",
+     "titular": "Sheinbaum: el acuerdo con EE.UU. será solo de aranceles y aparte del T-MEC",
+     "titularCorto": "Acuerdo con EE.UU.: solo aranceles",
+     "bajada": "México negocia un acuerdo bilateral sobre los aranceles de la Sección 232, en paralelo al T-MEC. Sheinbaum viaja el 13 de diciembre al G20 en Florida; hoy siguen los aranceles de 25% a autos y 50% a acero y aluminio.",
+     "dato": {
+      "cifra": "50%",
+      "contexto": "Arancel vigente a acero, aluminio y cobre; 25% a autos"
+     },
+     "fuente": "SIPSE",
+     "url": "https://sipse.com/mexico/mexico-busca-acuerdo-bilateral-con-ee-uu-para-frenar-aranceles-fuera-del-t-mec-518585.html"
+    },
+    {
+     "kicker": "Administración · México",
+     "titular": "La FGR investiga al FBI por la captura de \"El Mayo\" Zambada",
+     "titularCorto": "FGR investiga al FBI",
+     "bajada": "La fiscal Ernestina Godoy confirmó una investigación por la presunta intervención directa del FBI en el traslado de Zambada a EE.UU. Abre un frente de soberanía una semana antes de la reunión clave sobre aranceles.",
+     "fuente": "El Popular",
+     "url": "https://elpopular.mx/secciones/seguridad/2026/12/05/fgr-investiga-al-fbi-tras-admitir-operativo-contra-el-mayo-zambada"
+    },
+    {
+     "kicker": "Tecnología · Internacional",
+     "titular": "OpenAI dice que su IA refutó la conjetura de Poincaré suave en 4 dimensiones",
+     "titularCorto": "OpenAI y la conjetura de Poincaré",
+     "bajada": "OpenAI publicó seis manuscritos, el principal de 177 páginas, donde afirma que un modelo interno construyó esferas exóticas de cuatro dimensiones. Aún no hay revisión de pares; si se confirma, sería una IA que descubre.",
+     "dato": {
+      "cifra": "177",
+      "contexto": "Páginas del manuscrito principal, firmado solo \"OpenAI\""
+     },
+     "fuente": "MLQ.ai",
+     "url": "https://mlq.ai/news/openai-posts-a-claimed-disproof-of-the-smooth-4d-poincare-conjecture/"
+    },
+    {
+     "kicker": "Tecnología · Internacional",
+     "titular": "OpenAI pone los ingresos como su \"estrella del norte\" y castigan a sus socios",
+     "titularCorto": "OpenAI cambia usuarios por ingresos",
+     "bajada": "Según Bloomberg, Greg Brockman pidió medir ingresos y no usuarios, y planear a 6 meses. El 4 de diciembre Oracle cayó 9.5%, CoreWeave 12.2% y Nebius 11.5%: el contagio llegó a quienes le construyen data centers.",
+     "dato": {
+      "cifra": "-9.5%",
+      "contexto": "Caída de Oracle el viernes 4 de diciembre"
+     },
+     "fuente": "The Next Web / Bloomberg",
+     "url": "https://thenextweb.com/news/openai-brockman-memo-revenue-north-star-ipo"
+    },
+    {
+     "kicker": "Tecnología · Internacional",
+     "titular": "Chrome dejará de confiar en certificados P-256 el 15 de marzo de 2027",
+     "titularCorto": "Chrome dirá adiós a los certificados P-256",
+     "bajada": "Chrome mostrará una advertencia de página completa en sitios con CA que usen ECDSA P-256. Se estima que 27.5% de los certificados TLS de noviembre se firmaron así: las empresas tienen ~3 meses para revisar.",
+     "dato": {
+      "cifra": "27.5%",
+      "contexto": "Certificados TLS de noviembre firmados por CA con P-256"
+     },
+     "fuente": "Ars Technica",
+     "url": "https://arstechnica.com/security/2026/12/chrome-will-stop-trusting-popular-https-certificates-in-march/"
+    },
+    {
+     "kicker": "Negocios · Internacional",
+     "titular": "Skydance prepara despidos masivos para ahorrar más de US$6,000 millones",
+     "titularCorto": "Skydance alista despidos masivos",
+     "bajada": "Dos meses después de su fusión de US$111,000 millones, Skydance alista recortes a inicios de 2027. Un estimado habla de hasta 8,000 empleos, que la empresa disputa; la acción cayó más de 30% desde el 6 de octubre.",
+     "dato": {
+      "cifra": "8,000",
+      "contexto": "Empleos en riesgo según un estimado (la empresa lo disputa)"
+     },
+     "fuente": "Los Angeles Times",
+     "url": "https://www.latimes.com/entertainment-arts/business/story/2026-12-03/skydance-prepares-for-massive-layoffs-after-warner-bros-merger"
+    },
+    {
+     "kicker": "Negocios · Internacional",
+     "titular": "Hershey compra BUILT, la marca #2 de barras de proteína, por US$2,800 millones",
+     "titularCorto": "Hershey compra BUILT por US$2,800M",
+     "bajada": "Hershey pagará US$2,800 millones en efectivo, más hasta US$400 millones condicionados, por BUILT Brands. Con ONE y FULFIL sería líder de barras de proteína en EE.UU.: el chocolate se mueve a la comida funcional.",
+     "dato": {
+      "cifra": "US$2,800M",
+      "contexto": "En efectivo, más hasta US$400 millones condicionados"
+     },
+     "fuente": "PR Newswire / Reuters",
+     "url": "https://www.prnewswire.com/news-releases/the-hershey-company-announces-intent-to-acquire-built-brands-302956048.html"
+    },
+    {
+     "kicker": "Negocios · Internacional",
+     "titular": "India sube su tasa 50 pb a 6% y el endurecimiento monetario se vuelve global",
+     "titularCorto": "India sube su tasa a 6%",
+     "bajada": "El Banco de la Reserva de India subió por unanimidad la tasa repo de 5.5% a 6.0%, su mayor alza en más de cuatro años. Se suma a una ola de alzas que encarece el capital para emergentes como México.",
+     "dato": {
+      "cifra": "6%",
+      "contexto": "Tasa repo tras alza de 50 pb, la mayor en más de 4 años"
+     },
+     "fuente": "Business Standard",
+     "url": "https://www.business-standard.com/finance/news/rbi-mpc-december-2026-repo-rate-hike-inflation-growth-gdp-sanjay-malhotra-126120400168_1.html"
+    }
+   ],
+   "radar": [
+    {
+     "titular": "Salario mínimo 2027, aún sin anuncio",
+     "detalle": "Debe salir en el DOF a más tardar el 31 de diciembre."
+    },
+    {
+     "titular": "La Fed decide el miércoles 9",
+     "detalle": "El mercado descuenta un alza de 25 pb."
+    },
+    {
+     "titular": "Peso en 19.80 por dólar",
+     "detalle": "La aversión al riesgo del viernes presionó al tipo de cambio."
+    }
+   ]
+  },
   {
    "fecha": "2026-12-05",
    "fechaLabel": "05 DIC 2026",
