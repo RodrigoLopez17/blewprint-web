@@ -1,6 +1,170 @@
 {
- "actualizado": "06 dic 2026, 05:36 (hora de Mérida)",
+ "actualizado": "08 dic 2026, 05:35 (hora de Mérida)",
  "ediciones": [
+  {
+   "fecha": "2026-12-08",
+   "fechaLabel": "08 DIC 2026",
+   "notas": [
+    {
+     "kicker": "Negocios · México",
+     "titular": "El salario mínimo sube 10.5% en 2027 y queda en $348.12 al día",
+     "titularCorto": "Salario mínimo 2027: $348.12 diarios",
+     "bajada": "La Conasami aprobó por unanimidad pasar de $315.04 a $348.12 diarios desde el 1 de enero; en la frontera norte sube 5%. Es el costo laboral que toda pyme debe meter en su presupuesto de enero.",
+     "dato": {
+      "cifra": "+10.5%",
+      "contexto": "Alza del mínimo general; beneficia a 7.4 millones de trabajadores"
+     },
+     "fuente": "El Economista",
+     "url": "https://www.eleconomista.com.mx/capital-humano/sheinbaum-anuncia-aumento-10-5-salario-minimo-2027-cce-celebra-alcanzo-consenso-20261207-847658.html"
+    },
+    {
+     "kicker": "Negocios · México",
+     "titular": "La producción de autos cae 7.7% en noviembre y suma siete meses a la baja",
+     "titularCorto": "Autos: siete meses de caída",
+     "bajada": "El INEGI reportó 297,621 vehículos ligeros en noviembre y exportaciones 7.53% abajo. El auto es el motor de la exportación y EE.UU. se lleva el 77.1%: los aranceles 232 y el T-MEC ya se notan.",
+     "dato": {
+      "cifra": "-7.7%",
+      "contexto": "Producción de vehículos ligeros en noviembre vs. un año antes"
+     },
+     "fuente": "Forbes México",
+     "url": "https://forbes.com.mx/la-produccion-de-autos-en-mexico-cae-un-7-7-en-noviembre-y-exportaciones-un-7-5/"
+    },
+    {
+     "kicker": "Tecnología · México",
+     "titular": "Starlink obtiene permiso para probar internet satelital al celular en 14 estados",
+     "titularCorto": "Starlink prueba señal directa al celular",
+     "bajada": "Según documentos citados por WIRED y Nitro, la CRT autorizó pruebas de Direct to Cell por al menos dos años, Quintana Roo incluido. Es una prueba, no un servicio, pero presiona a las telefónicas.",
+     "dato": {
+      "cifra": "14",
+      "contexto": "Estados donde Starlink podrá probar la conexión directa al celular"
+     },
+     "fuente": "WIRED en Español",
+     "url": "https://es.wired.com/articulos/mexico-autoriza-a-starlink-probar-su-tecnologia-de-internet-satelital-en-celulares"
+    },
+    {
+     "kicker": "Tecnología · México",
+     "titular": "México abrirá en 2027 foros para regular la inteligencia artificial",
+     "titularCorto": "México alista reglas para la IA",
+     "bajada": "Sheinbaum anunció foros de especialistas y legisladores para regular la IA; aún no hay calendario ni borrador. Las reglas definirán qué pueden hacer empresas, escuelas y startups con IA.",
+     "dato": {
+      "cifra": "48.5%",
+      "contexto": "Empresas encuestadas por Banxico (100+ empleados) que ya usaban IA"
+     },
+     "fuente": "El Economista",
+     "url": "https://www.eleconomista.com.mx/tecnologia/mexico-buscara-regular-inteligencia-artificial-2027-implicaciones-tendria-empresas-escuelas-20261206-847374.html"
+    },
+    {
+     "kicker": "Administración · México",
+     "titular": "Hacienda deja otra semana sin estímulo fiscal a la Magna y la Premium",
+     "titularCorto": "Gasolinas: otra semana sin estímulo",
+     "bajada": "Del 5 al 11 de diciembre la Magna paga completo su IEPS de $6.70 por litro y la Premium el de $5.65. El apoyo al diésel baja a 71.42%, y el diésel mueve la carga y la inflación.",
+     "dato": {
+      "cifra": "$6.70",
+      "contexto": "IEPS completo por litro que paga la Magna esta semana"
+     },
+     "fuente": "El Heraldo de México",
+     "url": "https://heraldodemexico.com.mx/economia/2026/12/7/precio-de-la-gasolina-sorprende-en-mexico-hoy-7-de-diciembre-automovilistas-pagan-mas-ieps-2928698.html"
+    },
+    {
+     "kicker": "Administración · México",
+     "titular": "El registro de celulares pasa de 90%; las líneas con terminación 8 vencen el 15",
+     "titularCorto": "Registro de celulares: ya pasa de 90%",
+     "bajada": "La CRT reporta unos 108.3 millones de líneas ligadas a una CURP y faltan cerca de 11.7 millones. Tras el plazo hay 72 horas de gracia y luego se suspende el servicio: revisa las líneas de tu empresa.",
+     "dato": {
+      "cifra": "108.3M",
+      "contexto": "Líneas ya vinculadas a una CURP, de unos 120 millones"
+     },
+     "fuente": "El Heraldo de México",
+     "url": "https://heraldodemexico.com.mx/nacional/2026/12/7/supera-90-el-padron-de-telefonia-movil-mas-de-1083-millones-de-lineas-ya-fueron-vinculadas-2928817.html"
+    },
+    {
+     "kicker": "Negocios · Internacional",
+     "titular": "Tesla y SpaceX cancelan la que habría sido la fusión más grande de la historia",
+     "titularCorto": "Tesla y SpaceX ya no se fusionan",
+     "bajada": "Las dos informaron a la SEC que no se pusieron de acuerdo en los términos, sobre todo el precio. Tesla cayó 10.36% el lunes, por debajo de US$370, y se borró el premio de fusión de su acción.",
+     "dato": {
+      "cifra": "-10.36%",
+      "contexto": "Caída de la acción de Tesla el lunes tras la cancelación"
+     },
+     "fuente": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/07/spacex-and-tesla-terminate-merger-talks.html"
+    },
+    {
+     "kicker": "Tecnología · Internacional",
+     "titular": "Un posible ransomware paró las 15 fábricas de LG Energy Solution",
+     "titularCorto": "Ciberataque frena a LG Energy",
+     "bajada": "La mayor fabricante de baterías de Corea paró sus 15 plantas y ya reactivó 13; dice que no hubo robo de datos. Muestra el riesgo de las fábricas conectadas: un ataque apaga varios países.",
+     "dato": {
+      "cifra": "US$74M",
+      "contexto": "Ingresos diarios en juego, según cálculo de Hanwha"
+     },
+     "fuente": "The Korea Herald",
+     "url": "https://www.koreaherald.com/article/10962826"
+    },
+    {
+     "kicker": "Negocios · Internacional",
+     "titular": "Wall Street sigue a la baja antes de la Fed; Nvidia pierde casi 6%",
+     "titularCorto": "Wall Street cae antes de la Fed",
+     "bajada": "El S&P 500 bajó 1%, el Nasdaq 1.5% y Anthropic 8%. El peso tocó 19.8879, su peor nivel del año, y la Fed decide mañana con un alza de 25 pb como expectativa casi unánime.",
+     "dato": {
+      "cifra": "19.8879",
+      "contexto": "Pesos por dólar: el peor nivel del año para el peso"
+     },
+     "fuente": "AP vía WTOP",
+     "url": "https://wtop.com/national/2026/12/how-major-us-stock-indexes-fared-monday-12-7-2026/"
+    },
+    {
+     "kicker": "Tecnología · Internacional",
+     "titular": "OpenAI y Anthropic confirman fallas en el cifrado de internet",
+     "titularCorto": "IA encuentra fallas en el cifrado",
+     "bajada": "En un comunicado conjunto dicen que sus modelos no publicados hallaron debilidades en algoritmos de cifrado actuales y adelantan su migración poscuántica a 2027. Bancos y fintech tendrán que moverse en meses.",
+     "dato": {
+      "cifra": "US$41,200",
+      "contexto": "Mínimo de bitcoin en tres años, el fin de semana"
+     },
+     "fuente": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/"
+    },
+    {
+     "kicker": "Negocios · Internacional",
+     "titular": "La bolsa de EE.UU. ya opera 23 horas al día, cinco días a la semana",
+     "titularCorto": "Wall Street ya opera 23 horas",
+     "bajada": "Desde el 6 de diciembre, Nasdaq, NYSE Arca y otras operan de 8 p.m. a 3 a.m. hora Mérida. Se puede reaccionar de noche, pero con poca liquidez los diferenciales son más amplios.",
+     "dato": {
+      "cifra": "23 h",
+      "contexto": "Horario diario de operación de la bolsa de EE.UU."
+     },
+     "fuente": "Reuters",
+     "url": "https://www.reuters.com/business/wall-street-extends-day-faces-test-overnight-liquidity-2026-12-07/"
+    },
+    {
+     "kicker": "Negocios · Internacional",
+     "titular": "Pablo Hernández de Cos, un paso más cerca de presidir el BCE",
+     "titularCorto": "Hernández de Cos avanza al BCE",
+     "bajada": "La comisión económica del Parlamento Europeo lo avaló con 41 votos a favor; falta el pleno y la cumbre del 17-18 de diciembre. Sería el primer español al frente del BCE y prometió firmeza contra la inflación.",
+     "dato": {
+      "cifra": "41-1",
+      "contexto": "Votos a favor y en contra en la comisión, con 4 abstenciones"
+     },
+     "fuente": "Infobae (Europa Press)",
+     "url": "https://www.infobae.com/america/agencias/2026/12/07/la-eurocamara-avala-a-hernandez-de-cos-para-presidir-el-bce/"
+    }
+   ],
+   "radar": [
+    {
+     "titular": "Inflación de noviembre, el 9 de diciembre",
+     "detalle": "El dato sale mañana, el mismo día que decide la Fed."
+    },
+    {
+     "titular": "Huang declara el 10 de diciembre",
+     "detalle": "Declara a puerta cerrada; las investigaciones a Nvidia por exportaciones siguen."
+    },
+    {
+     "titular": "Chrome dejará de confiar en P-256",
+     "detalle": "Será a partir del 15 de marzo de 2027."
+    }
+   ]
+  },
   {
    "fecha": "2026-12-06",
    "fechaLabel": "06 DIC 2026",
