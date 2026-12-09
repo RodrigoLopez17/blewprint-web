@@ -1,6 +1,166 @@
 {
- "actualizado": "08 dic 2026, 05:35 (hora de Mérida)",
+ "actualizado": "09 dic 2026, 05:35 (hora de Mérida)",
  "ediciones": [
+  {
+   "fecha": "2026-12-09",
+   "fechaLabel": "09 DIC 2026",
+   "notas": [
+    {
+     "kicker": "Negocios · México",
+     "titular": "Nexans compra Viakable a Xignux en US$4,400 millones",
+     "titularCorto": "Nexans compra Viakable por US$4,400M",
+     "bajada": "La francesa Nexans acordó comprar Viakable, el negocio fundador de Xignux (1956), en efectivo y libre de deuda; cerraría en el 2T de 2027. Confirma lo que vale hoy la electrificación de Norteamérica, aunque la bolsa castigó al comprador.",
+     "dato": {
+      "cifra": "US$4,400M",
+      "contexto": "Valor empresa de Viakable (€4,100 millones)"
+     },
+     "fuente": "Nexans · Reuters vía GBM",
+     "url": "https://www.nexans.com/regulated-informations/nexans-to-acquire-viakable/"
+    },
+    {
+     "kicker": "Negocios · México",
+     "titular": "Bait le quita a Telcel clientes premium: 53% de sus nuevos usuarios",
+     "titularCorto": "Bait atrae clientes premium de Telcel",
+     "bajada": "Según Opensignal, citado por Expansión, el 53% de quienes llegaron a Bait en el 3T venían de Telcel. El operador de Walmart ya no solo atrae a quien busca lo más barato y su ARPU de $45.34 le deja margen para crecer.",
+     "dato": {
+      "cifra": "53%",
+      "contexto": "De los nuevos usuarios de Bait en el 3T venían de Telcel"
+     },
+     "fuente": "Expansión",
+     "url": "https://expansion.mx/empresas/2026/12/08/bait-atrae-usuarios-celulares-premium-telcel"
+    },
+    {
+     "kicker": "Tecnología · México",
+     "titular": "Los chips \"hechos en México\" para fin de 2026 no llegaron",
+     "titularCorto": "Chips mexicanos: la promesa pendiente",
+     "bajada": "En julio, Marcelo Ebrard dijo que México produciría semiconductores a finales de 2026. AmCham Guadalajara aclara que lo que se hace son ensambles electrónicos; el valor de los chips se queda en Taiwán y EE.UU.",
+     "fuente": "El CEO",
+     "url": "https://elceo.com/economia/semiconductores-pendiente-mexico-carrera-inteligencia-artificial/"
+    },
+    {
+     "kicker": "Tecnología · México",
+     "titular": "El Senado blinda el Registro de Detenciones y la AIMX pide plan poscuántico",
+     "titularCorto": "Ciberseguridad: Senado y AIMX se mueven",
+     "bajada": "Comisiones del Senado aprobaron obligar a la SSPC a tener controles de acceso y respaldos cifrados, con 180 días para emitir la normativa. La AIMX pidió una estrategia nacional para migrar a criptografía poscuántica.",
+     "dato": {
+      "cifra": "180 días",
+      "contexto": "Plazo para emitir la normativa de seguridad de la base"
+     },
+     "fuente": "Infobae · La Verdad Hidalgo",
+     "url": "https://www.infobae.com/mexico/2026/12/09/aprueban-reforma-para-blindar-el-registro-nacional-de-detenciones-contra-ataques-ciberneticos/"
+    },
+    {
+     "kicker": "Administración · México",
+     "titular": "La Corte avala el IVA en el retorno virtual IMMEX; SAT: pega a menos de 30",
+     "titularCorto": "IVA en maquiladoras: la Corte decide",
+     "bajada": "La SCJN resolvió por unanimidad que el comprador en México debe retener el IVA en el retorno virtual de mercancías IMMEX. El SAT dice que afecta a menos de 30 empresas por unos $4,500 millones de 2014 a 2018.",
+     "dato": {
+      "cifra": "$4,500M",
+      "contexto": "Monto aproximado en juego, según el SAT"
+     },
+     "fuente": "Excélsior · Industry & Energy Magazine",
+     "url": "https://www.excelsior.com.mx/nacional/scjn-resuelve-que-maquiladoras-deben-pagar-doble-iva-sin-facilidades"
+    },
+    {
+     "kicker": "Negocios · México",
+     "titular": "CFE firma tres centrales de ciclo combinado que suman 1,538 MW",
+     "titularCorto": "CFE suma 1,538 MW en tres centrales",
+     "bajada": "Guadalajara (ICA), Altamira (Techint) y Mazatlán (IDINSA) generarán 12.4 TWh al año con gas natural desde finales de 2029. La energía es el cuello de botella del nearshoring y los data centers.",
+     "dato": {
+      "cifra": "1,538 MW",
+      "contexto": "Capacidad neta de las tres centrales"
+     },
+     "fuente": "El Economista",
+     "url": "https://www.eleconomista.com.mx/politica/cfe-construira-tres-centrales-ciclo-combinado-sumaran-1-538-mw-sistema-electrico-nacional-20261207-847699.html"
+    },
+    {
+     "kicker": "Negocios · Internacional",
+     "titular": "Hoy decide la Fed: el mercado descuenta un alza a 4.00%-4.25%",
+     "titularCorto": "La Fed decide hoy a las 13:00 h",
+     "bajada": "Según CME FedWatch, un alza de 25 pb está descontada en ~95%. El peso ligó cuatro sesiones a la baja hasta 19.849 por dólar; una Fed más dura presiona al peso, a Banxico y al crédito.",
+     "dato": {
+      "cifra": "~95%",
+      "contexto": "Probabilidad descontada de un alza de 25 pb (CME FedWatch)"
+     },
+     "fuente": "MarketPulse (OANDA) · Reuters vía GBM",
+     "url": "https://www.marketpulse.com/markets/fomc-december-2026-trading-playbook-fed-rate-hike-and-2027-dot-plot-in-focus/"
+    },
+    {
+     "kicker": "Tecnología · Internacional",
+     "titular": "Blue Origin levanta más de US$10,000 millones en su primera ronda externa",
+     "titularCorto": "Blue Origin levanta US$10,000M",
+     "bajada": "Tras más de dos décadas con dinero de Jeff Bezos, entran Coatue, Amazon, Nvidia, OpenAI y bancos con una valuación de más de US$140,000 millones. La carrera espacial ya es una carrera de capital.",
+     "dato": {
+      "cifra": "US$140B",
+      "contexto": "Valuación de Blue Origin en su Serie A (más de)"
+     },
+     "fuente": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/07/bezos-blue-origin-raises-10b-from-a-whos-who-of-silicon-valley-and-wall-street/"
+    },
+    {
+     "kicker": "Tecnología · Internacional",
+     "titular": "Microsoft pide al Congreso una ley de seguridad de IA y sube 3.99%",
+     "titularCorto": "Microsoft pide regular la IA",
+     "bajada": "Brad Smith pidió aprobar en el 1.er semestre de 2027 una ley con evaluaciones antes de lanzar modelos de frontera y poder para \"detener y retrasar\" los peligrosos. Un gigante de la IA pide que lo regulen.",
+     "dato": {
+      "cifra": "+3.99%",
+      "contexto": "Alza de Microsoft; lideró el rebote del Nasdaq (+0.84%)"
+     },
+     "fuente": "CNBC · The Motley Fool",
+     "url": "https://www.cnbc.com/2026/12/08/microsoft-president-asks-congress-to-pass-ai-safety-regulation-in-2027.html"
+    },
+    {
+     "kicker": "Tecnología · Internacional",
+     "titular": "El abogado general de Nvidia contradice a Jensen Huang ante el Congreso",
+     "titularCorto": "Nvidia: su abogado contradice a Huang",
+     "bajada": "Tim Teter dijo haber informado a Huang \"de inmediato\" del bloqueo de ventas a Megaspeed; Huang dijo que se enteró \"bastante después\". Huang declara el jueves 10 y el riesgo puede mover a todo el sector de chips.",
+     "dato": {
+      "cifra": "US$25M",
+      "contexto": "Donación de Nvidia que cuestiona el senador Blumenthal"
+     },
+     "fuente": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/07/nvidia-tim-teter-congress-jensen-huang.html"
+    },
+    {
+     "kicker": "Tecnología · Internacional",
+     "titular": "Hackeo a DoorDash con herramientas de IA expone 273 millones de cuentas",
+     "titularCorto": "DoorDash: 273 millones de cuentas expuestas",
+     "bajada": "Have I Been Pwned registró nombres, correos, teléfonos y direcciones de entrega robados en noviembre. DoorDash dice que los atacantes usaron herramientas de IA; es una alerta para apps de delivery, también en México.",
+     "dato": {
+      "cifra": "273M",
+      "contexto": "Cuentas de clientes de DoorDash expuestas (más de)"
+     },
+     "fuente": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/07/doordash-data-breach-leaks-over-273m-users-addresses/"
+    },
+    {
+     "kicker": "Negocios · Internacional",
+     "titular": "CoreWeave asegura más de US$9,500 millones; Jane Street pone US$3,000M",
+     "titularCorto": "CoreWeave asegura US$9,500M",
+     "bajada": "Jane Street compra US$3,000 millones en acciones y warrants a US$60 por acción, y CoreWeave preció un préstamo de US$4,300 millones. Es un termómetro de si el boom de infraestructura de IA sigue teniendo quién lo financie.",
+     "dato": {
+      "cifra": "US$9,500M",
+      "contexto": "Financiamiento total asegurado (más de)"
+     },
+     "fuente": "CoreWeave",
+     "url": "https://investors.coreweave.com/news/news-details/2026/CoreWeave-Advances-Financing-Strategy-to-Fund-Existing-Backlog-Through-2027/"
+    }
+   ],
+   "radar": [
+    {
+     "titular": "Inflación de noviembre, hoy",
+     "detalle": "El INEGI la publica hoy; en la 1.ª quincena de noviembre fue de 3.96% anual."
+    },
+    {
+     "titular": "Huang declara el jueves 10",
+     "detalle": "Será a puerta cerrada ante el Comité de Inteligencia de la Cámara de EE.UU."
+    },
+    {
+     "titular": "Inflación de EE.UU., el jueves",
+     "detalle": "El dato de noviembre sale un día después de la decisión de la Fed."
+    }
+   ]
+  },
   {
    "fecha": "2026-12-08",
    "fechaLabel": "08 DIC 2026",
