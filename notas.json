@@ -1,6 +1,154 @@
 {
- "actualizado": "09 dic 2026, 05:35 (hora de Mérida)",
+ "actualizado": "10 dic 2026, 05:37 (hora de Mérida)",
  "ediciones": [
+  {
+   "fecha": "2026-12-10",
+   "fechaLabel": "10 DIC 2026",
+   "notas": [
+    {
+     "kicker": "Negocios · México",
+     "titular": "La Fed sube a 4.00–4.25% el día que la inflación en México llega a 3.88%",
+     "titularCorto": "Fed sube tasas; inflación en México, 3.88%",
+     "bajada": "La Fed subió 25 pb y anticipa dos alzas más en 2027, horas después de que el INEGI reportó inflación anual de 3.88% en noviembre. Con Banxico en 6.25%, se achica el diferencial que sostiene al peso y el crédito no bajaría pronto.",
+     "dato": {
+      "cifra": "3.88%",
+      "contexto": "Inflación anual de México en noviembre (INEGI)"
+     },
+     "fuente": "El Universal / Infobae-EFE",
+     "url": "https://www.eluniversal.com.mx/cartera/inflacion-llega-a-388-en-noviembre-jitomate-y-huevo-entre-los-productos-que-mas-subieron-de-precio/"
+    },
+    {
+     "kicker": "Tecnología · Internacional",
+     "titular": "Nvidia admite controles no efectivos y Jensen Huang cobrará US$1 al año",
+     "titularCorto": "Nvidia entrega 10-Q; Huang cobrará US$1",
+     "bajada": "Nvidia presentó su 10-Q atrasado el último día de la prórroga: reconoce controles de divulgación no efectivos e investigaciones de la SEC, el DOJ y Comercio. Huang fue restituido y cobrará US$1 al año hasta el año fiscal 2028.",
+     "dato": {
+      "cifra": "US$1",
+      "contexto": "Sueldo anual de Huang hasta el cierre del año fiscal 2028"
+     },
+     "fuente": "Reuters / Infobae",
+     "url": "https://www.reuters.com/world/china/nvidia-files-delayed-quarterly-report-governance-china-chip-scrutiny-mounts-2026-12-09/"
+    },
+    {
+     "kicker": "Tecnología · México",
+     "titular": "Nuevas reglas de pagos con tarjeta: comercios cobrarán el mismo día",
+     "titularCorto": "Cobro con tarjeta: depósito el mismo día",
+     "bajada": "CNBV y Banxico publicaron reglas que obligan a terminales y agregadores a depositar al comercio a más tardar el mismo día y topan las cuotas de intercambio. No garantizan que baje la tasa de descuento, pero crean las condiciones.",
+     "dato": {
+      "cifra": "$10.80",
+      "contexto": "Tope en débito por operación (desde $13.50)"
+     },
+     "fuente": "EL PAÍS México",
+     "url": "https://elpais.com/mexico/economia/2026-12-10/los-pagos-con-tarjeta-en-mexico-tendran-nuevas-reglas-comercios-cobraran-el-mismo-dia-y-bajaran-las-comisiones-interbancarias.html"
+    },
+    {
+     "kicker": "Tecnología · Internacional",
+     "titular": "Nscale frena su megacampus de IA para Anthropic por falta de financiamiento",
+     "titularCorto": "Nscale frena campus de IA para Anthropic",
+     "bajada": "El neocloud británico respaldado por Nvidia reduce por etapas su Monarch Compute Campus, que respalda un contrato de US$44,600 millones con Anthropic. Necesita levantar al menos US$30,000 millones; el mercado ya pregunta quién paga la IA.",
+     "dato": {
+      "cifra": "US$44,600M",
+      "contexto": "Contrato a seis años con Anthropic"
+     },
+     "fuente": "Bloomberg vía swissinfo",
+     "url": "https://www.swissinfo.ch/eng/stocks-fall-as-nscale-highlights-ai-funding-strain%3a-markets-wrap/92516573"
+    },
+    {
+     "kicker": "Tecnología · Internacional",
+     "titular": "Broadcom dispara 245% sus ingresos por chips de IA; TSMC crece 63.5%",
+     "titularCorto": "Broadcom: chips de IA crecen 245%",
+     "bajada": "Broadcom reportó ingresos de US$35,440 millones (+97%) en su 4T fiscal; los chips de IA aportaron US$22,300 millones. Mientras otros batallan para financiar data centers, quienes venden picos y palas siguen rompiendo récords.",
+     "dato": {
+      "cifra": "+245%",
+      "contexto": "Crecimiento de sus ingresos por chips de IA"
+     },
+     "fuente": "StockAnalysis / Reuters",
+     "url": "https://stockanalysis.com/news/avgo-q4-fy2026-earnings-beat/"
+    },
+    {
+     "kicker": "Negocios · México",
+     "titular": "Exportación de camiones pesados crece 19%, pero la ANPACT la llama temporal",
+     "titularCorto": "Camiones pesados: auge exportador temporal",
+     "bajada": "En noviembre se produjeron 14,621 vehículos pesados (+11.5%) y 78.5% se fue a EE.UU. La ANPACT atribuye el auge a compras adelantadas antes de la norma EPA 27 y advierte una contracción importante después del 1T de 2027.",
+     "dato": {
+      "cifra": "14,621",
+      "contexto": "Vehículos pesados producidos en noviembre (+11.5%)"
+     },
+     "fuente": "Revista TyT / Indicador Automotriz",
+     "url": "https://www.tyt.com.mx/nota/en-noviembre-termina-la-racha-de-crecimiento-a-triple-digito-de-produccion-y-exportacion-de-pesados"
+    },
+    {
+     "kicker": "Negocios · Internacional",
+     "titular": "Samsung compra Modexus por US$14,500 millones para enfriar data centers",
+     "titularCorto": "Samsung compra Modexus por US$14,500 M",
+     "bajada": "Samsung pagará US$267.35 por acción en efectivo, 38% sobre la cotización del martes, por el proveedor de enfriamiento de los grandes hyperscalers. La apuesta: el siguiente cuello de botella de la IA es el calor y la energía.",
+     "dato": {
+      "cifra": "38%",
+      "contexto": "Prima sobre el precio de la acción del martes"
+     },
+     "fuente": "PR Newswire / The Register",
+     "url": "https://www.prnewswire.com/news-releases/modexus-solutions-and-samsung-announce-definitive-agreement-for-samsung-to-acquire-modexus-for-267-35-per-share-in-cash-302961163.html"
+    },
+    {
+     "kicker": "Tecnología · México",
+     "titular": "Rappi lanza LINA, IA gratis para que restaurantes operen desde WhatsApp",
+     "titularCorto": "Rappi lanza LINA, IA para restaurantes",
+     "bajada": "El asistente permite cambiar menús, horarios y promociones desde WhatsApp o la web en México y otros siete países. Según Rappi, tareas de hasta 3 días ahora toman unos 15 minutos; en pruebas resolvió el 75% de las solicitudes.",
+     "dato": {
+      "cifra": "75%",
+      "contexto": "Solicitudes que resolvió en pruebas en México (Rappi)"
+     },
+     "fuente": "Columna Digital",
+     "url": "https://columnadigital.com/rappi-lanza-lina-asistente-gratis-ia-restaurantes-mexico-america/"
+    },
+    {
+     "kicker": "Administración · México",
+     "titular": "Gobierno e industriales acuerdan IMMEX 4.0 para modernizar el comercio exterior",
+     "titularCorto": "Llega IMMEX 4.0 para la manufactura",
+     "bajada": "Tras reunirse con la Concamin, Sheinbaum anunció IMMEX 4.0 para simplificar el comercio exterior de la manufactura. Aún no hay decreto ni fecha; llega en plena negociación con EE.UU. por la Sección 232 y el T-MEC.",
+     "fuente": "Infobae / El Independiente",
+     "url": "https://www.infobae.com/mexico/2026/12/09/sheinbaum-acuerda-con-empresarios-la-modernizacion-del-comercio-exterior-con-immex-40/"
+    },
+    {
+     "kicker": "Administración · México",
+     "titular": "Arranca el C4 Carretero con 3,015 cámaras contra el robo a la carga",
+     "titularCorto": "C4 Carretero contra el robo a la carga",
+     "bajada": "Sheinbaum inauguró el Centro de Comando y Control Carretero de la SSPC, que vigilará 1,407 km de carreteras federales. El robo a la carga encarece logística, seguros y precios en los corredores del nearshoring.",
+     "dato": {
+      "cifra": "1,407 km",
+      "contexto": "De carreteras federales bajo vigilancia"
+     },
+     "fuente": "La Silla Rota",
+     "url": "https://lasillarota.com/nacion/2026/12/9/sheinbaum-inaugura-c4-carretero-para-combatir-el-robo-al-transporte-de-carga-541021.html"
+    },
+    {
+     "kicker": "Negocios · Internacional",
+     "titular": "La UE aprueba firmar su TLC con India; la firma será el 16 de diciembre",
+     "titularCorto": "UE e India firmarán TLC el 16 de diciembre",
+     "bajada": "Es el acuerdo más grande que ha cerrado cada lado, con unos 2,000 millones de personas. India eliminará o reducirá aranceles al 96.6% de las exportaciones europeas y compite con México por manufactura y textiles.",
+     "dato": {
+      "cifra": "96.6%",
+      "contexto": "Exportaciones europeas con arancel eliminado o reducido"
+     },
+     "fuente": "Euronews",
+     "url": "https://www.euronews.com/2026/12/10/eu-india-trade-deal-member-states-give-green-light-to-signature"
+    }
+   ],
+   "radar": [
+    {
+     "titular": "TSMC crece 63.5% en noviembre",
+     "detalle": "Sus ventas de noviembre subieron 63.5% anual."
+    },
+    {
+     "titular": "S&P 500 cierra plano tras la Fed",
+     "detalle": "Llegó a caer 1.4% y cerró +0.01%; el bono a 10 años quedó justo abajo de 5%."
+    },
+    {
+     "titular": "Hoy sale el CPI de EE.UU.",
+     "detalle": "El dato de inflación llega un día después del alza de la Fed."
+    }
+   ]
+  },
   {
    "fecha": "2026-12-09",
    "fechaLabel": "09 DIC 2026",
