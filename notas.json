@@ -1,6 +1,162 @@
 {
- "actualizado": "10 dic 2026, 05:37 (hora de Mérida)",
+ "actualizado": "11 dic 2026, 05:36 (hora de Mérida)",
  "ediciones": [
+  {
+   "fecha": "2026-12-11",
+   "fechaLabel": "11 DIC 2026",
+   "notas": [
+    {
+     "kicker": "Negocios · México",
+     "titular": "El peso cierra arriba de 20 por dólar y la BMV cae 2.2%",
+     "titularCorto": "Peso arriba de 20; la BMV cae 2.2%",
+     "bajada": "El peso se depreció 1.31% y cerró en 20.01 por dólar, su primer cierre arriba de 20 desde abril de 2025; la BMV tuvo su peor día desde marzo. Un dólar caro encarece importaciones y deuda en dólares.",
+     "dato": {
+      "cifra": "20.01",
+      "contexto": "Pesos por dólar al cierre del 10 de diciembre, según Banxico"
+     },
+     "fuente": "El Informador / EFE",
+     "url": "https://www.informador.mx/economia/la-bolsa-mexicana-cede-el-2.2--y-acumula-cinco-caidas-en-las-ultimas-seis-sesiones-20261210-0207.html"
+    },
+    {
+     "kicker": "Negocios · México",
+     "titular": "TelevisaUnivision nombra CEO a su director financiero, Juan Pablo Newman",
+     "titularCorto": "TelevisaUnivision cambia de CEO",
+     "bajada": "Newman, exdirector de finanzas de Pemex, sustituye con efecto inmediato a Daniel Alegre, quien deja el cargo para dedicar tiempo a su familia. Llega tras un trimestre con pérdida operativa de 119 millones de dólares.",
+     "dato": {
+      "cifra": "US$119M",
+      "contexto": "Pérdida operativa de TelevisaUnivision en el tercer trimestre"
+     },
+     "fuente": "TelevisaUnivision / Expansión",
+     "url": "https://expansion.mx/empresas/2026/12/10/televisaunivision-juan-pablo-newman-nuevo-ceo"
+    },
+    {
+     "kicker": "Tecnología · México",
+     "titular": "Flō Networks supera la oferta de Milmo por Axtel: 4 pesos por CPO",
+     "titularCorto": "Flō puja por Axtel contra Milmo",
+     "bajada": "Flō Networks lanzó dos ofertas que valúan el capital de Axtel en unos 11,100 millones de pesos y superan las de Tomás Milmo. Es una pelea por la fibra que alimenta centros de datos, nube e IA.",
+     "dato": {
+      "cifra": "105,000 km",
+      "contexto": "Fibra que sumarían Flō y Axtel si se concreta la compra"
+     },
+     "fuente": "Bloomberg Línea",
+     "url": "https://www.bloomberglinea.com/latinoamerica/mexico/flo-networks-lanza-opa-superior-por-axtel-cuanto-pagara-por-las-acciones-y-hasta-cuando-se-pueden-vender/"
+    },
+    {
+     "kicker": "Tecnología · México",
+     "titular": "Las apps bancarias deberán permitir transferir con el número de celular",
+     "titularCorto": "Transferencias con solo el celular",
+     "bajada": "Por la Circular 10/2026 de Banxico, los bancos tienen hasta el 14 de diciembre para aceptar el celular de 10 dígitos como destino de una transferencia. Nadie está obligado a vincular su número.",
+     "dato": {
+      "cifra": "14 dic",
+      "contexto": "Fecha límite para que los bancos homologuen sus transferencias"
+     },
+     "fuente": "Xataka México",
+     "url": "https://www.xataka.com.mx/banca-digital/transferencias-bancarias-seran-faciles-mexico-diciembre-podras-enviar-dinero-solo-numero-celular"
+    },
+    {
+     "kicker": "Administración · México",
+     "titular": "El Congreso aprueba la reforma a los seguros de gastos médicos",
+     "titularCorto": "Aprueban reforma a seguros médicos",
+     "bajada": "Diputados avaló los cambios del Senado con 318 votos a favor; aplica a unos 14 millones de asegurados. Conserva la portabilidad y los precios públicos en hospitales, pero falta el DOF y Monreal prometió ajustes en febrero.",
+     "dato": {
+      "cifra": "14 M",
+      "contexto": "Personas con seguro de gastos médicos a las que aplica"
+     },
+     "fuente": "Grupo Animal",
+     "url": "https://grupoanimal.mx/politica/diputados-aprueban-cambios-senado-reforma-seguros"
+    },
+    {
+     "kicker": "Negocios · México",
+     "titular": "Ebrard espera la respuesta de EE.UU. sobre aranceles antes del G20",
+     "titularCorto": "México espera respuesta sobre aranceles",
+     "bajada": "México pide bajar de 25% a 15% el arancel a sus vehículos y cuestiona el 50% al acero y al aluminio. Ebrard espera la respuesta entre el viernes y el domingo; el G20 es el 14 y 15 de diciembre.",
+     "dato": {
+      "cifra": "25% a 15%",
+      "contexto": "Reducción que México pide al arancel de la Sección 232 a autos"
+     },
+     "fuente": "El Universal",
+     "url": "https://www.eluniversal.com.mx/cartera/t-mec-avanza-sin-riesgos-afirma-ebrard-mexico-mantiene-negociacion-por-aranceles-de-eu/"
+    },
+    {
+     "kicker": "Negocios · Internacional",
+     "titular": "Jueves negro en Wall Street: el Dow cae 3.13% por dudas sobre la IA",
+     "titularCorto": "El Dow cae 3.13% y pierde los 50,000",
+     "bajada": "El Dow bajó 1,586.58 puntos, a 49,148.59, su mayor caída desde el 5 de noviembre; Nvidia perdió 5.5%. El mercado ya no duda de la demanda de IA, sino de cómo se financian sus proyectos.",
+     "dato": {
+      "cifra": "-3.13%",
+      "contexto": "Caída del Dow Jones el jueves 10 de diciembre"
+     },
+     "fuente": "Nikkei Asia / Reuters",
+     "url": "https://asia.nikkei.com/business/markets/us-stocks-tumble-3-as-ai-fears-jolt-tech-more-rate-hikes-seen"
+    },
+    {
+     "kicker": "Tecnología · Internacional",
+     "titular": "Time nombra a Dario Amodei, CEO de Anthropic, Persona del Año 2026",
+     "titularCorto": "Amodei, Persona del Año de Time",
+     "bajada": "Time reconoce al cofundador de Anthropic, la empresa detrás de Claude, que salió a bolsa en noviembre y vale más de US$1.5 billones. Es el líder que más ha insistido en los riesgos de la IA.",
+     "dato": {
+      "cifra": "US$1.5 B",
+      "contexto": "Billones (millones de millones): valor de Anthropic tras su OPI"
+     },
+     "fuente": "BBC News",
+     "url": "https://www.bbc.co.uk/news/articles/c6d71w0v1030o"
+    },
+    {
+     "kicker": "Tecnología · Internacional",
+     "titular": "Huang declara ante el Comité de Inteligencia y no convence a legisladores",
+     "titularCorto": "Huang no convence al Congreso",
+     "bajada": "En su tercera comparecencia, el CEO de Nvidia se disculpó por su \"pobre juicio sobre seguridad\" y prometió inspecciones a sus sistemas en el extranjero. Legisladores de ambos partidos siguen preocupados.",
+     "dato": {
+      "cifra": "-5.5%",
+      "contexto": "Caída de la acción de Nvidia el mismo 10 de diciembre"
+     },
+     "fuente": "CNN",
+     "url": "https://www.cnn.com/2026/12/10/politics/jensen-huang-testimony-congress"
+    },
+    {
+     "kicker": "Negocios · Internacional",
+     "titular": "La inflación de EE.UU. se queda en 3.7% anual en noviembre",
+     "titularCorto": "Inflación de EE.UU.: 3.7% anual",
+     "bajada": "Los precios bajaron 0.1% en el mes, pero subieron 3.7% en un año; la subyacente quedó en 2.9%. Con la inflación lejos del objetivo de 2%, el mercado apuesta a más alzas de la Fed en 2027.",
+     "dato": {
+      "cifra": "3.7%",
+      "contexto": "Inflación anual de EE.UU. en noviembre, según el BLS"
+     },
+     "fuente": "BLS / CNBC",
+     "url": "https://www.bls.gov/cpi/news.htm"
+    },
+    {
+     "kicker": "Tecnología · Internacional",
+     "titular": "OpenAI registra su primera filial en China continental, en Shanghái",
+     "titularCorto": "OpenAI abre filial en Shanghái",
+     "bajada": "La filial, Aolian (Shanghai) Supply Chain Management, se dedicará a cadena de suministro y hardware, según Caijing y TechNode. ChatGPT sigue sin estar disponible en China continental.",
+     "dato": {
+      "cifra": "500,000",
+      "contexto": "Yuanes de capital registrado de la nueva filial"
+     },
+     "fuente": "TechNode",
+     "url": "https://technode.com/2026/12/11/openai-establishes-first-china-subsidiary-in-shanghai-for-supply-chain-and-hardware-business/"
+    }
+   ],
+   "radar": [
+    {
+     "titular": "Israel elige a Eisenkot; el Brent baja",
+     "detalle": "El Parlamento lo aprobó con 58 votos; el Brent bajaba 2.1%, a US$88.33, el viernes."
+    },
+    {
+     "titular": "Pemex y Aduanas, contra el huachicol fiscal",
+     "detalle": "Firmaron un convenio para cruzar datos de volúmenes de combustibles."
+    },
+    {
+     "titular": "Asia cae tras Wall Street",
+     "detalle": "El viernes, el Nikkei bajó 3%, el Kospi 4.3% y el Taiex 5.1%."
+    },
+    {
+     "titular": "IMMEX 4.0, todavía sin decreto",
+     "detalle": "Index lo respaldó el 11 de diciembre, pero no hay decreto publicado."
+    }
+   ]
+  },
   {
    "fecha": "2026-12-10",
    "fechaLabel": "10 DIC 2026",
