@@ -1,6 +1,162 @@
 {
- "actualizado": "22 dic 2026, 05:45 (hora de Mérida)",
+ "actualizado": "23 dic 2026, 05:34 (hora de Mérida)",
  "ediciones": [
+  {
+   "fecha": "2026-12-23",
+   "fechaLabel": "23 DIC 2026",
+   "notas": [
+    {
+     "kicker": "Negocios · México",
+     "titular": "La CNA aprueba la fusión de Viva y Volaris, pero le pone cinco condiciones",
+     "titularCorto": "Viva y Volaris: fusión con condiciones",
+     "bajada": "Grupo Más Vuelos concentrará alrededor de 75% del tráfico aéreo mexicano. A cambio, deberá vender al menos la mitad de sus boletos al costo, abrir 45 rutas y aceptar que lo puedan separar si incumple.",
+     "fuente": "El Financiero",
+     "url": "https://www.elfinanciero.com.mx/empresas/2026/12/22/mexico-aprueba-fusion-de-viva-aerobus-y-volaris-con-condiciones/",
+     "dato": {
+      "cifra": "75%",
+      "contexto": "Del tráfico aéreo mexicano, aproximadamente, quedará en un grupo"
+     }
+    },
+    {
+     "kicker": "Negocios · México",
+     "titular": "Fusiones y adquisiciones en México suman US$19,131.5 millones en 2026",
+     "titularCorto": "México: US$19,131.5M en fusiones",
+     "bajada": "Seale & Associates contó 122 acuerdos en el año, con inclinación hacia operaciones estratégicas de mayor monto. La firma anticipa un 2027 todavía más activo, con menor incertidumbre en torno al T-MEC.",
+     "fuente": "El Financiero",
+     "url": "https://www.elfinanciero.com.mx/economia/2026/12/22/baja-la-tension-por-el-t-mec-anticipan-mas-dinamismo-en-fusiones-y-adquisiciones-en-mexico-en-2027/",
+     "dato": {
+      "cifra": "US$19,131M",
+      "contexto": "Valor conocido de las fusiones y adquisiciones en 2026"
+     }
+    },
+    {
+     "kicker": "Tecnología · México",
+     "titular": "Los agentes de IA ya pueden pagar en México; falta que las tiendas los acepten",
+     "titularCorto": "La IA ya puede pagar por ti en México",
+     "bajada": "Mastercard completó transacciones en vivo con tarjetas de emisores como Banamex y Santander, y Visa lanzó un programa con Santander México. La siguiente batalla: si las tiendas dejan entrar a esos agentes.",
+     "fuente": "Forbes Centroamérica",
+     "url": "https://forbescentroamerica.com/2026/12/22/los-agentes-de-ia-ya-pueden-pagar-en-america-latina-falta-que-las-tiendas-los-dejen-entrar/",
+     "dato": {
+      "cifra": "350M",
+      "contexto": "Más de esa cifra usó Alexa for Shopping en los últimos 12 meses"
+     }
+    },
+    {
+     "kicker": "Tecnología · México",
+     "titular": "El FMI alerta: el crédito fintech incluye a más gente, pero puede endeudarla",
+     "titularCorto": "FMI alerta por el crédito fintech",
+     "bajada": "Las fintech abren crédito a personas sin historial, pero les cobran tasas de interés más elevadas. Para México, uno de los mercados más dinámicos de la región, el reto es incluir sin inflar la morosidad.",
+     "fuente": "La Jornada",
+     "url": "https://www.jornada.com.mx/noticia/2026/12/22/economia/fintechs-abren-el-credito-a-excluidos-pero-elevan-riesgo-de-sobreendeudamiento-fmi",
+     "dato": {
+      "cifra": "177",
+      "contexto": "Economías con datos en la encuesta del FMI"
+     }
+    },
+    {
+     "kicker": "Administración · México",
+     "titular": "Sheinbaum: la negociación arancelaria con EE.UU. \"no ha sido sencilla\"",
+     "titularCorto": "Aranceles: sin fecha para un acuerdo",
+     "bajada": "La presidenta evitó fijar fecha para un acuerdo comercial tras casi dos años de diálogo y negó que México tenga sobrecapacidad de producción. El sector exportador arranca 2027 sin despejar el frente arancelario.",
+     "fuente": "Infobae",
+     "url": "https://www.infobae.com/mexico/2026/12/22/sheinbaum-evita-poner-fecha-a-acuerdo-comercial-con-eeuu-niega-sobrecapacidad-de-produccion-en-mexico-platicas-no-han-sido-sencillas/"
+    },
+    {
+     "kicker": "Administración · México",
+     "titular": "Pemex recorta 97.4% sus envíos a Cuba frente a 2024 y deja en cero el crudo",
+     "titularCorto": "Pemex recorta 97.4% sus envíos a Cuba",
+     "bajada": "La petrolera envió 900 barriles diarios de refinados entre enero y septiembre, contra 34,200 en el mismo periodo de 2024. El freno coincide con amenazas arancelarias de Washington a quien surta petróleo a la isla.",
+     "fuente": "The Rio Times",
+     "url": "https://www.riotimesonline.com/mexico-pemex-cuba-oil-shipments-fall-97-percent-2026/",
+     "dato": {
+      "cifra": "-97.4%",
+      "contexto": "Envíos de Pemex a Cuba, enero-septiembre de 2026 contra 2024"
+     }
+    },
+    {
+     "kicker": "Tecnología · Internacional",
+     "titular": "El Congreso de EE.UU. aprueba el MATCH Act y caen las acciones de chips",
+     "titularCorto": "El MATCH Act golpea a los chips",
+     "bajada": "El paquete endurece los controles a la exportación de chips de IA hacia China y presiona a Países Bajos y Japón a sumarse. Falta la firma de Trump, pero la medida ya tensiona a Europa y al sector tecnológico.",
+     "fuente": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/22/briefing-room-chip-stocks-export-curbs.html",
+     "dato": {
+      "cifra": "-5.8%",
+      "contexto": "Caída de AMD el 22 de diciembre; Nvidia bajó 4.6%"
+     }
+    },
+    {
+     "kicker": "Negocios · Internacional",
+     "titular": "El software dispara 48% sus fusiones en un año global de US$5.1 billones",
+     "titularCorto": "Fusiones de software suben 48%",
+     "bajada": "Las compras de empresas de software llegaron a US$562,000 millones, según datos de LSEG. El valor global subió 16%, y banqueros ven otro año fuerte en 2027 porque la IA empuja a ganar escala.",
+     "fuente": "Reuters",
+     "url": "https://www.reuters.com/world/megadeals-drive-global-ma-surge-into-2027-bankers-say-2026-12-22/",
+     "dato": {
+      "cifra": "+48%",
+      "contexto": "Alza de fusiones y adquisiciones de software en 2026"
+     }
+    },
+    {
+     "kicker": "Administración · Internacional",
+     "titular": "Huang revela plan de sucesión en Nvidia el día que S&P rebaja su calificación",
+     "titularCorto": "Nvidia: plan de sucesión y rebaja de S&P",
+     "bajada": "El CEO contó que hay un equipo interino listo para emergencias y un nuevo director de cumplimiento. S&P citó \"deficiencias en la supervisión ejecutiva\": la gobernanza también cuesta.",
+     "fuente": "The Next Web",
+     "url": "https://thenextweb.com/news/jensen-huang-succession-plan-no-priors-nvidia-sp-downgrade",
+     "dato": {
+      "cifra": "AA-",
+      "contexto": "Nueva calificación de Nvidia en S&P, desde AA"
+     }
+    },
+    {
+     "kicker": "Tecnología · Internacional",
+     "titular": "AMD, Epic Games y Shopify ya probaron GPT-Ada, el modelo reservado de OpenAI",
+     "titularCorto": "AMD y Shopify ya probaron GPT-Ada",
+     "bajada": "El acceso es por invitación, a través del programa Voyager, y queda fuera del alcance de los suscriptores de ChatGPT. Confirma el giro de la IA de frontera hacia contratos corporativos exclusivos.",
+     "fuente": "The Next Web",
+     "url": "https://thenextweb.com/news/openai-voyager-gpt-ada-unreleased-model-partners-axios",
+     "dato": {
+      "cifra": "9 cifras",
+      "contexto": "Acuerdos planteados por OpenAI y Anthropic, según Axios"
+     }
+    },
+    {
+     "kicker": "Administración · Internacional",
+     "titular": "Las grandes de IA buscan influir en las reglas de EE.UU. antes de 2027",
+     "titularCorto": "Las grandes de IA piden reglas en EE.UU.",
+     "bajada": "Microsoft, Anthropic, OpenAI, Meta y Google intensificaron sus propuestas ante la llegada de una mayoría demócrata al Congreso. Prefieren un marco federal predecible a leyes estatales fragmentadas.",
+     "fuente": "CNBC TV18",
+     "url": "https://www.cnbctv18.com/technology/ai-giants-seek-to-shape-us-rules-ahead-of-democratic-takeover-of-congress-20059063.htm"
+    },
+    {
+     "kicker": "Tecnología · Internacional",
+     "titular": "La escasez de una pieza de HORIBA pone en aprietos a Samsung y SK hynix",
+     "titularCorto": "Falta una pieza clave para hacer chips",
+     "bajada": "La japonesa controla cerca de 60% del nicho de controladores de flujo de masa. Su escasez amenaza con retrasar equipo para fabricar chips desde enero de 2027 y frenar la memoria que necesita la IA.",
+     "fuente": "Bits & Bites",
+     "url": "https://bits-and-bites.com/en/semiconductor-briefing-en-2026-12-23/",
+     "dato": {
+      "cifra": "60%",
+      "contexto": "Participación aproximada de HORIBA en este nicho global"
+     }
+    }
+   ],
+   "radar": [
+    {
+     "titular": "El WTI salta 3.14%, a US$84.51",
+     "detalle": "El crudo subió por tensiones en Medio Oriente."
+    },
+    {
+     "titular": "Micron invierte ¥1.5 billones en Hiroshima",
+     "detalle": "El dinero va a su planta de memoria HBM."
+    },
+    {
+     "titular": "Aeroméxico cae 2.4% en la BMV",
+     "detalle": "Cerró en $34.38 tras aprobarse la fusión de sus rivales."
+    }
+   ]
+  },
   {
    "fecha": "2026-12-22",
    "fechaLabel": "22 DIC 2026",
