@@ -1,6 +1,166 @@
 {
- "actualizado": "23 dic 2026, 05:34 (hora de Mérida)",
+ "actualizado": "24 dic 2026, 05:34 (hora de Mérida)",
  "ediciones": [
+  {
+   "fecha": "2026-12-24",
+   "fechaLabel": "24 DIC 2026",
+   "notas": [
+    {
+     "kicker": "Negocios · México",
+     "titular": "Las exportaciones de México saltan 44.3% en noviembre y perfilan récord anual",
+     "titularCorto": "Exportaciones de México: +44.3%",
+     "bajada": "El país suma US$794,524 millones de enero a noviembre, según el INEGI. El motor es la manufactura no automotriz, ligada a equipo de cómputo y centros de datos de IA; los autos casi no avanzaron.",
+     "fuente": "El Financiero",
+     "url": "https://www.elfinanciero.com.mx/economia/2026/12/24/exportaciones-en-mexico-repuntan-44-por-ciento-y-perfilan-record-para-este-ano/",
+     "dato": {
+      "cifra": "+44.3%",
+      "contexto": "Alza anual de las exportaciones mexicanas en noviembre"
+     }
+    },
+    {
+     "kicker": "Negocios · México",
+     "titular": "La inflación en México repunta a 4.68%, su nivel más alto desde octubre de 2024",
+     "titularCorto": "Inflación en México: 4.68%",
+     "bajada": "Los precios subieron 1.02% solo en la primera quincena de diciembre, contra 0.17% hace un año. El repunte pega en plena temporada navideña y le deja menos margen a Banxico para bajar la tasa.",
+     "fuente": "La Razón",
+     "url": "https://www.razon.com.mx/negocios/2026/12/23/inflacion-en-mexico-llega-a-468-anual-en-la-primera-quincena-de-diciembre-inegi/",
+     "dato": {
+      "cifra": "4.68%",
+      "contexto": "Inflación anual en la primera quincena de diciembre"
+     }
+    },
+    {
+     "kicker": "Tecnología · México",
+     "titular": "México llega a 30,200 especialistas en IA, pero el empleo junior crece solo 3%",
+     "titularCorto": "IA: más expertos, menos juniors",
+     "bajada": "El talento con habilidades de IA creció 113% en doce meses, estima CBRE. A la vez, la contratación de entrada se frenó: una alerta para recién egresados y escuelas.",
+     "fuente": "Mexico Business News",
+     "url": "https://mexicobusiness.news/es/talent/news/mexico-inicia-2027-con-30200-expertos-en-ia-segun-cbre",
+     "dato": {
+      "cifra": "+113%",
+      "contexto": "Alza anual del talento con habilidades de IA en México"
+     }
+    },
+    {
+     "kicker": "Tecnología · México",
+     "titular": "Emprendedores llevan CoDi e IA a taquerías y cafetales en 725 proyectos",
+     "titularCorto": "CoDi e IA llegan a la taquería",
+     "bajada": "El Hackatón México 2026 reunió a cerca de 2,800 emprendedores de siete ciudades. Una plataforma que vende café chiapaneco por WhatsApp y CoDi facturó más de medio millón de pesos en cuatro días.",
+     "fuente": "Cobertura 360",
+     "url": "https://cobertura360.mx/2026/12/23/negocios/pagos-codi-inteligencia-artificial-hackaton-mexico-2026/",
+     "dato": {
+      "cifra": "725",
+      "contexto": "Proyectos registrados en el Hackatón México 2026"
+     }
+    },
+    {
+     "kicker": "Administración · México",
+     "titular": "Sener y CFE asignan 46 proyectos de energía renovable por US$13,800 millones",
+     "titularCorto": "46 proyectos de energía renovable",
+     "bajada": "Son 39 solares y 7 eólicos que sumarán 9,203 MW al sistema eléctrico. Participan 17 grupos empresariales y la construcción arranca en 2027, con la CFE como propietaria.",
+     "fuente": "La Razón",
+     "url": "https://www.razon.com.mx/negocios/2026/12/23/sener-y-cfe-asignan-46-proyectos-de-energia-renovable-por-13800-mdd-bajo-esquema-mixto/",
+     "dato": {
+      "cifra": "US$13,800M",
+      "contexto": "Inversión en 46 proyectos mixtos de energía renovable"
+     }
+    },
+    {
+     "kicker": "Administración · México",
+     "titular": "Promulgan la reforma a seguros médicos: portabilidad e ingreso hasta los 70 años",
+     "titularCorto": "Seguros médicos: nuevas reglas",
+     "bajada": "El decreto permite cambiar de aseguradora con portabilidad, obliga a ofrecer planes a mayores de 60 años y fija 4 horas de respuesta en urgencias. Falta ver cómo ajustan las primas las compañías.",
+     "fuente": "Ámbito",
+     "url": "https://www.ambito.com/mexico/informacion-general/claudia-sheinbaum-aplica-decreto-la-reforma-seguros-gastos-medicos-garantizan-portabilidad-cobertura-los-70-anos-y-respuesta-4-horas-urgencias-n6358989",
+     "dato": {
+      "cifra": "4 horas",
+      "contexto": "Límite de respuesta en urgencias que fija la reforma"
+     }
+    },
+    {
+     "kicker": "Tecnología · Internacional",
+     "titular": "Las llamadas de emergencia por ciberataques a Cloudflare saltan 3,000%",
+     "titularCorto": "Ciberataques con IA: +3,000%",
+     "bajada": "La empresa atribuye el salto de diciembre a hackers que usan agentes de IA contra gobiernos y empresas. La saturación es tal que varias firmas de ciberseguridad ya rechazan víctimas.",
+     "fuente": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
+     "dato": {
+      "cifra": "+3,000%",
+      "contexto": "Llamadas de emergencia a Cloudflare desde el 1 de diciembre"
+     }
+    },
+    {
+     "kicker": "Tecnología · Internacional",
+     "titular": "En Anthropic, los agentes de IA ya superan 10 a 1 a los empleados humanos",
+     "titularCorto": "Anthropic: 10 agentes por humano",
+     "bajada": "Empleados y dos informes del laboratorio independiente METR describen una \"empresa fantasma\" de agentes que trabaja más rápido que su gente. METR concluye que los controles aún son insuficientes.",
+     "fuente": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+     "dato": {
+      "cifra": "10 a 1",
+      "contexto": "Tamaño de la fuerza de agentes de IA frente a la plantilla humana"
+     }
+    },
+    {
+     "kicker": "Negocios · Internacional",
+     "titular": "China sopesa vetar la exportación de tierras raras por la ley de chips de EE.UU.",
+     "titularCorto": "China sopesa vetar tierras raras",
+     "bajada": "Pekín analiza nuevas trabas, incluida una posible prohibición total, tras la ley aprobada en el Congreso de EE.UU. La tregua comercial entre ambos vence el 10 de enero.",
+     "fuente": "The Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/23/china-rare-earth-exports-us-curbs-ai-chips",
+     "dato": {
+      "cifra": "10 enero",
+      "contexto": "Vence la tregua comercial entre Estados Unidos y China"
+     }
+    },
+    {
+     "kicker": "Negocios · Internacional",
+     "titular": "La inflación PCE de EE.UU. baja a 3.8%, pero la subyacente toca máximo de 3 años",
+     "titularCorto": "EE.UU.: la inflación no cede",
+     "bajada": "El componente subyacente llegó a 3.4% anual en noviembre, con cuatro meses al alza. Con el PIB creciendo 4.3%, siguen vivas las apuestas de tasas más altas en 2027, un dilema también para Banxico.",
+     "fuente": "NAW",
+     "url": "https://www.naw.org/mdm/news/pce-inflation-eases-to-3-8-in-november-as-core-rate-hits-3-year-high/",
+     "dato": {
+      "cifra": "3.4%",
+      "contexto": "Inflación PCE subyacente de EE.UU., máximo en tres años"
+     }
+    },
+    {
+     "kicker": "Tecnología · Internacional",
+     "titular": "SK hynix aportará US$10,000 millones en efectivo a un fondo de IA y chips",
+     "titularCorto": "SK hynix pone US$10,000M en IA",
+     "bajada": "El fabricante surcoreano de memoria hará los pagos en exhibiciones durante los próximos doce meses a un fondo externo. Busca capitalizar el crecimiento de largo plazo del ecosistema de IA.",
+     "fuente": "Yonhap",
+     "url": "https://en.yna.co.kr/view/AEN20261224000800320",
+     "dato": {
+      "cifra": "US$10,000M",
+      "contexto": "En efectivo, a un fondo externo de IA y semiconductores"
+     }
+    },
+    {
+     "kicker": "Administración · Internacional",
+     "titular": "Sam Altman pide una agencia federal en EE.UU. para vigilar la IA más avanzada",
+     "titularCorto": "Altman pide una agencia para la IA",
+     "bajada": "El CEO de OpenAI propone límites comunes de capacidad y requisitos de seguridad antes de escalar los modelos. La idea pondría un piso común, pero también podría elevar la barrera para nuevos competidores.",
+     "fuente": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/"
+    }
+   ],
+   "radar": [
+    {
+     "titular": "Banxico mantiene su tasa en 6.25%",
+     "detalle": "La decisión, de la semana pasada, llegó con tono cauteloso."
+    },
+    {
+     "titular": "El transporte aéreo sube 24.49%",
+     "detalle": "Fue una de las alzas de la primera quincena de diciembre en México."
+    },
+    {
+     "titular": "Última convocatoria eléctrica, el 15 de enero",
+     "detalle": "Será la tercera del esquema mixto de energía renovable con la CFE."
+    }
+   ]
+  },
   {
    "fecha": "2026-12-23",
    "fechaLabel": "23 DIC 2026",
