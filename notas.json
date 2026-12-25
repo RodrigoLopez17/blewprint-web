@@ -1,6 +1,170 @@
 {
- "actualizado": "24 dic 2026, 05:34 (hora de Mérida)",
+ "actualizado": "25 dic 2026, 05:34 (hora de Mérida)",
  "ediciones": [
+  {
+   "fecha": "2026-12-25",
+   "fechaLabel": "25 DIC 2026",
+   "notas": [
+    {
+     "kicker": "Tecnología · Internacional",
+     "titular": "Nvidia invirtió al menos US$70,000 millones en 148 rondas de IA en 2026",
+     "titularCorto": "Nvidia, el banco central de la IA",
+     "bajada": "El fabricante de chips financió laboratorios, neoclouds y startups, incluidos clientes que compran sus GPU. Si modera el ritmo en 2027, como advierten analistas, lo sentiría toda la cadena de la IA.",
+     "dato": {
+      "cifra": "US$70,000M",
+      "contexto": "Inversión mínima de Nvidia en 2026, en 148 rondas"
+     },
+     "fuente": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/23/nvidia-investment-spree-2026.html"
+    },
+    {
+     "kicker": "Negocios · Internacional",
+     "titular": "Estados Unidos y China extienden su tregua hasta el 10 de julio de 2027",
+     "titularCorto": "EE.UU. y China: 6 meses más de tregua",
+     "bajada": "La prórroga de seis meses mantiene los topes arancelarios y el suministro de minerales críticos hacia EE.UU. Desactiva por ahora el riesgo de una guerra comercial el 10 de enero.",
+     "dato": {
+      "cifra": "6 meses",
+      "contexto": "Extensión de la tregua, vigente hasta el 10 de julio de 2027"
+     },
+     "fuente": "Al Jazeera",
+     "url": "https://www.aljazeera.com/economy/2026/12/24/us-and-china-extend-trade-truce-by-6-months-trump-administration-says"
+    },
+    {
+     "kicker": "Tecnología · México",
+     "titular": "Handle, insurtech mexicana de agentes de IA, llega a US$2.5 millones en 6 meses",
+     "titularCorto": "Handle: de cero a US$2.5M en 6 meses",
+     "bajada": "La cifra es valor contratado anualizado, con un equipo de 40 personas y más de 150 brokers. Muestra que la IA aplicada a industrias muy manuales, como los seguros, ya consigue contratos.",
+     "dato": {
+      "cifra": "US$2.5M",
+      "contexto": "Valor contratado anualizado, a seis meses de su fundación"
+     },
+     "fuente": "El Maya Mx",
+     "url": "https://elmaya.mx/handle-pasa-de-cero-a-2-5-millones-de-dolares-en-ingresos-en-seis-meses-con-mas-de-150-brokers-usando-sus-agentes-de-ia/"
+    },
+    {
+     "kicker": "Negocios · México",
+     "titular": "La Bolsa mexicana supera los 70,820 puntos y el peso liga cuatro alzas",
+     "titularCorto": "La BMV sube y el peso liga 4 alzas",
+     "bajada": "El IPC ganó 1.41% en la semana y el dólar cerró por debajo de 20 pesos. Da un respiro de fin de año a las empresas importadoras, antes de las minutas de la Fed.",
+     "dato": {
+      "cifra": "+1.41%",
+      "contexto": "Alza semanal del IPC, que cerró en 70,820.65 unidades"
+     },
+     "fuente": "Infobae / EFE",
+     "url": "https://www.infobae.com/america/agencias/2026/12/24/la-bolsa-de-mexico-avanza-un-141-en-la-semana-y-alcanza-las-7082065-unidades/"
+    },
+    {
+     "kicker": "Administración · Internacional",
+     "titular": "Un tribunal de Países Bajos frena la venta de los lentes inteligentes de Meta",
+     "titularCorto": "Países Bajos frena los lentes de Meta",
+     "bajada": "La corte también prohíbe usar grabaciones de residentes para entrenar IA; la empresa apelará. El fallo puede sentar precedente en la Unión Europea para dispositivos con cámara.",
+     "dato": {
+      "cifra": "€100,000",
+      "contexto": "Multa diaria máxima si no cumple a más tardar el 18 de enero"
+     },
+     "fuente": "The Guardian",
+     "url": "https://www.theguardian.com/technology/2026/dec/24/netherlands-dutch-court-bans-meta-smart-glasses-sales-privacy-concerns"
+    },
+    {
+     "kicker": "Negocios · México",
+     "titular": "Las cenas de Navidad y Año Nuevo dejarán $214,000 millones de pesos",
+     "titularCorto": "Dos cenas, $214,000 millones de pesos",
+     "bajada": "Concanaco estima $107,000 millones por cada noche. El consumo de temporada sostiene a comercios y restaurantes, pero el cliente cuida más el precio y se mueve a festejar en casa.",
+     "dato": {
+      "cifra": "$214,000M",
+      "contexto": "Pesos de derrama estimada por las cenas de Navidad y Año Nuevo"
+     },
+     "fuente": "La Crónica de Hoy",
+     "url": "https://www.cronica.com.mx/nacional/2026/12/22/cenas-de-navidad-costaran-entre-3800-y-4300-pesos-concanaco-se-espera-derrama-economica-de-107-mmdp/"
+    },
+    {
+     "kicker": "Tecnología · México",
+     "titular": "Mercado Pago crece 90% en transferencias en México y unificará SPEI, CoDi y DiMo",
+     "titularCorto": "Mercado Pago: +90% en transferencias",
+     "bajada": "En 2027 juntará todo en un solo apartado para pagar con CLABE, tarjeta, celular o QR. La jugada reduce la fricción de los pagos digitales y presiona a la banca tradicional.",
+     "dato": {
+      "cifra": "+90%",
+      "contexto": "Alza de las transferencias en su plataforma en un año"
+     },
+     "fuente": "El Economista",
+     "url": "https://www.eleconomista.com.mx/sectorfinanciero/mercado-pago-ampliara-2027-apuesta-homologacion-transferencias-digitales-20261222-850351.html"
+    },
+    {
+     "kicker": "Administración · México",
+     "titular": "Sheinbaum evita dar fecha para un acuerdo arancelario con Estados Unidos",
+     "titularCorto": "Aranceles: sin fecha para el acuerdo",
+     "bajada": "La presidenta reconoce que las negociaciones \"no han sido sencillas\" y rechaza exigencias ajenas al T-MEC. La incertidumbre para invertir en México seguirá abierta al entrar 2027.",
+     "dato": {
+      "cifra": "2 años",
+      "contexto": "Tiempo que casi suman ya las negociaciones arancelarias"
+     },
+     "fuente": "El Independiente",
+     "url": "https://elindependiente.mx/nacional/2026/12/23/eu-presiona-a-mexico-y-complica-acuerdo-arancelario-sheinbaum/"
+    },
+    {
+     "kicker": "Administración · México",
+     "titular": "Hacienda sube el apoyo al diésel a 47.12% y casi quita el de la gasolina regular",
+     "titularCorto": "Diésel con apoyo, gasolina casi sin él",
+     "bajada": "Del 26 al 31 de diciembre, la regular tendrá un estímulo de 2.40% y la Premium, ninguno. Hacienda busca contener el costo del transporte de mercancías sin sacrificar recaudación.",
+     "dato": {
+      "cifra": "47.12%",
+      "contexto": "Estímulo al IEPS del diésel, del 26 al 31 de diciembre"
+     },
+     "fuente": "La Jornada",
+     "url": "https://www.jornada.com.mx/noticia/2026/12/24/economia/shcp-da-apoyo-minimo-a-gasolina-regular-y-mantiene-sin-estimulo-la-premium"
+    },
+    {
+     "kicker": "Tecnología · Internacional",
+     "titular": "Google acelera la venta de sus chips TPU y le abre competencia a Nvidia",
+     "titularCorto": "Google le compite a Nvidia con sus TPU",
+     "bajada": "Los ingresos de Google Cloud subieron 103% en el tercer trimestre, con fuerte empuje de estos chips. Las grandes tecnológicas ganan palanca para negociar el precio del cómputo de IA.",
+     "dato": {
+      "cifra": "+103%",
+      "contexto": "Alza anual de los ingresos de Google Cloud en el 3T26"
+     },
+     "fuente": "TIKR",
+     "url": "https://www.tikr.com/blog/alphabets-tpu-chips-could-be-the-new-aws-thats-bad-news-for-nvidias-pricing-power?ref=yahoofinance&tlnk=yf-261225-4xr2923v"
+    },
+    {
+     "kicker": "Negocios · Internacional",
+     "titular": "Wall Street cierra Nochebuena al alza y liga su segunda semana ganadora",
+     "titularCorto": "Wall Street liga dos semanas al alza",
+     "bajada": "El S&P 500 subió 0.7% y el Dow Jones, 432 puntos, con el rebote de los centros de datos de IA y la tregua con China. Vuelve el apetito por riesgo, con la mira en las tasas de la Fed.",
+     "dato": {
+      "cifra": "+0.7%",
+      "contexto": "Avance del S&P 500 en la jornada corta del 24 de diciembre"
+     },
+     "fuente": "AP News",
+     "url": "https://apnews.com/article/stocks-markets-us-china-tech-oil-trade-ceabc709c06e206927e661735bf34927"
+    },
+    {
+     "kicker": "Negocios · Internacional",
+     "titular": "Bitcoin sube casi 5% en Navidad y ronda los US$50,000",
+     "titularCorto": "Bitcoin ronda los US$50,000",
+     "bajada": "Lo impulsan el petróleo más barato y el rebote de las tecnológicas. Es un respiro en días de baja liquidez: en los últimos tres meses acumuló una caída de más de 40%.",
+     "dato": {
+      "cifra": "US$50,000",
+      "contexto": "Nivel que ronda Bitcoin la mañana del 25 de diciembre"
+     },
+     "fuente": "CoinDesk",
+     "url": "https://www.coindesk.com/markets/2026/12/25/bitcoin-climbs-toward-usd50-000-as-oil-slides-and-tech-stocks-bounce"
+    }
+   ],
+   "radar": [
+    {
+     "titular": "El Brent cae 3.5%, a US$90.65",
+     "detalle": "Bajó el miércoles, luego de que Trump descartara ataques inminentes a Irán."
+    },
+    {
+     "titular": "Zcash salta 15% y supera los US$800",
+     "detalle": "Lideró las alzas entre las criptomonedas grandes, con +25% en siete días."
+    },
+    {
+     "titular": "Minutas de la Fed, la próxima semana",
+     "detalle": "El mercado vigila posibles alzas de tasas en enero y marzo."
+    }
+   ]
+  },
   {
    "fecha": "2026-12-24",
    "fechaLabel": "24 DIC 2026",
