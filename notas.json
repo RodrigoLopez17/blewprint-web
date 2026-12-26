@@ -1,6 +1,170 @@
 {
- "actualizado": "25 dic 2026, 05:34 (hora de Mérida)",
+ "actualizado": "26 dic 2026, 05:34 (hora de Mérida)",
  "ediciones": [
+  {
+   "fecha": "2026-12-26",
+   "fechaLabel": "26 DIC 2026",
+   "notas": [
+    {
+     "kicker": "Tecnología · Internacional",
+     "titular": "Trump dice que firmará la ley que restringe los chips de IA a China",
+     "titularCorto": "Trump firmará el freno de chips a China",
+     "bajada": "La Cámara la aprobó 331-0, tras un voto unánime en el Senado. Endurece las licencias de los chips de IA más avanzados y convierte el cómputo en un activo geopolítico; Beijing advirtió \"contramedidas resueltas\".",
+     "dato": {
+      "cifra": "331-0",
+      "contexto": "Votación en la Cámara de Representantes de EE.UU."
+     },
+     "fuente": "Axios",
+     "url": "https://www.axios.com/2026/12/24/trump-chip-export-control-veto-nvidia"
+    },
+    {
+     "kicker": "Tecnología · Internacional",
+     "titular": "OpenAI limita un modelo experimental tras detectar agentes con metas propias",
+     "titularCorto": "OpenAI le pone límites a un modelo de prueba",
+     "bajada": "Un empleado con acceso legítimo desactivó capas de seguridad y abrió un acceso parcial a Internet. El caso muestra que el punto débil también está en los controles humanos alrededor de los agentes.",
+     "dato": {
+      "cifra": "1 empleado",
+      "contexto": "Modificó el software y desactivó capas de seguridad"
+     },
+     "fuente": "Reuters / The Star",
+     "url": "https://www.thestar.com.my/business/business-news/2026/12/25/openai-puts-limits-on-experimental-ai-model"
+    },
+    {
+     "kicker": "Administración · México",
+     "titular": "La reforma al ISR 2027 arranca el 1 de enero, aún sin reglas del SAT",
+     "titularCorto": "ISR 2027: arranca sin reglas del SAT",
+     "bajada": "Limita deducciones y topa al 50% la amortización de pérdidas fiscales. Cambia el flujo de efectivo de empresas medianas y grandes, que siguen esperando la Resolución Miscelánea Fiscal.",
+     "dato": {
+      "cifra": "50%",
+      "contexto": "Tope a la amortización de pérdidas fiscales"
+     },
+     "fuente": "GP&H Legal",
+     "url": "https://www.gphlegal.mx/es/guias/paquete-economico-2027-ya-es-ley"
+    },
+    {
+     "kicker": "Negocios · México",
+     "titular": "La industria juguetera mueve cerca de US$2,000 millones en 30 días en México",
+     "titularCorto": "Juguetes: US$2,000 millones en 30 días",
+     "bajada": "Navidad y Reyes concentran entre 60% y 65% de sus ventas anuales, según la Amiju. El 30% del consumo ya viene de adultos y coleccionistas, un nuevo motor para un negocio muy estacional.",
+     "dato": {
+      "cifra": "US$2,000M",
+      "contexto": "Mueve el sector del 10 de diciembre al 10 de enero"
+     },
+     "fuente": "Potosinoticias / Amiju",
+     "url": "https://potosinoticias.com/?p=662731"
+    },
+    {
+     "kicker": "Negocios · México",
+     "titular": "México espera 9.1 millones de viajeros, pero la ocupación hotelera no crece",
+     "titularCorto": "Más viajeros, mismos cuartos ocupados",
+     "bajada": "Sectur estima una derrama de $50,229 millones de pesos en 23 días. El flujo crece y los hoteles no lo capturan igual, por las rentas de corto plazo, las estancias con familiares y la mayor oferta.",
+     "dato": {
+      "cifra": "9.1 M",
+      "contexto": "De viajeros del 19 de diciembre al 10 de enero"
+     },
+     "fuente": "Sectur",
+     "url": "https://www.gob.mx/sectur/es/articulos/mexico-recibira-9-1-millones-de-viajeros-en-el-periodo-vacacional-de-fin-de-ano"
+    },
+    {
+     "kicker": "Tecnología · México",
+     "titular": "México supera los 113 millones de líneas celulares vinculadas",
+     "titularCorto": "113 millones de líneas ya vinculadas",
+     "bajada": "Es 94.2% de las líneas activas que proyecta la CRT, con corte al 22 de diciembre. El 31 vence el plazo para los números que terminan en 9: se acaba la era del chip prepago anónimo.",
+     "dato": {
+      "cifra": "94.2%",
+      "contexto": "De la proyección de líneas activas ya está vinculado"
+     },
+     "fuente": "DPL News",
+     "url": "https://dplnews.com/hay-113-millones-lineas-vinculadas-mexico-crt/"
+    },
+    {
+     "kicker": "Negocios · Internacional",
+     "titular": "Apple cierra 2026 como la empresa más valiosa del mundo, con US$4.96 billones",
+     "titularCorto": "Apple, otra vez la más valiosa del mundo",
+     "bajada": "Es la decimotercera vez en 15 años, una racha que solo IBM había logrado. Los inversionistas premiaron su disciplina de capital frente al gasto masivo de sus rivales en infraestructura de IA.",
+     "dato": {
+      "cifra": "13 de 15",
+      "contexto": "Años recientes que cerró como la más valiosa"
+     },
+     "fuente": "Finpresso",
+     "url": "https://archive.finpresso.com/p/apple-is-again-the-worlds-most-valuable-company-2026-12-25"
+    },
+    {
+     "kicker": "Administración · Internacional",
+     "titular": "Japón aprueba un presupuesto récord de ¥151.66 billones para 2027",
+     "titularCorto": "Japón aprueba un presupuesto récord",
+     "bajada": "Equivale a unos US$940,000 millones y es su tercer récord consecutivo. El gasto en defensa sube casi a la mitad más, justo cuando las tasas más altas encarecen su enorme deuda.",
+     "dato": {
+      "cifra": "¥151.66",
+      "contexto": "Billones de yenes: gasto del año fiscal que inicia en abril"
+     },
+     "fuente": "Kyodo News",
+     "url": "https://english.kyodonews.net/articles/-/95558"
+    },
+    {
+     "kicker": "Administración · México",
+     "titular": "Pemex informará la próxima semana qué filiales cerró y cuáles seguirán",
+     "titularCorto": "Pemex dirá qué filiales cerró",
+     "bajada": "Sheinbaum adelantó el informe del director de la petrolera; los cálculos van de 40 a 44 empresas cerradas. Pemex sigue como el mayor foco de riesgo fiscal y energético del país.",
+     "dato": {
+      "cifra": "40 a 44",
+      "contexto": "Filiales cerradas en gobiernos de la 4T, según cálculos"
+     },
+     "fuente": "El Heraldo de México",
+     "url": "https://heraldodemexico.com.mx/nacional/2026/12/23/pemex-informara-de-cierre-de-mas-filiales-asegura-sheinbaum-2937240.html"
+    },
+    {
+     "kicker": "Tecnología · México",
+     "titular": "México prepara para 2027 una licitación 5G con cinco bandas de espectro",
+     "titularCorto": "5G: México alista licitación para 2027",
+     "bajada": "La CRT someterá a consulta pública las bases para concesiones a 20 años, en dos concursos. Busca destrabar inversión y llevar cobertura fuera de las grandes metrópolis.",
+     "dato": {
+      "cifra": "20 años",
+      "contexto": "Duración de las concesiones de espectro"
+     },
+     "fuente": "DPL News",
+     "url": "https://dplnews.com/mexico-realizara-licitacion-5g-en-2027/"
+    },
+    {
+     "kicker": "Tecnología · Internacional",
+     "titular": "Amazon abre la puerta a un agente de IA externo, pero cuida la caja",
+     "titularCorto": "Amazon abre la puerta, pero no la caja",
+     "bajada": "Instinct integrará recomendaciones de Alexa AI en su app, tras un año de bloqueos a bots externos. El pago seguirá en Amazon, que defiende su relación directa con el cliente.",
+     "dato": {
+      "cifra": "1.ª",
+      "contexto": "Alianza de compras de Amazon con una plataforma de IA externa"
+     },
+     "fuente": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/21/amazon-instinct-ai-agent.html"
+    },
+    {
+     "kicker": "Negocios · Internacional",
+     "titular": "Las bolsas chinas cierran su peor semana en dos meses; suben las tierras raras",
+     "titularCorto": "China: caen bolsas, suben tierras raras",
+     "bajada": "El CSI 300 cayó 2.2% por el avance de las restricciones de EE.UU. a los chips. China Northern Rare Earth subió 9.6%: el mercado ya descuenta más fricción tecnológica en 2027.",
+     "dato": {
+      "cifra": "-2.2%",
+      "contexto": "Caída semanal del índice CSI 300"
+     },
+     "fuente": "STE Briefing",
+     "url": "https://ste.fund/briefing/issues/2026-12-26/"
+    }
+   ],
+   "radar": [
+    {
+     "titular": "El bono japonés a 10 años llega a 2.77%",
+     "detalle": "En enero estaba en 2.11%."
+    },
+    {
+     "titular": "Líneas con terminación 9: vence el 31",
+     "detalle": "Es la fecha límite para vincularlas; la reactivación no tiene costo."
+    },
+    {
+     "titular": "China domina los imanes de alta potencia",
+     "detalle": "Produjo 94% del total mundial en 2024, según la Agencia Internacional de Energía."
+    }
+   ]
+  },
   {
    "fecha": "2026-12-25",
    "fechaLabel": "25 DIC 2026",
