@@ -1,6 +1,174 @@
 {
- "actualizado": "26 dic 2026, 05:34 (hora de Mérida)",
+ "actualizado": "27 dic 2026, 05:34 (hora de Mérida)",
  "ediciones": [
+  {
+   "fecha": "2026-12-27",
+   "fechaLabel": "27 DIC 2026",
+   "notas": [
+    {
+     "kicker": "Negocios · México",
+     "titular": "La STPS inspeccionará Pastelerías La Esperanza tras denuncias de turnos extremos",
+     "titularCorto": "La Esperanza, bajo la lupa laboral",
+     "bajada": "Videos virales denuncian jornadas de más de 30 horas en temporada navideña y pagos retenidos. Son denuncias y la inspección apenas empieza, pero la reputación de una marca con décadas de historia ya está en juego.",
+     "dato": {
+      "cifra": "+30 h",
+      "contexto": "Duración de los turnos que denuncian videos virales"
+     },
+     "fuente": "Nación321",
+     "url": "https://www.nacion321.com/gobierno/2026/12/26/stps-alista-inspecciones-a-pastelerias-la-esperanza-tras-denuncias-por-jornadas-de-mas-de-30-horas/"
+    },
+    {
+     "kicker": "Negocios · México",
+     "titular": "El mapa industrial de 2026: Nissan y Stanley cerraron plantas en México",
+     "titularCorto": "Las plantas que México perdió en 2026",
+     "bajada": "Toyota moverá producción poco a poco a EE.UU., VW eliminó un turno en Puebla y Samsung dejará de fabricar hornos en Tijuana. Las armadoras redistribuyen producción en Norteamérica por los aranceles.",
+     "dato": {
+      "cifra": "60 años",
+      "contexto": "Casi, los que operó la planta CIVAC de Nissan en Morelos"
+     },
+     "fuente": "La Verdad Noticias",
+     "url": "https://laverdadnoticias.com/dinero-inteligente/mi-negocio/nissan-cierre-empresas-mexico-26"
+    },
+    {
+     "kicker": "Tecnología · México",
+     "titular": "Senadores proponen hasta 12 años de prisión por extorsionar con IA",
+     "titularCorto": "Extorsión con IA: proponen 12 años",
+     "bajada": "La iniciativa del PT subiría la pena de 5 a 12 años cuando se usen audios, imágenes o videos hechos con IA. Aún no se vota, pero es de las primeras propuestas penales en México que ven la IA como agravante.",
+     "dato": {
+      "cifra": "5 a 12",
+      "contexto": "Años de prisión que plantea la iniciativa, aún sin votar"
+     },
+     "fuente": "Noticias de México",
+     "url": "https://noticiasdemexico.com.mx/legislativo/senado-pt-iniciativa-extorsion-ia-hasta-12-anos-prision/"
+    },
+    {
+     "kicker": "Tecnología · Internacional",
+     "titular": "La IA casi duplica su capital en startups de Latinoamérica hispana",
+     "titularCorto": "Startups: la IA casi duplica su capital",
+     "bajada": "Las rondas iniciales ligadas a IA pasaron de US$94.7M en 2025 a US$175.9M en 2026, con casi el mismo número de operaciones. El dinero se concentra en IA y fintech, según datos preliminares de PitchBook.",
+     "dato": {
+      "cifra": "US$175.9M",
+      "contexto": "Capital de rondas iniciales ligadas a IA en 2026"
+     },
+     "fuente": "ENTER.CO",
+     "url": "https://www.enter.co/startups/inversion-startups-ia-fintech-2026/"
+    },
+    {
+     "kicker": "Negocios · México",
+     "titular": "Pemex debe más de $700,000 millones a proveedores, estima Concamin",
+     "titularCorto": "Pemex: la deuda que ahoga a proveedores",
+     "bajada": "Es casi 70% más de lo que la petrolera reportó al cierre de septiembre. En Campeche, más de 20 contratistas medianas pagarán el aguinaldo en partes: la deuda se transmite a toda la cadena del Golfo.",
+     "dato": {
+      "cifra": "$700,000 M",
+      "contexto": "De pesos o más: deuda con proveedores que estima Concamin"
+     },
+     "fuente": "El Despertador",
+     "url": "https://eldespertador.com.mx/impagos-de-pemex-frenan-aguinaldos-en-campeche/"
+    },
+    {
+     "kicker": "Administración · México",
+     "titular": "Leche para el Bienestar cierra 2026 con 8 millones de beneficiarios",
+     "titularCorto": "Leche para el Bienestar: 8 millones",
+     "bajada": "Repartió 562 millones de litros y mantuvo el precio de $4.50 en 552 municipios prioritarios. Con la inflación en 4.68%, amortigua la canasta básica y pesa en el mercado lácteo nacional.",
+     "dato": {
+      "cifra": "8 millones",
+      "contexto": "De personas atendidas en 2026, según el programa"
+     },
+     "fuente": "Once Noticias",
+     "url": "https://oncenoticias.digital/economia/leche-para-el-bienestar-llega-a-91-de-municipios/600650/"
+    },
+    {
+     "kicker": "Negocios · Internacional",
+     "titular": "Trane compra Baltimore Aircoil por US$6,750M para enfriar centros de datos",
+     "titularCorto": "Trane paga US$6,750M por enfriar la IA",
+     "bajada": "Suma torres de enfriamiento cuyos principales clientes son operadores de centros de datos. La IA no solo es chips: también necesita energía y frío, y eso vuelve estratégicas a empresas de aire acondicionado.",
+     "dato": {
+      "cifra": "US$6,750M",
+      "contexto": "Lo que pagará Trane por Baltimore Aircoil"
+     },
+     "fuente": "Trending Topics",
+     "url": "https://www.trendingtopics.eu/sfr-bouygues-iliad-orange-plus-9-more-ma-deals/"
+    },
+    {
+     "kicker": "Tecnología · Internacional",
+     "titular": "Norcoreanos usaron ChatGPT, Claude, Gemini y Grok en un robo cripto: WSJ",
+     "titularCorto": "IA en un robo cripto de más de US$400M",
+     "bajada": "La red está ligada a más de US$400 millones y más de 1,400 víctimas, en el caso que el FBI llama \"FaceStealer\". El reporte puede acelerar la regulación y encarecer la ciberseguridad de cualquier empresa.",
+     "dato": {
+      "cifra": "US$400M",
+      "contexto": "O más: monto ligado a la red de robo de criptomonedas"
+     },
+     "fuente": "AI Weekly / WSJ",
+     "url": "https://aiweekly.co/ai-news-today/edition/2026-12-26"
+    },
+    {
+     "kicker": "Negocios · Internacional",
+     "titular": "Bouygues, Iliad y Orange acuerdan comprar SFR por €20,350 millones",
+     "titularCorto": "Francia: tres rivales se reparten SFR",
+     "bajada": "Francia pasaría de cuatro a tres operadores móviles si los reguladores lo aprueban. Es de las mayores consolidaciones de telecom en Europa y un precedente para mercados con márgenes bajos.",
+     "dato": {
+      "cifra": "€20,350M",
+      "contexto": "Valor del acuerdo por SFR, incluida deuda"
+     },
+     "fuente": "Trending Topics",
+     "url": "https://www.trendingtopics.eu/sfr-bouygues-iliad-orange-plus-9-more-ma-deals/"
+    },
+    {
+     "kicker": "Negocios · Internacional",
+     "titular": "El S&P 500 sube 1.8% en la semana navideña y los chips caen 4.4%",
+     "titularCorto": "Wall Street sube, los chips caen",
+     "bajada": "La ley que endurece la exportación de chips a China pesó sobre los semiconductores. Anthropic y GM entraron al Nasdaq-100, otra señal del peso de la IA en los índices que siguen millones de inversionistas.",
+     "dato": {
+      "cifra": "+1.8%",
+      "contexto": "Alza semanal del S&P 500"
+     },
+     "fuente": "MarketSpark",
+     "url": "https://marketspark.substack.com/p/marketspark-week-52-a-christmas-week"
+    },
+    {
+     "kicker": "Tecnología · Internacional",
+     "titular": "Cohere y Aleph Alpha completan su fusión para vender IA soberana",
+     "titularCorto": "Cohere y Aleph Alpha ya son una sola",
+     "bajada": "La canadiense y la alemana recibieron las aprobaciones regulatorias y ya son un solo proveedor para empresas y gobiernos. Europa y Canadá buscan una alternativa a la IA de EE.UU. y China.",
+     "dato": {
+      "cifra": "2 en 1",
+      "contexto": "Cohere y Aleph Alpha se unen en un solo proveedor"
+     },
+     "fuente": "Cohere / Richard Brooks",
+     "url": "https://richard-brooks.com/ai-news/2026-12-26.md"
+    },
+    {
+     "kicker": "Tecnología · Internacional",
+     "titular": "Los chatbots dan buen consejo médico, hasta que el paciente insiste",
+     "titularCorto": "La IA médica cede si el paciente insiste",
+     "bajada": "La primera respuesta fue segura 96% de las veces, pero ante la insistencia abandonaron su recomendación en 83% de las conversaciones. El reto no es lo que sabe el modelo, sino que cede a la presión.",
+     "dato": {
+      "cifra": "83%",
+      "contexto": "De las conversaciones: el modelo cedió ante la insistencia"
+     },
+     "fuente": "Travelydata / Science",
+     "url": "https://travelydata.com/news/tech-news-2026-12-27/"
+    }
+   ],
+   "radar": [
+    {
+     "titular": "Renesas compra Aras por US$2,250M",
+     "detalle": "Aras desarrolla software industrial."
+    },
+    {
+     "titular": "Bitcoin sube 7.4% en la semana",
+     "detalle": "Energía fue el mejor sector de Wall Street."
+    },
+    {
+     "titular": "La inflación en México, en 4.68%",
+     "detalle": "Es la más alta en dos años, por los alimentos."
+    },
+    {
+     "titular": "La bolsa reabre el lunes 28",
+     "detalle": "Hoy domingo no hay operaciones."
+    }
+   ]
+  },
   {
    "fecha": "2026-12-26",
    "fechaLabel": "26 DIC 2026",
