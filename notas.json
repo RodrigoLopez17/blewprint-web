@@ -1,6 +1,174 @@
 {
- "actualizado": "27 dic 2026, 05:34 (hora de Mérida)",
+ "actualizado": "28 dic 2026, 05:34 (hora de Mérida)",
  "ediciones": [
+  {
+   "fecha": "2026-12-28",
+   "fechaLabel": "28 DIC 2026",
+   "notas": [
+    {
+     "kicker": "Negocios · México",
+     "titular": "México suma 632,080 ocupados en 2026, pero pierde 204,189 empleos formales",
+     "titularCorto": "México crea empleo, casi todo informal",
+     "bajada": "La informalidad sumó 836,269 ocupaciones entre diciembre de 2025 y noviembre de 2026, según la ENOE del INEGI. Menos empleo formal significa menos seguridad social, menos crédito y menos recaudación.",
+     "dato": {
+      "cifra": "-204,189",
+      "contexto": "Empleos formales, de diciembre de 2025 a noviembre de 2026"
+     },
+     "fuente": "El Economista vía Beloud",
+     "url": "https://www.beloud.com/news/154427512"
+    },
+    {
+     "kicker": "Negocios · México",
+     "titular": "El peso inicia la última semana de 2026 con una caída anual de 10.30%",
+     "titularCorto": "El peso pierde 10.30% en el año",
+     "bajada": "Abrió el domingo en Asia en 19.8627 por dólar, 0.10% abajo, tras ganar 1.46% la semana pasada. La depreciación encarece importaciones e insumos en dólares, justo con la inflación en 4.68%.",
+     "dato": {
+      "cifra": "-10.30%",
+      "contexto": "Lo que retrocede el peso frente al dólar en 2026"
+     },
+     "fuente": "El Economista vía Zócalo",
+     "url": "https://www.zocalo.com.mx/peso-mexicano-se-deprecia-0-10-en-la-apertura-del-mercado-asiatico/"
+    },
+    {
+     "kicker": "Tecnología · México",
+     "titular": "El 37% de las empresas en México ya implementa agentes de IA, según KPMG",
+     "titularCorto": "Agentes de IA: México supera al mundo",
+     "bajada": "Supera el 34% global, según el informe Global AI Pulse Q3 2026. La IA pasa de contestar preguntas a ejecutar tareas: cambia cómo se organizan los equipos, abre riesgos de seguridad y exige supervisión humana.",
+     "dato": {
+      "cifra": "37%",
+      "contexto": "De las empresas encuestadas en México; a nivel global es 34%"
+     },
+     "fuente": "El Imparcial",
+     "url": "https://www.elimparcial.com/tecnologia/2026/12/27/los-agentes-de-ia-ganan-terreno-en-las-empresas-mexicanas-asi-comienzan-a-transformar-sus-operaciones/"
+    },
+    {
+     "kicker": "Tecnología · México",
+     "titular": "Los data centers en México requieren US$7,000 millones en red eléctrica",
+     "titularCorto": "Data centers: faltan US$7,000M en luz",
+     "bajada": "Hoy consumen 279 MW y la demanda llegaría a 1,730 MW en 2031, calcula la MEXDC. Sin energía suficiente, México no aprovecha su cercanía con EE.UU. para atraer la infraestructura de la IA.",
+     "dato": {
+      "cifra": "US$7,000M",
+      "contexto": "Mínimo que se necesita para garantizar el suministro, según MEXDC"
+     },
+     "fuente": "Energy Magazine",
+     "url": "https://energymagazine.mx/2026/12/data-centers-en-mexico-requieren-7-mil-mdd-en-infraestructura-electrica/"
+    },
+    {
+     "kicker": "Administración · México",
+     "titular": "México rechaza la vía militar en Cuba, horas antes del ataque de EE.UU.",
+     "titularCorto": "México rechaza el uso de la fuerza en Cuba",
+     "bajada": "La Cancillería reiteró el domingo su \"firme rechazo a la amenaza o al uso de la fuerza\" y su respaldo al fin del embargo. Cuba se suma como otro frente con Washington en plena negociación comercial.",
+     "dato": {
+      "cifra": "-97.4%",
+      "contexto": "Envíos de Pemex a Cuba: de 34,200 a 900 barriles diarios"
+     },
+     "fuente": "El Economista",
+     "url": "https://www.eleconomista.com.mx/politica/mexico-respalda-soberania-cuba-rechaza-eventual-intervencion-militar-estados-unidos-20261227-850827.html"
+    },
+    {
+     "kicker": "Administración · México",
+     "titular": "Hacienda defiende la deuda en 56.4% del PIB y descarta riesgo inminente",
+     "titularCorto": "Hacienda defiende la deuda: 56.4% del PIB",
+     "bajada": "Responde a un análisis de Reforma que advierte riesgo de perder el grado de inversión. Perderlo encarecería el crédito para gobierno, empresas e hipotecas; S&P ratificó la calificación en BBB el 9 de diciembre.",
+     "dato": {
+      "cifra": "56.4%",
+      "contexto": "Del PIB: deuda bruta del sector público federal en octubre"
+     },
+     "fuente": "Crónica Maya",
+     "url": "https://cronicamaya.com/cronica-economica/hacienda-defiende-la-sostenibilidad-de-la-deuda-y-descarta-una-perdida-inminente-del-grado-de-inversion/"
+    },
+    {
+     "kicker": "Tecnología · Internacional",
+     "titular": "OpenAI pagaría al menos US$90,000 millones en cómputo en 2027: The Information",
+     "titularCorto": "OpenAI y su cuenta de US$90,000M",
+     "bajada": "La estimación sube a entre US$120,000 y US$160,000 millones en 2028 y aumenta la presión para salir a bolsa. Si no crece al ritmo prometido, el golpe llega a Oracle, Microsoft, Amazon y los data centers.",
+     "dato": {
+      "cifra": "US$90,000M",
+      "contexto": "Pago mínimo en cómputo en 2027; estimación, no cifra oficial"
+     },
+     "fuente": "The Next Web",
+     "url": "https://thenextweb.com/news/openai-compute-bill-90-billion-2027-ipo"
+    },
+    {
+     "kicker": "Tecnología · Internacional",
+     "titular": "Trump no firmará la ley de chips contra China, pero dejará que entre en vigor",
+     "titularCorto": "Trump deja pasar la ley de chips sin firmar",
+     "bajada": "El jueves había dicho que la firmaría; el domingo escribió que daña la relación con China. La norma endurece el acceso chino a chips de IA, incluso vía nube, y es un riesgo directo para Nvidia.",
+     "dato": {
+      "cifra": "-2.97%",
+      "contexto": "Caída de Nvidia en operaciones extendidas"
+     },
+     "fuente": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/27/stock-market-today-live-updates.html"
+    },
+    {
+     "kicker": "Negocios · Internacional",
+     "titular": "EE.UU. ataca objetivos militares en Cuba; sube el petróleo y caen los futuros",
+     "titularCorto": "EE.UU. ataca Cuba y se mueven los mercados",
+     "bajada": "Trump anunció un \"ataque de precisión\" contra el programa de drones y misiles de la isla. La escalada, a 90 millas de Florida, tiene efectos en energía, migración y la relación con América Latina.",
+     "dato": {
+      "cifra": "US$81.21",
+      "contexto": "Precio del Brent, +0.4%, tras superar los US$82"
+     },
+     "fuente": "NBC Miami",
+     "url": "https://www.nbcmiami.com/news/local/cuba/what-we-know-about-how-the-strike-against-cuba-happened-target-weapons-used/3904718/"
+    },
+    {
+     "kicker": "Administración · Internacional",
+     "titular": "Trump llama a la Fed \"el mayor y más peligroso enemigo\" de Estados Unidos",
+     "titularCorto": "Trump sube el tono contra la Fed",
+     "bajada": "Pidió las tasas \"más bajas del mundo\" después de que la Fed subiera la suya a un rango de 4% a 4.25%. La presión sobre su independencia mete volatilidad en tasas y dólar, y le pega al peso y a Banxico.",
+     "dato": {
+      "cifra": "4.25%",
+      "contexto": "Techo del rango de la tasa de la Fed tras el alza de este mes"
+     },
+     "fuente": "DW",
+     "url": "https://www.dw.com/es/trump-dice-que-la-fed-es-el-mayor-enemigo-de-estados-unidos/a-80302560"
+    },
+    {
+     "kicker": "Negocios · Internacional",
+     "titular": "SMBC prevé tomar 51% de Yes Bank y el control del banco indio, según Nikkei",
+     "titularCorto": "Japón va por un banco de la India",
+     "bajada": "El grupo japonés ya era el mayor accionista, con 24.9%, y su inversión total superaría ¥1.3 billones. Los bancos de Japón buscan crecer en uno de los mercados de crédito más dinámicos del mundo.",
+     "dato": {
+      "cifra": "US$8,100M",
+      "contexto": "Inversión total prevista, equivalente a más de ¥1.3 billones"
+     },
+     "fuente": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/27/stock-market-today-live-updates.html"
+    },
+    {
+     "kicker": "Tecnología · Internacional",
+     "titular": "Hackers usan IA para atacar a más de 50 empresas de pagos en China: Caixin",
+     "titularCorto": "Ciberataques con IA a empresas de pagos",
+     "bajada": "Entraron por sistemas ERP y robaron varios millones de yuanes al menos a una. La IA acorta el tiempo entre hallar una falla y explotarla: cualquier empresa con pagos automatizados es un blanco.",
+     "dato": {
+      "cifra": "+50",
+      "contexto": "Empresas de pagos en China atacadas, según Caixin"
+     },
+     "fuente": "El Universo / EFE",
+     "url": "https://www.eluniverso.com/internacional/asia/ataques-informaticos-con-ia-afectan-a-mas-de-50-empresas-de-servicios-de-pago-en-china-nota/"
+    }
+   ],
+   "radar": [
+    {
+     "titular": "Primero levanta US$12 millones",
+     "detalle": "La startup mexicana de IA empresarial cerró su ronda semilla en agosto."
+    },
+    {
+     "titular": "Bitcoin cae 3.9%",
+     "detalle": "El oro también bajó 1%, a US$3,600."
+    },
+    {
+     "titular": "Las minutas de la Fed salen el miércoles",
+     "detalle": "Detallan la decisión de subir la tasa este mes."
+    },
+    {
+     "titular": "Vodafone reporta un ciberataque",
+     "detalle": "Pudo exponer datos bancarios de unos 25,000 clientes en Reino Unido."
+    }
+   ]
+  },
   {
    "fecha": "2026-12-27",
    "fechaLabel": "27 DIC 2026",
