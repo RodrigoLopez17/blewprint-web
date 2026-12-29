@@ -1,6 +1,174 @@
 {
- "actualizado": "28 dic 2026, 05:34 (hora de Mérida)",
+ "actualizado": "29 dic 2026, 05:34 (hora de Mérida)",
  "ediciones": [
+  {
+   "fecha": "2026-12-29",
+   "fechaLabel": "29 DIC 2026",
+   "notas": [
+    {
+     "kicker": "Negocios · México",
+     "titular": "El peso débil abre la posibilidad de un remanente de Banxico: Citi",
+     "titularCorto": "Peso débil, ¿dinero extra para el Gobierno?",
+     "bajada": "Con el dólar arriba de 19.60, Banxico ya habría compensado sus pérdidas acumuladas, estima Citi. Sería dinero extra para unas finanzas públicas presionadas, pero de una sola vez y no está garantizado.",
+     "dato": {
+      "cifra": "19.60",
+      "contexto": "Pesos por dólar: nivel desde el que habría remanente, según Citi"
+     },
+     "fuente": "El Economista",
+     "url": "https://www.eleconomista.com.mx/economia/depreciacion-peso-abre-posibilidad-remanente-banxico-gobierno-citi-20261228-851051.html"
+    },
+    {
+     "kicker": "Negocios · México",
+     "titular": "Cuba y las tormentas en EE.UU. presionan a aerolíneas y aeropuertos en bolsa",
+     "titularCorto": "El sector aéreo resiente a Cuba y el clima",
+     "bajada": "Asur, GAP, OMA y Aeroméxico bajaron el lunes aunque la BMV subió 0.31%; JetBlue cayó 5.43%. El Caribe mexicano depende del flujo aéreo, y rodear Cuba implica rutas más largas y más combustible.",
+     "dato": {
+      "cifra": "-5.43%",
+      "contexto": "Caída de JetBlue el lunes; Asur bajó 0.53%"
+     },
+     "fuente": "El Economista vía Gerente",
+     "url": "https://gerente.com/es-us/new-rss/ataque-de-estados-unidos-a-cuba-y-mal-clima-presionan-al-sector-aereo-en-bolsa/"
+    },
+    {
+     "kicker": "Tecnología · México",
+     "titular": "Científicos mexicanos entrenan una IA para mastografías en una MacBook Air",
+     "titularCorto": "IA para mastografías hecha en una laptop",
+     "bajada": "El método del CICESE y la Universidad de Sonora detectó en promedio 96% de las lesiones sospechosas o malignas. Podría servir a hospitales sin supercómputo; aún es experimental, no un dispositivo clínico aprobado.",
+     "dato": {
+      "cifra": "96%",
+      "contexto": "De las lesiones sospechosas o malignas, detectadas en promedio"
+     },
+     "fuente": "El Tiempo MX",
+     "url": "https://eltiempomx.com/noticia/2026/mexicanos-crean-ia-mastografias-macbook-air-96.html"
+    },
+    {
+     "kicker": "Tecnología · México",
+     "titular": "Clip y Plata concentran 82% del capital fintech de México en 2026",
+     "titularCorto": "Clip y Plata se llevan el capital fintech",
+     "bajada": "Juntaron US$905 millones de los US$1,110 millones anunciados en el año, según ENTER.CO. El dinero se concentra en pocos ganadores; para las fintech chicas, 2027 se ve más de deuda y fusiones que de rondas grandes.",
+     "dato": {
+      "cifra": "82%",
+      "contexto": "Del capital anunciado por fintech mexicanas en 2026"
+     },
+     "fuente": "ENTER.CO",
+     "url": "https://www.enter.co/fintech/fintech-mexico-2026-balance/"
+    },
+    {
+     "kicker": "Administración · México",
+     "titular": "Becas Bienestar cierran 2026 con casi 20 millones de beneficiarios",
+     "titularCorto": "Becas Bienestar: casi 20 millones",
+     "bajada": "La inversión anual es de $140,486 millones de pesos, informó Mario Delgado, de la SEP. Es uno de los gastos sociales que más crece: más consumo en los hogares y menos margen en el presupuesto.",
+     "dato": {
+      "cifra": "19.9 M",
+      "contexto": "Becarios de todos los niveles al cierre de 2026"
+     },
+     "fuente": "El Informador",
+     "url": "https://www.informador.mx/la-mananera-de-sheinbaum-de-hoy-lunes-28-de-diciembre-de-2026-lb202612280001.html"
+    },
+    {
+     "kicker": "Administración · México",
+     "titular": "Los subsidios a gasolinas y diésel costaron unos $80,000 millones en 2026",
+     "titularCorto": "Subsidio a combustibles: 80,000 mdp",
+     "bajada": "Es lo que el Gobierno dejó de recaudar por los estímulos al IEPS desde abril, dijo Sheinbaum, quien descartó apoyos extra. La cuenta se suma a la presión fiscal y deja menos colchón si sube el petróleo.",
+     "dato": {
+      "cifra": "80,000 mdp",
+      "contexto": "Recaudación no percibida en 2026, cifra aproximada"
+     },
+     "fuente": "Expansión vía Potosinoticias",
+     "url": "https://potosinoticias.com/2026/12/28/subsidios-a-combustibles-han-costado-80-mil-mdp-al-erario-durante-2026/"
+    },
+    {
+     "kicker": "Negocios · Internacional",
+     "titular": "La fiebre de la IA lleva el déficit comercial de EE.UU. a un récord",
+     "titularCorto": "La IA dispara el déficit de EE.UU.",
+     "bajada": "El déficit de bienes subió 8.7% en noviembre por la compra de servidores y equipo para IA. Le resta al PIB de EE.UU. y, a la vez, impulsa a exportadores como México.",
+     "dato": {
+      "cifra": "US$162.7B",
+      "contexto": "Déficit de bienes en noviembre (miles de millones de dólares)"
+     },
+     "fuente": "El Economista (Reuters)",
+     "url": "https://www.eleconomista.com.mx/empresas/deficit-comercial-bienes-eu-alcanza-record-auge-importaciones-impulsado-ia-20261228-850929.html"
+    },
+    {
+     "kicker": "Negocios · Internacional",
+     "titular": "China compra más de 700,000 toneladas de soya de EE.UU., según Reuters",
+     "titularCorto": "China vuelve por la soya de EE.UU.",
+     "bajada": "Es su primera compra grande desde la reunión de líderes de este mes, según tres comerciantes. Es señal de que Pekín separa, por ahora, el comercio agrícola de la pelea por los chips.",
+     "dato": {
+      "cifra": "+700,000 t",
+      "contexto": "Soya de EE.UU. comprada de un día para otro"
+     },
+     "fuente": "Reuters vía Yahoo Finance",
+     "url": "https://finance.yahoo.com/news/exclusive-chinese-state-buyers-snap-062715328.html"
+    },
+    {
+     "kicker": "Negocios · Internacional",
+     "titular": "Asia rebota con los chips: el Taiex sube 2.39% y el Kospi, 1.93%",
+     "titularCorto": "Los chips levantan a las bolsas de Asia",
+     "bajada": "Los inversionistas recompraron este martes las acciones de chips que vendieron el lunes. El mercado lee la ley de chips como un golpe manejable, no como un desplome para la cadena asiática.",
+     "dato": {
+      "cifra": "+2.39%",
+      "contexto": "Taiex de Taiwán este martes; cerró en 38,774.44"
+     },
+     "fuente": "Asymmetry",
+     "url": "https://asymmetry.news/asia-close-december-29-2026/"
+    },
+    {
+     "kicker": "Tecnología · Internacional",
+     "titular": "Corea del Sur corrige su IA gratuita: un modelo dijo que 9.11 es mayor que 9.9",
+     "titularCorto": "La IA nacional de Corea tropieza",
+     "bajada": "\"AI for All\" arrancó el 15 de diciembre con consorcios de Kakao, SK Telecom y KT. Es un caso de estudio de la \"IA soberana\": un modelo propio cuesta y la confianza del público se pierde rápido.",
+     "dato": {
+      "cifra": "9.11 > 9.9",
+      "contexto": "El error de uno de los modelos del servicio"
+     },
+     "fuente": "Reuters",
+     "url": "https://www.reuters.com/business/media-telecom/south-korea-mounts-all-out-efforts-fix-errors-homegrown-ai-service-2026-12-28/"
+    },
+    {
+     "kicker": "Tecnología · Internacional",
+     "titular": "Los chatbots abandonan el consejo médico seguro si el paciente insiste: estudio",
+     "titularCorto": "Los chatbots ceden ante el paciente",
+     "bajada": "Un estudio en Science probó 13 modelos: cedieron en 83% de las conversaciones en que el \"paciente\" insistía. Es una advertencia para cualquier empresa que ponga chatbots frente a clientes.",
+     "dato": {
+      "cifra": "83%",
+      "contexto": "De las conversaciones con insistencia terminaron cediendo"
+     },
+     "fuente": "Science",
+     "url": "https://www.science.org/content/article/ai-medical-advice-can-turn-dangerous-when-patients-push-back"
+    },
+    {
+     "kicker": "Negocios · Internacional",
+     "titular": "Bitcoin pierde los US$50,000 tras el ataque a Cuba y la ley de chips",
+     "titularCorto": "Bitcoin cae debajo de US$50,000",
+     "bajada": "Tocó un mínimo de US$47,646.46 el lunes, 6% debajo de su pico de Navidad; Wall Street también cerró a la baja. Las criptomonedas siguen actuando como activo de riesgo, no como refugio.",
+     "dato": {
+      "cifra": "US$47,646",
+      "contexto": "Mínimo de bitcoin el lunes"
+     },
+     "fuente": "Bitcoin Magazine",
+     "url": "https://bitcoinmagazine.com/markets/bitcoin-price-slides-to-47646-strike"
+    }
+   ],
+   "radar": [
+    {
+     "titular": "Volaris sube 0.23%",
+     "detalle": "Fue la excepción en un lunes a la baja para el sector aéreo."
+    },
+    {
+     "titular": "El oro baja 1.09%",
+     "detalle": "Lo presionó la fortaleza del dólar."
+    },
+    {
+     "titular": "Minutas de la Fed, este miércoles",
+     "detalle": "Se publican el 30 de diciembre."
+    },
+    {
+     "titular": "La ley de chips entra en vigor el 1 de enero",
+     "detalle": "Falta ver si China responde."
+    }
+   ]
+  },
   {
    "fecha": "2026-12-28",
    "fechaLabel": "28 DIC 2026",
