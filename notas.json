@@ -1,6 +1,174 @@
 {
- "actualizado": "29 dic 2026, 05:34 (hora de Mérida)",
+ "actualizado": "30 dic 2026, 05:34 (hora de Mérida)",
  "ediciones": [
+  {
+   "fecha": "2026-12-30",
+   "fechaLabel": "30 DIC 2026",
+   "notas": [
+    {
+     "kicker": "Negocios · México",
+     "titular": "Jonathan Heath deja Banxico y se va la voz más dura contra los recortes",
+     "titularCorto": "Heath deja Banxico este 31 de diciembre",
+     "bajada": "Votó en contra en 10 de las 15 decisiones de recorte desde agosto de 2024. La inflación subió a 4.68% y la junta queda con mayoría que viene de Hacienda: están en juego la tasa de tu crédito y el tipo de cambio en 2027.",
+     "dato": {
+      "cifra": "10 de 15",
+      "contexto": "Decisiones de recorte en las que Heath votó en contra"
+     },
+     "fuente": "Bloomberg Línea",
+     "url": "https://www.bloomberglinea.com/latinoamerica/mexico/banxico-pierde-a-su-principal-defensor-de-una-politica-monetaria-restrictiva-en-plena-presion-inflacionaria/"
+    },
+    {
+     "kicker": "Negocios · México",
+     "titular": "FEMSA, KOF y Arca suben alrededor de 30% en 2026 pese al IEPS a refrescos",
+     "titularCorto": "Las embotelladoras le ganan al IEPS",
+     "bajada": "El impuesto pasó de $1.64 a $3.08 por litro y las embotelladoras subieron precios sin perder volumen. Es poder de precio: el impuesto lo pagó el consumidor y la acción ni lo resintió.",
+     "dato": {
+      "cifra": "+32.96%",
+      "contexto": "Alza de FEMSA en 2026, al 29 de diciembre"
+     },
+     "fuente": "El Economista vía Yahoo Noticias",
+     "url": "https://es-us.noticias.yahoo.com/acciones-empresas-embotelladoras-femsa-subido-041025142.html"
+    },
+    {
+     "kicker": "Tecnología · México",
+     "titular": "La IA casi triplica las exportaciones de computadoras de México",
+     "titularCorto": "La IA dispara las exportaciones de México",
+     "bajada": "México exportó US$192,366 millones en máquinas de procesamiento de datos entre enero y octubre. Compensa la debilidad automotriz, pero deja poco valor: algunas subramas traen hasta 90% de insumos importados.",
+     "dato": {
+      "cifra": "+191.9%",
+      "contexto": "Exportación de computadoras, enero-octubre contra 2025"
+     },
+     "fuente": "La Razón",
+     "url": "https://www.razon.com.mx/negocios/2026/12/29/la-ia-empujo-hito-de-envios-liderados-por-computadoras/"
+    },
+    {
+     "kicker": "Tecnología · México",
+     "titular": "Faltan 7 millones de celulares por registrar y el plazo vence el 31 de diciembre",
+     "titularCorto": "Registro de celulares: última llamada",
+     "bajada": "La CRT reportó 113 millones de líneas vinculadas al 22 de diciembre. El último plazo es para los números que terminan en 9 y pega en operadores, fintechs y millones de usuarios de prepago.",
+     "dato": {
+      "cifra": "94.2%",
+      "contexto": "Avance del registro al 22 de diciembre"
+     },
+     "fuente": "Xataka México",
+     "url": "https://www.xataka.com.mx/telecomunicaciones/mexico-esta-a-unos-dias-terminar-registro-celulares-faltan-7-millones-lineas-este-ultimo-plazo"
+    },
+    {
+     "kicker": "Administración · México",
+     "titular": "Reglas de comercio exterior 2027: mismos aranceles y más vigilancia",
+     "titularCorto": "Comercio exterior 2027: más vigilancia",
+     "bajada": "Entran en vigor el 1 de enero y piden declarar la fracción real de lo importado bajo Regla Octava. Es otro paso contra la subvaluación y la triangulación, y obliga a los importadores a ajustar procesos.",
+     "dato": {
+      "cifra": "1 de enero",
+      "contexto": "Entrada en vigor de las reglas de 2027"
+     },
+     "fuente": "El CEO",
+     "url": "https://elceo.com/economia/sat-actualiza-reglas-de-comercio-exterior-para-2027-no-modifica-aranceles-a-productos-asiaticos/"
+    },
+    {
+     "kicker": "Administración · México",
+     "titular": "Pemex baja su deuda a US$77,600 millones, el nivel más bajo desde 2014",
+     "titularCorto": "Pemex: su deuda más baja desde 2014",
+     "bajada": "Es 8.9% menos que al cierre de 2025, con cifras a septiembre. Si Pemex necesita menos dinero de Hacienda, el gasto público respira; pero la producción sigue estancada y S&P y HR ya habían dudado de ese escenario.",
+     "dato": {
+      "cifra": "US$77,600M",
+      "contexto": "Deuda financiera de Pemex a septiembre"
+     },
+     "fuente": "La Razón",
+     "url": "https://www.razon.com.mx/negocios/2026/12/29/pemex-presento-recuperacion-financiera/"
+    },
+    {
+     "kicker": "Tecnología · Internacional",
+     "titular": "Google confirma el robo del código de dos modelos Gemini en Nochebuena",
+     "titularCorto": "Le roban a Google el código de Gemini",
+     "bajada": "Un atacante aprovechó las credenciales de un empleado entre el 24 y el 25 de diciembre, según su reporte ante la SEC. Es el primer robo conocido del código de un modelo grande y todo pasó por una sola persona.",
+     "dato": {
+      "cifra": "-1.59%",
+      "contexto": "Caída de Alphabet en bolsa"
+     },
+     "fuente": "Business Insider España",
+     "url": "https://www.businessinsider.es/big-tech/google-afirma-que-robaron-codigo-sus-modelos-ia-gemini-tras-un-ciberataque-por-navidad_7078807_0.html"
+    },
+    {
+     "kicker": "Negocios · Internacional",
+     "titular": "Las fusiones superan US$5.1 billones en 2026, el segundo mejor año desde 2002",
+     "titularCorto": "Fusiones: US$5.1 billones en 2026",
+     "bajada": "Solo 2021 fue mayor. Las empresas compran IA en lugar de construirla, o para defenderse de ella: SpaceX pagó US$250,000 millones por xAI, la mayor operación de la historia.",
+     "dato": {
+      "cifra": "US$5.1T",
+      "contexto": "Billones de dólares en fusiones, al 23 de diciembre"
+     },
+     "fuente": "The Daily Flare",
+     "url": "https://thedailyflare.com/business/global-ma-tops-5-1-trillion-as-ai-deals-drive-record-megadeals/"
+    },
+    {
+     "kicker": "Negocios · Internacional",
+     "titular": "Wall Street cierra en rojo y espera las minutas de la Fed de este miércoles",
+     "titularCorto": "Wall Street baja en espera de la Fed",
+     "bajada": "El Nasdaq cayó 0.62% el martes y el bono a 10 años subió a 5.06%. Un rendimiento arriba de 5% encarece el crédito en todo el mundo; las minutas darán pistas sobre la Fed en 2027.",
+     "dato": {
+      "cifra": "5.06%",
+      "contexto": "Rendimiento del bono de EE.UU. a 10 años"
+     },
+     "fuente": "Infobae/EFE",
+     "url": "https://www.infobae.com/america/agencias/2026/12/29/wall-street-cierra-en-rojo-tras-bajar-las-tecnologicas-y-subir-el-rendimiento-de-los-bonos/"
+    },
+    {
+     "kicker": "Negocios · Internacional",
+     "titular": "El Nikkei cierra 2026 con alza de 20% mientras caen el yen y los bonos",
+     "titularCorto": "El Nikkei cierra su año con +20%",
+     "bajada": "Terminó en 61,060.46, su mejor cierre de fin de año. El bono japonés a 10 años llegó a 2.785%: Japón ya no es el país de las tasas cero, y eso mueve capitales en todo el mundo, incluido México.",
+     "dato": {
+      "cifra": "61,060.46",
+      "contexto": "Cierre del Nikkei en la última sesión de 2026"
+     },
+     "fuente": "The Straits Times",
+     "url": "https://www.straitstimes.com/business/japans-nikkei-set-for-more-than-20-annual-gain-as-yen-jgbs-tumble"
+    },
+    {
+     "kicker": "Negocios · Internacional",
+     "titular": "China promete \"contramedidas resueltas\" contra la ley de chips de EE.UU.",
+     "titularCorto": "China advierte por la ley de chips",
+     "bajada": "Trump dejará que la ley entre en vigor. Pekín tiene como cartas las tierras raras y los transceptores ópticos, insumos de los que dependen los data centers y la electrónica que México exporta.",
+     "dato": {
+      "cifra": "60%",
+      "contexto": "Ingreso global de transceptores ópticos que tiene China, aprox."
+     },
+     "fuente": "Seoul Economic Daily",
+     "url": "https://en.sedaily.com/world/2026/12/30/china-weighs-rare-earths-robots-law-to-counter-us-chip-act"
+    },
+    {
+     "kicker": "Tecnología · Internacional",
+     "titular": "OpenAI, Anthropic y Google lanzan un modelo de IA cada cinco días en 2026",
+     "titularCorto": "Un modelo de IA nuevo cada cinco días",
+     "bajada": "Google presentó 38, OpenAI 26 y Anthropic 9, según un conteo de Chosunbiz. Amodei y Altman piden frenar por seguridad, pero el ritmo dice lo contrario: la herramienta \"de punta\" dura semanas.",
+     "dato": {
+      "cifra": "73",
+      "contexto": "Modelos lanzados por tres empresas en 2026, aprox."
+     },
+     "fuente": "Chosunbiz",
+     "url": "https://biz.chosun.com/en/en-it/2026/12/30/5QYOMBA5QJEQZGLGJDU5JM6WAI/"
+    }
+   ],
+   "radar": [
+    {
+     "titular": "Minutas de la Fed, hoy a la 1:00 pm",
+     "detalle": "Hora de Mérida; son de la reunión del 8 y 9 de diciembre."
+    },
+    {
+     "titular": "El IPC pierde los 71,000 puntos",
+     "detalle": "Bajó 0.34% el martes y cortó cuatro días al alza."
+    },
+    {
+     "titular": "Micron cae 4.5%",
+     "detalle": "Oracle también bajó, 2.08%, en un martes flojo para las tecnológicas."
+    },
+    {
+     "titular": "El peso cierra cerca de 19.89",
+     "detalle": "Por dólar, al cierre del martes."
+    }
+   ]
+  },
   {
    "fecha": "2026-12-29",
    "fechaLabel": "29 DIC 2026",
