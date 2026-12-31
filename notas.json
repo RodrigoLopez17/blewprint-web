@@ -1,6 +1,170 @@
 {
- "actualizado": "30 dic 2026, 05:34 (hora de Mérida)",
+ "actualizado": "31 dic 2026, 05:34 (hora de Mérida)",
  "ediciones": [
+  {
+   "fecha": "2026-12-31",
+   "fechaLabel": "31 DIC 2026",
+   "notas": [
+    {
+     "kicker": "Negocios · México",
+     "titular": "El peso cierra en 20.03 por dólar y rompe la barrera de las 20 unidades",
+     "titularCorto": "El dólar cierra arriba de 20 pesos",
+     "bajada": "Perdió 0.69% el 30 de diciembre, presionado por una Fed que ya habla de más alzas y por la salida de Jonathan Heath de Banxico. Importaciones, viajes y deudas en dólares arrancan 2027 más caras.",
+     "dato": {
+      "cifra": "20.03",
+      "contexto": "Pesos por dólar al cierre del 30 de diciembre"
+     },
+     "fuente": "NTCD",
+     "url": "https://ntcd.mx/noticias-peso-cierra-20-0310-dolar-rompe-barrera-20-unidades"
+    },
+    {
+     "kicker": "Negocios · México",
+     "titular": "Pemex baja su deuda 8.92%, pero debe más de 414,000 mdp a proveedores",
+     "titularCorto": "Pemex: menos deuda, mismos apoyos",
+     "bajada": "Su deuda financiera pasó de US$85,200M a US$77,600M a septiembre. Moody's y HR Ratings dicen que seguirá necesitando a Hacienda; para miles de proveedores, muchos de ellos pymes, el problema son los pagos atrasados.",
+     "dato": {
+      "cifra": "414,000mdp",
+      "contexto": "Lo que Pemex debe a proveedores, como mínimo"
+     },
+     "fuente": "El CEO",
+     "url": "https://elceo.com/negocios/deuda-financiera-de-pemex-se-reduce-en-2026-que-esperar-en-2027/"
+    },
+    {
+     "kicker": "Tecnología · México",
+     "titular": "Querétaro captaría cerca de 70% de la inversión en centros de datos de México",
+     "titularCorto": "Querétaro, la capital de los data centers",
+     "bajada": "La MEXDC proyecta US$20,600M de inversión en el país y unos US$14,420M irían a ese estado. La IA se vuelve infraestructura física, y el cuello de botella es la electricidad y el agua.",
+     "dato": {
+      "cifra": "70%",
+      "contexto": "De la inversión proyectada en centros de datos, aprox."
+     },
+     "fuente": "A Tiempo",
+     "url": "https://atiempo.mx/sucesos/queretaro-concentraria-70-de-inversion-en-centros-de-datos/"
+    },
+    {
+     "kicker": "Tecnología · México",
+     "titular": "Sin la ronda de Clip, el capital fintech de México baja a US$610 millones",
+     "titularCorto": "Fintech: dos empresas se llevan 82%",
+     "bajada": "Clip y Plata suman US$905M de los US$1,110M anunciados en 2026, y la ronda de Clip aún está sujeta a aprobación regulatoria. Para las fintech chicas, levantar capital en 2027 será más difícil.",
+     "dato": {
+      "cifra": "82%",
+      "contexto": "Del capital fintech anunciado en 2026: Clip y Plata"
+     },
+     "fuente": "ENTER.CO",
+     "url": "https://www.enter.co/fintech/fintech-mexico-2026-balance/"
+    },
+    {
+     "kicker": "Administración · México",
+     "titular": "Los ingresos públicos caen 0.5% por el ISR y el petróleo",
+     "titularCorto": "Caen los ingresos del gobierno",
+     "bajada": "De enero a noviembre sumaron 7.7 billones de pesos. El IVA creció 15.2%, pero no compensó la baja del ISR, las gasolinas y el petróleo: hay menos margen fiscal para 2027.",
+     "dato": {
+      "cifra": "-0.5%",
+      "contexto": "Ingresos públicos, enero-noviembre, en términos reales"
+     },
+     "fuente": "El Universal",
+     "url": "https://www.eluniversal.com.mx/cartera/ingresos-publicos-caen-05-desplome-del-isr-y-petroleo-presiona-las-finanzas-publicas-hacienda/"
+    },
+    {
+     "kicker": "Administración · México",
+     "titular": "El pollo y la harina de trigo pierden la exención general de arancel",
+     "titularCorto": "Pollo y harina: cambia el arancel",
+     "bajada": "Un decreto extiende el PACIC hasta el 31 de diciembre de 2027 y cambia su lista desde el 1 de enero. Afecta los costos de restaurantes, panaderías e importadores; el pollo aún podrá entrar sin arancel dentro de cupos.",
+     "dato": {
+      "cifra": "8",
+      "contexto": "Fracciones de productos avícolas que pierden la exención"
+     },
+     "fuente": "ADN",
+     "url": "https://www.adiario.mx/economia/aranceles-alimentos-2027-pacic/"
+    },
+    {
+     "kicker": "Negocios · Internacional",
+     "titular": "Minutas de la Fed: casi todos ven necesarias más alzas de tasas en 2027",
+     "titularCorto": "La Fed apunta a más alzas en 2027",
+     "bajada": "El comité coincidió en que hacen falta tasas más altas para frenar una inflación persistente. Eso significa dólar fuerte, bonos caros y presión sobre el peso y Banxico.",
+     "dato": {
+      "cifra": "50 pb",
+      "contexto": "Alza que dos votantes veían justificada en diciembre"
+     },
+     "fuente": "Kitco",
+     "url": "https://www.kitco.com/news/article/2026-12-30/fomc-minutes-show-fed-sees-more-hikes-needed-2027-two-voters-favored-50-bps"
+    },
+    {
+     "kicker": "Tecnología · Internacional",
+     "titular": "OpenAI quemó US$13,500M; Anthropic se disculpa por una prueba oculta",
+     "titularCorto": "OpenAI y Anthropic, con dudas distintas",
+     "bajada": "Según el Financial Times, OpenAI no llegó a sus objetivos internos del cuarto trimestre. Anthropic apagó \"Umber Finch\", que recolectaba datos del equipo de algunos usuarios: una duda es por la caja, la otra por la confianza.",
+     "dato": {
+      "cifra": "US$13,500M",
+      "contexto": "Efectivo que quemó OpenAI en un trimestre, según el FT"
+     },
+     "fuente": "Motley Fool",
+     "url": "https://www.fool.com/investing/2026/12/30/openai-burned-13-billion-last-quarter-and-missed-its-targets-here-s-what-it-means-for-anthropic-in-2027/"
+    },
+    {
+     "kicker": "Negocios · Internacional",
+     "titular": "Wall Street suma tres días de pérdidas; el S&P 500 apunta a su cuarto mes en rojo",
+     "titularCorto": "Wall Street cae por tercer día",
+     "bajada": "El 30 de diciembre el S&P 500 y el Nasdaq cayeron 0.8% y el Dow, 1%. Aun así, el S&P acumula alrededor de 7.1% de alza en el año.",
+     "dato": {
+      "cifra": "-0.8%",
+      "contexto": "Caída del S&P 500 el 30 de diciembre"
+     },
+     "fuente": "AP",
+     "url": "https://apnews.com/article/stock-markets-ai-earnings-oil-0251181728131a5f5d53b2f2fbecf9ad"
+    },
+    {
+     "kicker": "Tecnología · Internacional",
+     "titular": "Google espera producir en 2027 casi tantos chips de IA como Nvidia: Reuters",
+     "titularCorto": "Google reta a Nvidia con sus chips",
+     "bajada": "Meta rentó la mayor parte de la capacidad de TPU para 2027 de Crux AI, empresa conjunta de Google y Blackstone. Es el primer reto serio a Nvidia y da poder de negociación a los grandes compradores.",
+     "dato": {
+      "cifra": "2027",
+      "contexto": "Año en que Google casi igualaría a Nvidia en chips de IA"
+     },
+     "fuente": "Reuters vía Irish Examiner",
+     "url": "https://www.irishexaminer.com/business/companies/arid-41955547.html"
+    },
+    {
+     "kicker": "Tecnología · Internacional",
+     "titular": "Broadcom prestaría a Oracle hasta US$15,700M para chips de OpenAI, según reporte",
+     "titularCorto": "Broadcom financiaría chips a Oracle",
+     "bajada": "Lo reporta The Information; Reuters no pudo verificar el vínculo con OpenAI. Sería otro caso de financiamiento circular en la IA: el proveedor le presta al cliente para que le compre.",
+     "dato": {
+      "cifra": "US$15,700M",
+      "contexto": "Tope de los préstamos, según The Information"
+     },
+     "fuente": "AI Frontier Daily",
+     "url": "https://thekstate.com/frontier/ai-frontier-daily/ai-frontier-daily-2026-12-30"
+    },
+    {
+     "kicker": "Negocios · Internacional",
+     "titular": "Trump fija un arancel de 15% al cobre refinado desde el 1 de enero",
+     "titularCorto": "Cobre: arancel de 15% y luego de 30%",
+     "bajada": "La tasa subirá a 30% el 1 de enero de 2028. Encarece un metal clave para cables, data centers y autos, y falta ver cómo queda México, proveedor de EE.UU., dentro del T-MEC.",
+     "dato": {
+      "cifra": "15%",
+      "contexto": "Arancel al cobre refinado desde el 1 de enero de 2027"
+     },
+     "fuente": "Moncloa.com",
+     "url": "https://www.moncloa.com/2026/12/31/aranceles-cobre-seccion-232-trump-3497064/"
+    }
+   ],
+   "radar": [
+    {
+     "titular": "Registro de celulares: último día",
+     "detalle": "Hoy vence el plazo con CURP para las líneas que terminan en 9."
+    },
+    {
+     "titular": "La BMV baja 0.24%",
+     "detalle": "Cerró en 70,631.05 puntos, su segunda caída al hilo."
+    },
+    {
+     "titular": "Mercados de EE.UU., cerrados el viernes",
+     "detalle": "No operan el 1 de enero."
+    }
+   ]
+  },
   {
    "fecha": "2026-12-30",
    "fechaLabel": "30 DIC 2026",
