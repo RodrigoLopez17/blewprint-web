@@ -1,6 +1,170 @@
 {
- "actualizado": "31 dic 2026, 05:34 (hora de Mérida)",
+ "actualizado": "01 ene 2027, 05:34 (hora de Mérida)",
  "ediciones": [
+  {
+   "fecha": "2027-01-01",
+   "fechaLabel": "01 ENE 2027",
+   "notas": [
+    {
+     "kicker": "Negocios · México",
+     "titular": "El peso cierra 2026 en 20.04 por dólar y pierde 11.9% en el año",
+     "titularCorto": "El peso pierde 11.9% en 2026",
+     "bajada": "Es su décima mayor caída anual desde que flota libremente. Encarece importaciones y deudas en dólares, pero ayuda a exportadores y a quienes reciben remesas.",
+     "dato": {
+      "cifra": "-11.9%",
+      "contexto": "Caída del peso frente al dólar en 2026"
+     },
+     "fuente": "La Jornada",
+     "url": "https://www.jornada.com.mx/noticia/2026/12/31/economia/el-peso-termina-el-2026-en-2004-por-dolar-y-depreciacion-anual-de-119"
+    },
+    {
+     "kicker": "Negocios · México",
+     "titular": "Sube el costo de la nómina: salario mínimo de $348.12 y más cuota al IMSS",
+     "titularCorto": "La nueva nómina de 2027",
+     "bajada": "La cuota patronal de cesantía y vejez sube a 8.603% para salarios de 4.01 UMA o más. La primera nómina del año le cuesta más a las pymes, justo cuando baja la jornada.",
+     "dato": {
+      "cifra": "$348.12",
+      "contexto": "Salario mínimo general diario desde el 1 de enero"
+     },
+     "fuente": "ContadorMx",
+     "url": "https://contadormx.com/cambios-fiscales-y-laborales-2027/"
+    },
+    {
+     "kicker": "Tecnología · México",
+     "titular": "Empiezan las suspensiones de celulares sin registro con CURP",
+     "titularCorto": "Celulares sin CURP: inicia la suspensión",
+     "bajada": "Las operadoras tienen del 1 al 3 de enero para suspender las líneas no vinculadas; según la prensa, eran unos 7 millones. Afecta a negocios que dependen de WhatsApp o SMS.",
+     "dato": {
+      "cifra": "113",
+      "contexto": "Millones de líneas vinculadas al 22 de diciembre"
+     },
+     "fuente": "CRT",
+     "url": "https://www.gob.mx/crt/prensa/mas-de-113-millones-de-lineas-vinculadas-en-mexico"
+    },
+    {
+     "kicker": "Tecnología · México",
+     "titular": "Data centers: México espera arrancar 2027 con 484 MW, pero la luz no alcanza",
+     "titularCorto": "A los data centers les falta luz",
+     "bajada": "Varios proyectos evalúan generar su propia electricidad con celdas de combustible, más caras que lo convencional. La inversión en IA choca con la red eléctrica.",
+     "dato": {
+      "cifra": "484 MW",
+      "contexto": "Capacidad operativa que MexDC espera al arrancar 2027"
+     },
+     "fuente": "El Economista",
+     "url": "https://www.eleconomista.com.mx/tecnologia/centros-datos-mexico-evaluan-generar-propia-electricidad-celdas-combustible-20261222-850249.html"
+    },
+    {
+     "kicker": "Administración · México",
+     "titular": "Entra en vigor la jornada de 46 horas, con registro electrónico y multas",
+     "titularCorto": "La jornada baja a 46 horas",
+     "bajada": "Bajará dos horas cada año hasta llegar a 40 en 2030, sin recortar salarios ni prestaciones. Las empresas que abren de lunes a sábado deben reacomodar turnos o pagar horas extra.",
+     "dato": {
+      "cifra": "46 h",
+      "contexto": "Jornada máxima ordinaria por semana; antes eran 48"
+     },
+     "fuente": "El Mañana",
+     "url": "https://elmanana.com.mx/nacional/2026/12/31/jornada-de-46-horas-desde-2027-registro-electronico-y-multas-186998.html"
+    },
+    {
+     "kicker": "Administración · México",
+     "titular": "Hacienda quita el estímulo del IEPS a las gasolinas Magna y Premium",
+     "titularCorto": "Gasolinas, sin estímulo del IEPS",
+     "bajada": "Aplica del 1 al 8 de enero. También baja el apoyo al diésel, cuya cuota efectiva sube $1.16 por litro: más presión para transporte, logística e inflación.",
+     "dato": {
+      "cifra": "+$1.16",
+      "contexto": "Alza de la cuota efectiva del diésel, por litro"
+     },
+     "fuente": "El Imparcial",
+     "url": "https://www.elimparcial.com/mexico/2026/12/31/hacienda-deja-en-0-el-estimulo-fiscal-del-ieps-a-gasolinas-magna-y-premium-del-1-al-8-de-enero-de-2027-el-diesel-baja-su-apoyo-a-3395-y-registra-la-mayor-alza-en-cuota-efectiva-frente-a-los-precios-de-cierre-de-2026-y-la-actualizacion-anual/"
+    },
+    {
+     "kicker": "Tecnología · Internacional",
+     "titular": "Demandan a Anthropic por \"Umber Finch\", un componente oculto en Claude Desktop",
+     "titularCorto": "Demandan a Anthropic por código oculto",
+     "bajada": "La empresa reconoce que el código era más amplio de lo que la prueba requería y promete borrar los datos. Es un golpe a la confianza justo cuando compite por clientes empresariales.",
+     "dato": {
+      "cifra": "11",
+      "contexto": "Causas que incluye la demanda colectiva"
+     },
+     "fuente": "Tom's Hardware",
+     "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/claude-users-sue-anthropic-over-hidden-umber-finch-scanning-software-that-functioned-as-spyware-proposed-classes-cover-free-pro-max-and-ultra-accounts-checked-between-december-15-and-27"
+    },
+    {
+     "kicker": "Negocios · Internacional",
+     "titular": "El Pentágono dio a SpaceX un contrato sin licitación de hasta US$2,840M",
+     "titularCorto": "SpaceX: contrato sin licitación",
+     "bajada": "Ocho días después, Elon Musk fue nombrado colíder de un panel militar. Los registros públicos no prueban una relación, pero el caso reabre el debate sobre conflictos de interés.",
+     "dato": {
+      "cifra": "US$2,840M",
+      "contexto": "Monto máximo del acuerdo; hay US$20M comprometidos"
+     },
+     "fuente": "Military.com",
+     "url": "https://www.military.com/dod-gave-spacex-2-84b-no-bid-deal-days-before-naming-elon-musk-to-new-war-panel"
+    },
+    {
+     "kicker": "Negocios · Internacional",
+     "titular": "Wall Street cierra 2026 con cuatro días en rojo y su menor alza desde 2022",
+     "titularCorto": "Wall Street: su menor alza desde 2022",
+     "bajada": "El S&P 500 ganó 6.1% en el año y cortó una racha de tres con alzas de dos dígitos. 2027 arranca con un mercado más cauteloso, petróleo al alza y una Fed que apunta a subir tasas.",
+     "dato": {
+      "cifra": "+6.1%",
+      "contexto": "Ganancia del S&P 500 en 2026"
+     },
+     "fuente": "Comercio TV",
+     "url": "https://www.comercio.tv/p/wall-street-cierre-31-diciembre-2026-balance-anual"
+    },
+    {
+     "kicker": "Negocios · Internacional",
+     "titular": "El Brent sube 5.3% a US$88.80 por la tensión entre EE.UU. e Irán",
+     "titularCorto": "El petróleo salta por la tensión con Irán",
+     "bajada": "El NYT reportó que Trump evalúa reanudar ataques contra Irán. Para México sube el costo de las gasolinas importadas, pero también los ingresos petroleros.",
+     "dato": {
+      "cifra": "US$88.80",
+      "contexto": "Precio del barril de Brent al 31 de diciembre"
+     },
+     "fuente": "Gate News",
+     "url": "https://www.gate.com/es/news/detail/GS/brent-crude-climbs-53-to-8880-amid-us-iran-tensions-on-december-31-26598933"
+    },
+    {
+     "kicker": "Tecnología · Internacional",
+     "titular": "SK hynix compra a ASML equipo por €6,530M para fabricar memoria de IA",
+     "titularCorto": "SK hynix apuesta €6,530M por memoria",
+     "bajada": "Las máquinas DUV llegarán por etapas hasta finales de 2028. La memoria sigue siendo el cuello de botella de la IA y este pedido no agrega oferta de inmediato.",
+     "dato": {
+      "cifra": "€6,530M",
+      "contexto": "Compra de equipo DUV a ASML; unos US$6,940M"
+     },
+     "fuente": "Reuters",
+     "url": "https://www.reuters.com/world/asia-pacific/south-koreas-sk-hynix-acquire-duv-scanners-asml-69-billion-2026-12-30/"
+    },
+    {
+     "kicker": "Administración · Internacional",
+     "titular": "Entra en vigor la ley RAISE de Nueva York para la IA de frontera",
+     "titularCorto": "Nueva York ya regula la IA de frontera",
+     "bajada": "Obliga a registrarse, publicar protocolos de seguridad y reportar incidentes críticos. Aplica a OpenAI, Anthropic y Google, y marca la pauta mientras no haya una ley federal.",
+     "dato": {
+      "cifra": "72 h",
+      "contexto": "Plazo para reportar incidentes críticos"
+     },
+     "fuente": "Gobernación de Nueva York",
+     "url": "https://www.governor.ny.gov/news/governor-hochul-announces-new-policies-taking-effect-2027-protect-new-yorkers-against-online"
+    }
+   ],
+   "radar": [
+    {
+     "titular": "Bolsas cerradas por feriado",
+     "detalle": "La BMV y Wall Street reabren el lunes 4 de enero."
+    },
+    {
+     "titular": "OPA de Flō por Axtel",
+     "detalle": "La oferta vence el 7 de enero."
+    },
+    {
+     "titular": "Estímulo a gasolinas",
+     "detalle": "El nuevo estímulo del IEPS sale para el 9 de enero."
+    }
+   ]
+  },
   {
    "fecha": "2026-12-31",
    "fechaLabel": "31 DIC 2026",
