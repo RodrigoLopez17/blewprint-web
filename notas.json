@@ -1,6 +1,174 @@
 {
- "actualizado": "01 ene 2027, 05:34 (hora de Mérida)",
+ "actualizado": "02 ene 2027, 05:34 (hora de Mérida)",
  "ediciones": [
+  {
+   "fecha": "2027-01-02",
+   "fechaLabel": "02 ENE 2027",
+   "notas": [
+    {
+     "kicker": "Negocios · México",
+     "titular": "México arranca 2027 con pronóstico de crecer 2% y un motor desbalanceado",
+     "titularCorto": "México crecerá 2%, con motor desigual",
+     "bajada": "En noviembre las exportaciones de eléctricos y electrónicos subieron 119.9% anual; las automotrices, 0.7%. El crecimiento depende de la ola de IA y de la revisión del T-MEC.",
+     "dato": {
+      "cifra": "2%",
+      "contexto": "Crecimiento del PIB previsto para 2027: Banxico y Citi"
+     },
+     "fuente": "El Informador / EFE",
+     "url": "https://www.informador.mx/economia/mexico-inicia-2027-con-optimismo-economico-pese-a-retos-comerciales-20270101-0050.html"
+    },
+    {
+     "kicker": "Negocios · México",
+     "titular": "Los autos chinos ya son 1 de cada 6 que se venden en México y BYD entra al top 10",
+     "titularCorto": "Autos chinos: 1 de cada 6 en México",
+     "bajada": "Las marcas chinas vendieron 254,398 unidades de enero a noviembre de 2026, 17.4% más. BYD casi no creció a nivel global y voltea hacia mercados como México.",
+     "dato": {
+      "cifra": "16.7%",
+      "contexto": "Del mercado mexicano, de enero a noviembre de 2026"
+     },
+     "fuente": "El Economista",
+     "url": "https://www.eleconomista.com.mx/empresas/byd-primera-china-top-10-ventas-autos-mexico-20261230-851235.html"
+    },
+    {
+     "kicker": "Tecnología · México",
+     "titular": "El gobierno desarrolla 279 soluciones digitales propias y en código abierto",
+     "titularCorto": "El gobierno ya hace su propio software",
+     "bajada": "La Fábrica de Software de la ATDT trabaja con 300 ingenieras e ingenieros. Estados y municipios podrán reutilizar los sistemas sin costo; para los proveedores de TI cambia el juego.",
+     "dato": {
+      "cifra": "279",
+      "contexto": "Soluciones digitales para dependencias federales"
+     },
+     "fuente": "Crónica",
+     "url": "https://www.cronica.com.mx/nacional/2027/01/01/fabrica-de-software-de-atdt-desarrolla-279-soluciones-digitales-para-el-gobierno-de-mexico"
+    },
+    {
+     "kicker": "Tecnología · México",
+     "titular": "México pone a prueba su ciberseguridad: casetas con pago electrónico y elección",
+     "titularCorto": "2027 pone a prueba la ciberseguridad",
+     "bajada": "El SPEI ya procesa 345 transferencias por segundo y todas las casetas deberán aceptar pagos electrónicos. Con menos efectivo, una falla también pega en la logística y la confianza.",
+     "dato": {
+      "cifra": "345",
+      "contexto": "Transferencias SPEI por segundo en noviembre"
+     },
+     "fuente": "El Economista",
+     "url": "https://es-us.noticias.yahoo.com/m%C3%A9xico-pondr%C3%A1-prueba-ciberseguridad-elecciones-160000972.html"
+    },
+    {
+     "kicker": "Administración · México",
+     "titular": "El gobierno de Sheinbaum busca acelerar la inversión mixta en 2027",
+     "titularCorto": "Inversión mixta: el plan para 2027",
+     "bajada": "El plan supera 8.4 billones de pesos en infraestructura para los próximos cuatro años. El Estado planea y compra, el privado construye; el sector eléctrico va adelante.",
+     "dato": {
+      "cifra": "8.4",
+      "contexto": "Billones de pesos en infraestructura en cuatro años"
+     },
+     "fuente": "El País",
+     "url": "https://elpais.com/mexico/economia/2027-01-02/el-gobierno-de-sheinbaum-acelerara-el-paso-de-los-proyectos-de-inversion-mixta-en-2027.html"
+    },
+    {
+     "kicker": "Administración · México",
+     "titular": "Publicidad oficial 2027: ningún medio podrá concentrar más de 25% por campaña",
+     "titularCorto": "Publicidad oficial: tope de 25% por medio",
+     "bajada": "Gobernación publicó los lineamientos el 31 de diciembre. También prohíben pagar entrevistas, notas o imágenes, y cambian el reparto para medios y agencias que viven de la pauta.",
+     "dato": {
+      "cifra": "25%",
+      "contexto": "Tope por medio en la pauta de una campaña"
+     },
+     "fuente": "Revista Flow",
+     "url": "https://revistaflow.com/segob-publica-las-reglas-de-publicidad-oficial-2027-y-mantiene-limite-del-25-por-medio/"
+    },
+    {
+     "kicker": "Negocios · Internacional",
+     "titular": "Corea del Sur exporta US$141,300 millones en diciembre, récord por los chips de IA",
+     "titularCorto": "Corea rompe récord con los chips de IA",
+     "bajada": "Sus exportaciones subieron 103.3% anual y las de semiconductores, 258.5%. Es uno de los termómetros más claros del auge de la IA: la memoria y los chips siguen escaseando.",
+     "dato": {
+      "cifra": "+103.3%",
+      "contexto": "Alza anual de las exportaciones en diciembre"
+     },
+     "fuente": "Admirals",
+     "url": "https://admiralmarkets.com/analytics/traders-blog/south-korea-exports-december-2026-record"
+    },
+    {
+     "kicker": "Negocios · Internacional",
+     "titular": "El bono a 10 años de EE.UU. cierra 2026 en 5.21%, su mayor cierre anual desde 1999",
+     "titularCorto": "Bono de EE.UU.: mayor cierre desde 1999",
+     "bajada": "El mercado da cerca de 85% de probabilidad a otra alza de la Fed el 26 y 27 de enero. El dinero caro pega a las tecnológicas, al crédito y a monedas como el peso.",
+     "dato": {
+      "cifra": "5.21%",
+      "contexto": "Rendimiento del Tesoro a 10 años"
+     },
+     "fuente": "Finerve Market Brief",
+     "url": "https://finerve.com/en/market-brief/2027-01-02/"
+    },
+    {
+     "kicker": "Negocios · Internacional",
+     "titular": "El oro sube 1.5% a US$3,576 mientras el S&P 500 suma cuatro caídas seguidas",
+     "titularCorto": "El oro sube y Wall Street cae",
+     "bajada": "El mercado reaccionó al petróleo, a los rendimientos y a un reporte de que Trump evalúa nuevos ataques a Irán. Los inversionistas arrancan 2027 a la defensiva.",
+     "dato": {
+      "cifra": "US$3,576",
+      "contexto": "Precio de la onza de oro al 31 de diciembre"
+     },
+     "fuente": "The Rio Times",
+     "url": "https://www.riotimesonline.com/global-economy-briefing-january-2-2027/"
+    },
+    {
+     "kicker": "Tecnología · Internacional",
+     "titular": "Anthropic se disculpa por dos incidentes de privacidad en Claude",
+     "titularCorto": "Anthropic se disculpa por privacidad",
+     "bajada": "Uno fue una prueba contra fraude que tomó identificadores de dispositivos en Claude Desktop, sin chats ni documentos, según la empresa. Promete auditar a sus proveedores.",
+     "dato": {
+      "cifra": "<10%",
+      "contexto": "De las cuentas de Claude Desktop, en la prueba"
+     },
+     "fuente": "Crypto Briefing",
+     "url": "https://cryptobriefing.com/anthropic-rahul-patil-apologizes-privacy-incidents/"
+    },
+    {
+     "kicker": "Negocios · Internacional",
+     "titular": "La manufactura china cumple tres meses seguidos en contracción",
+     "titularCorto": "La manufactura china sigue a la baja",
+     "bajada": "El PMI oficial subió a 49.5 en diciembre, aún debajo de 50. Las empresas medianas y pequeñas se debilitan, y una demanda floja empuja a los fabricantes a vender fuera.",
+     "dato": {
+      "cifra": "49.5",
+      "contexto": "PMI manufacturero oficial de China en diciembre"
+     },
+     "fuente": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/31/chinas-factory-activity-contracts-for-a-third-straight-month.html"
+    },
+    {
+     "kicker": "Negocios · Internacional",
+     "titular": "La energía, entre los sectores ganadores de 2026: su ETF sube 40.3% en EE.UU.",
+     "titularCorto": "La energía fue la ganadora de 2026",
+     "bajada": "En Londres, Shell ganó 43.2% y BP 34.6%, y el FTSE 100 cumplió seis años al alza. Mientras todos hablaban de IA, el petróleo fue de lo más rentable del año.",
+     "dato": {
+      "cifra": "+40.3%",
+      "contexto": "Alza del ETF de referencia de energía en EE.UU."
+     },
+     "fuente": "Finerve Market Brief",
+     "url": "https://finerve.com/en/market-brief/2027-01-02/"
+    }
+   ],
+   "radar": [
+    {
+     "titular": "Mercados reabren el lunes",
+     "detalle": "Están cerrados desde el 1 de enero y vuelven el lunes 4."
+    },
+    {
+     "titular": "Regresa la mañanera",
+     "detalle": "La conferencia vuelve el 4 de enero."
+    },
+    {
+     "titular": "OPA de Flō por Axtel",
+     "detalle": "Es uno de los pendientes de la semana, para el 7 de enero."
+    },
+    {
+     "titular": "Empleo en EE.UU.",
+     "detalle": "El dato está en la agenda del viernes."
+    }
+   ]
+  },
   {
    "fecha": "2027-01-01",
    "fechaLabel": "01 ENE 2027",
